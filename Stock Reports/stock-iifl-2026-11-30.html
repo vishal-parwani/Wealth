@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IIFL Finance Limited (NSE: IIFL) | Stock Research</title>
+
+<!-- ── Machine-readable meta (template v2) ─────────────────────────────
+     Required: ticker, name, generated, price
+     rating   : Buy | Hold | Sell   — nothing else
+     risk     : high               — omit entirely for ordinary risk
+     hasgaps  : true               — omit/false when fully primary-sourced
+------------------------------------------------------------------------->
+<meta name="type"      content="stock">
+<meta name="ticker"    content="IIFL">
+<meta name="exchange"  content="NSE">
+<meta name="name"      content="IIFL Finance Limited">
+<meta name="sector"    content="Financial Services / NBFC">
+<meta name="rating"    content="Buy">
+<meta name="generated" content="2026-11-30">
+<meta name="price"     content="577.95">
+<meta name="target"    content="790">
+<meta name="targetsrc" content="consensus · 6 brokers">
+<meta name="hasgaps"   content="true">
+
+<style>
+  /* ── Type scale & palette ─────────────────────────────────────────────
+     Serif display for headings, system UI sans for body, tabular numerals
+     for every figure. All system fonts — no network, no CSP issues, and
+     instant render inside the app's sandboxed iframe.                    */
+  :root{
+    --paper:#fcfcfa;      /* page                */
+    --card:#ffffff;       /* raised surfaces     */
+    --ink:#1a1f28;        /* primary text        */
+    --ink2:#4a5462;       /* secondary text      */
+    --ink3:#7b8694;       /* labels, captions    */
+    --line:#e6e4de;       /* hairlines           */
+    --line2:#f0efea;      /* inner table rules   */
+    --accent:#0f6e62;     /* teal — links, rules */
+    --soft:#f1f7f6;       /* accent tint         */
+    --warn:#a35a09;       /* amber — cautions    */
+    --warnbg:#fdf7ee;
+    --up:#12734f;
+    --dn:#b3261e;
+    --serif:"Iowan Old Style","Charter","Bitstream Charter","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.62 var(--sans);
+    font-variant-numeric:tabular-nums;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:36px 24px 72px}
+
+  /* ── Masthead ─────────────────────────────────────────────────────── */
+  .kicker{color:var(--ink3);font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;font-weight:600}
+  h1{font-family:var(--serif);font-size:2rem;line-height:1.15;margin:.28em 0 .12em;letter-spacing:-.01em;font-weight:600}
+  h1 .tik{color:var(--ink3);font-weight:400;font-size:1.15rem;font-family:var(--sans);letter-spacing:0}
+  .subline{color:var(--ink2);font-size:.9rem;margin:.2em 0 1.1em}
+  .rating-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:1.6em}
+  .badge{display:inline-block;border-radius:5px;padding:5px 13px;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+  .badge-buy{background:#e6f2ec;color:#0d5c40;box-shadow:inset 0 0 0 1px #bfdccf}
+  .badge-hold{background:#fbf2e3;color:#8a5a10;box-shadow:inset 0 0 0 1px #eddcbd}
+  .badge-sell{background:#fbeae9;color:#9c211b;box-shadow:inset 0 0 0 1px #f0cbc8}
+  .risk-tag{display:inline-block;border-radius:5px;padding:5px 11px;font-size:.72rem;font-weight:700;
+            letter-spacing:.05em;text-transform:uppercase;background:#f4f1fb;color:#5b4a94;box-shadow:inset 0 0 0 1px #ded6f2}
+
+  /* ── Headings ─────────────────────────────────────────────────────── */
+  h2{font-family:var(--serif);font-size:1.22rem;font-weight:600;margin:2.4em 0 .7em;padding-bottom:.34em;
+     border-bottom:2px solid var(--accent);letter-spacing:-.005em}
+  h2:first-of-type{margin-top:1.6em}
+  h3{font-size:.82rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);margin:1.7em 0 .5em}
+  p{margin:0 0 1em}
+  a{color:var(--accent)}
+
+  /* ── Key-data grid (the top table) ────────────────────────────────── */
+  .kd{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+      border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 1.5em}
+  .kd div{background:var(--card);padding:11px 13px}
+  .kd .k{display:block;font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);font-weight:700;margin-bottom:3px}
+  .kd .v{font-size:1.02rem;font-weight:600;line-height:1.25}
+  .kd .v small{font-weight:500;color:var(--ink2);font-size:.8rem}
+  .up{color:var(--up)}.dn{color:var(--dn)}
+
+  /* ── Tables ───────────────────────────────────────────────────────── */
+  table{width:100%;border-collapse:collapse;font-size:.9rem;margin:0 0 1.2em}
+  thead th{font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);font-weight:700;
+           text-align:right;padding:8px 10px;border-bottom:1.5px solid var(--line)}
+  thead th:first-child{text-align:left}
+  tbody th{text-align:left;font-weight:600;padding:9px 10px;border-bottom:1px solid var(--line2);color:var(--ink)}
+  tbody td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line2)}
+  tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
+  tbody tr.total th,tbody tr.total td{border-top:1.5px solid var(--line);font-weight:700}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:4px 10px;margin-bottom:1.4em}
+
+  /* ── Callouts ─────────────────────────────────────────────────────── */
+  .callout{background:var(--soft);border-left:3px solid var(--accent);padding:14px 17px;border-radius:0 9px 9px 0;margin:1.3em 0;font-size:.94rem}
+  .callout.warn{border-left-color:var(--warn);background:var(--warnbg)}
+  .callout p:last-child{margin-bottom:0}
+
+  /* ── Collapsible full fund-holdings list ──────────────────────────── */
+  .fundlist{margin:-.6em 0 1.4em}
+  .fundlist>summary{cursor:pointer;display:inline-block;list-style:none;font-size:.8rem;font-weight:700;
+                    letter-spacing:.04em;color:var(--accent);padding:6px 12px;border:1px solid var(--line);
+                    border-radius:20px;background:var(--card);user-select:none}
+  .fundlist>summary::-webkit-details-marker{display:none}
+  .fundlist>summary::before{content:'+ ';font-weight:800}
+  .fundlist[open]>summary::before{content:'– ';font-weight:800}
+  .fundlist>summary:hover{background:var(--soft)}
+  .fundlist[open]>summary{margin-bottom:.9em}
+
+  /* ── News / governance ────────────────────────────────────────────── */
+  .news{list-style:none;padding:0;margin:0 0 1.2em}
+  .news li{padding:11px 0;border-bottom:1px solid var(--line2);display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:baseline}
+  .news li:last-child{border-bottom:none}
+  .news .date{font-size:.74rem;color:var(--ink3);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+  .people{display:grid;gap:10px;margin-bottom:1.2em}
+  .person{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+  .person .nm{font-weight:700}
+  .person .rl{font-size:.76rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em;font-weight:700;margin-bottom:4px}
+
+  .delta{font-size:.83rem;color:var(--ink3);margin:-.6em 0 1.3em}
+  ul{padding-left:1.15em;margin:0 0 1.1em}
+  li{margin:.4em 0}
+  .foot{margin-top:3em;padding-top:1.1em;border-top:1px solid var(--line);color:var(--ink3);font-size:.79rem;line-height:1.55}
+
+  @media (max-width:640px){
+    .wrap{padding:24px 16px 56px}
+    h1{font-size:1.55rem}
+    .kd{grid-template-columns:repeat(2,1fr)}
+    .news li{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">Stock Research · Financial Services / NBFC · 30 Nov 2026</div>
+  <h1>IIFL Finance Limited <span class="tik">· NSE: IIFL</span></h1>
+  <div class="subline">A gold-and-retail lender raising ₹6,414 cr from Blackstone and its own promoters at ₹602 a share. The stock rose 6% on the news, then gave it all back as gold fell 11% and Fairfax sold its entire 13.6% stake. At ₹578 it trades below Blackstone's price and at 1.41x pro-forma book. The EGM notice adds one new cost: Blackstone is paid a dividend of up to 12% a year if the stock is below ₹717 when its shares convert.</div>
+  <div class="rating-row">
+    <span class="badge badge-buy">Buy</span>
+  </div>
+
+  <!-- ── 1. KEY DATA ──────────────────────────────────────────────── -->
+  <div class="kd">
+    <div><span class="k">Share price <small>· 30 Nov</small></span><span class="v">₹577.95</span></div>
+    <div><span class="k">52W range</span><span class="v">₹409 – ₹705</span></div>
+    <div><span class="k">Market cap</span><span class="v">₹24,667 cr<sup>d</sup></span></div>
+    <div><span class="k">Dividend yield</span><span class="v">0.69%</span></div>
+    <div><span class="k">TTM P/E</span><span class="v">9.9x<sup>d</sup></span></div>
+    <div><span class="k">P/BV <small>· Sep 26</small></span><span class="v">1.60x<sup>d</sup></span></div>
+    <div><span class="k">Borrowings <small>· Sep 26</small></span><span class="v">₹84,360 cr</span></div>
+    <div><span class="k">Debt / equity <small>· Sep 26</small></span><span class="v">5.47x<sup>d</sup></span></div>
+    <div><span class="k">AUM <small>· Sep 26</small></span><span class="v">₹1,24,268 cr</span></div>
+    <div><span class="k">ROE <small>· Q2 FY27 ann.</small></span><span class="v">20.8%</span></div>
+    <div><span class="k">Avg daily volume <span style="font-weight:400;color:var(--ink3)">· 6M</span></span><span class="v">32.6 L sh</span></div>
+    <div><span class="k">Avg daily turnover <span style="font-weight:400;color:var(--ink3)">· 6M</span></span><span class="v">₹197.2 cr</span></div>
+  </div>
+  <div class="delta">Price is the NSE close on 30 Nov 2026. Market cap uses 42.68 cr pre-issue shares (Sep-26 shareholding pattern). On the 53.34 cr fully diluted post-issue count it would be ₹30,828 cr<sup>d</sup>. P/BV uses ₹362 book value per share (Screener: ₹15,432 cr equity); the company's own figure is ₹351.5. TTM P/E is on Screener's TTM EPS of ₹58.55. There are no new results since the 10 Nov note, so every balance-sheet figure is still Sep-26. Leverage is shown as borrowings to net worth. The company's consolidated net gearing is 4.1x. The EGM notice gives standalone gearing of 4.6x, falling to 2.8x pro forma after the issue.</div>
+
+  <!-- ── 2. VERDICT ───────────────────────────────────────────────── -->
+  <h2>Verdict</h2>
+  <p><strong>Buy, maintained. The deal is now fully disclosed and the stock has round-tripped. It jumped 6.3% to ₹666 on the first session after the news, then fell 13% to ₹578 as gold dropped about 11% and two foreign holders sold out. IIFL fell less than its gold-loan peers since 9 Nov: −7.8%, against −13% for Muthoot and −18% for Manappuram. At ₹578 it trades at 1.41x pro-forma book and about 8x diluted FY28 earnings, below Blackstone's ₹602 entry. All three brokers that published after the deal rate it Buy, and the consensus target rose to ₹790. The new negative is in the EGM notice. The CCPS carry a preferential dividend of up to ₹108 a share (about 12% a year) if the stock is at or below ₹717 when they convert. In that case Blackstone's effective entry price is ₹494, and the payout would cost the company about ₹924 cr<sup>d</sup>.</strong></p>
+  <div class="callout">
+    <p><strong>What changed since 10 Nov 2026.</strong> The price fell from ₹627.00 to ₹577.95 (−7.8%). Six things are new:</p>
+    <ol style="margin:0 0 .6em 1.1em;padding:0">
+      <li><strong>Market reaction.</strong> +6.3% on 11 Nov on 2.90 cr shares, about nine times normal volume. The stock has fallen every week since, alongside gold.</li>
+      <li><strong>EGM notice (12 Nov).</strong> The floor price is ₹601.16, so ₹602 is at the floor. The notice also sets out the CCPS dividend, the 70/30 split of proceeds between growth and debt repayment, the lock-ins and the valuers. Details below.</li>
+      <li><strong>Fairfax exited.</strong> FIH Mauritius sold all 5.82 cr shares (13.64%) on 17–18 Nov, almost all in one ₹617 block. Domestic mutual funds bought about 2.42 cr of them<sup>d</sup>. A non-executive director resigned on 23 Nov.</li>
+      <li><strong>Targets rose.</strong> Motilal Oswal went to ₹850 (from ₹760), HSBC to ₹810 (from ₹760), and DAM Capital initiated at ₹880. The Trendlyne consensus rose from ₹754 to ₹790. FY28 EPS was trimmed from ₹82.3 to ₹79.0 for dilution.</li>
+      <li><strong>Ratings.</strong> ICRA moved its outlook from Negative to Stable (19 Nov), and Moody's affirmed Ba3/Stable (25 Nov).</li>
+      <li><strong>28 Nov amendment.</strong> Blackstone's board-seat thresholds are now percentages (10% and 7.5%) instead of fixed share counts, and Blackstone waived its single board seat at 7.5%. The company also answered an exchange query on price re-computation.</li>
+    </ol>
+    <p>The rating stays <strong>Buy</strong>, and no trigger fired. The price leg of the 10 Nov "Add more aggressively" trigger (at or below ₹602) is met. The EGM (4 Dec), CCI approval and the Q3 gold-GNPA test are still pending, and the CCPS terms are not neutral, so the trigger as a whole is not met.</p>
+  </div>
+  <p><strong>The evidence.</strong> Nothing in the operating case has changed: there are no new results, and Q3 is due by 14 Feb 2027. The overhang has cleared. Fairfax had been selling since 2023 and is now out entirely. In the block, fund houses bought more shares than all mutual funds together held at end-October (2.42 cr against 1.50 cr). The rating agencies have moved toward an upgrade: ICRA lifted its outlook, and Moody's expects tangible common equity above 20% of managed assets pro forma, up from 15.6%. The consensus target sits 37% above the price.</p>
+  <p><strong>The counter-argument.</strong> Gold fell about 11% from 9 Nov to 30 Nov (COMEX $4,115 to $3,662, with a low of $3,515 on 20 Nov). That tests a gold book that is 53% of AUM and was already showing 0.90% GNPA, with about 7% of it 1–30 days past due at Q2. The CCPS dividend costs nothing above ₹825 at conversion, but up to ₹924 cr<sup>d</sup> below ₹717: downside protection for Blackstone that other shareholders pay for, worth about ₹17 a share<sup>d</sup> of pro-forma book. Foreign supply may not be finished either. Capital Group's SMALLCAP World Fund sold 56 lakh shares at ₹600 on 26 Nov. <strong>For a holder: keep holding. Adding below ₹602 is reasonable once the EGM has passed, in tranches, with the Q3 gold GNPA as the check.</strong></p>
+
+  <!-- ── 2a. PREFERENTIAL ISSUE (10 Nov 2026; EGM notice 12 Nov) ─────── -->
+  <h2>The ₹6,414 cr preferential issue <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· board approval 10 Nov · EGM notice 12 Nov · EGM 4 Dec 2026</span></h2>
+  <p>The board approved a ₹6,414.2 cr primary raise on 10 Nov, on a private-placement basis. It comes in two instruments, both at ₹602: <strong>compulsorily convertible preference shares (CCPS)</strong> for the outside investors and <strong>warrants</strong> for the promoters. The EGM notice and explanatory statement followed on 12 Nov, and a clarification and amendment on 28 Nov. Items marked "new" were not public at the 10 Nov note.</p>
+  <h3>Deal summary</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Allottee</th><th>Type</th><th>Instrument</th><th>Securities</th><th>₹ cr</th><th>Post-issue %<br><small>fully diluted</small></th></tr></thead>
+    <tbody>
+      <tr><th>Ingot SG Pte (Blackstone PE funds)</th><td>Private equity, foreign</td><td>CCPS, FV ₹602, 1:1</td><td>8,30,56,478</td><td>5,000.0</td><td>15.57%</td></tr>
+      <tr><th>Anchorage Capital Schemes II &amp; III</th><td>Cat II AIF, domestic</td><td>CCPS, FV ₹602, 1:1</td><td>24,91,695</td><td>150.0</td><td>0.47%</td></tr>
+      <tr><th>Nirmal Jain</th><td>Promoter</td><td>Warrants, ₹602</td><td>1,50,00,000</td><td>903.0</td><td>12.83%</td></tr>
+      <tr><th>R. Venkataraman</th><td>Promoter</td><td>Warrants, ₹602</td><td>45,00,000</td><td>270.9</td><td>3.15%</td></tr>
+      <tr><th>Ardent Impex Pvt Ltd</th><td>Promoter group</td><td>Warrants, ₹602</td><td>15,00,000</td><td>90.3</td><td>0.96%</td></tr>
+      <tr class="total"><th>Total</th><td colspan="2">CCPS ₹5,150 cr · warrants ₹1,264.2 cr</td><td>10,65,48,173</td><td>6,414.2</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Term</th><th style="text-align:left">Detail</th></tr></thead>
+    <tbody>
+      <tr><th>Who is the investor</th><td style="text-align:left"><strong>Blackstone private equity</strong>: a financial investor, not a strategic one, and not a promoter. The notice describes its rights as "minority protection rights" and states that the promoters and management continue to run the business. FIH Mauritius (Fairfax) took no part in the issue and <strong>sold its entire 13.64% stake on 17–18 Nov</strong> (see the timeline).</td></tr>
+      <tr><th>Price</th><td style="text-align:left">₹602 per share. That was a 4.0% discount to the ₹627 close on 9 Nov; it is now 4.2% <em>above</em> the ₹577.95 close on 30 Nov. It is <strong>1.66x</strong> Sep-26 book of ₹362.</td></tr>
+      <tr><th>SEBI floor <small>(new)</small></th><td style="text-align:left">The relevant date is <strong>4 Nov 2026</strong>. On NSE prices, the 90-day VWAP was <strong>₹601.16</strong> and the 10-day VWAP ₹553.98. The Reg 166A valuations are KPMG Valuation Services at ₹601.16 and BDO Valuation Advisory at ₹583.44. The floor is therefore ₹601.16, and ₹602 sits <strong>₹0.84 above it</strong>. The 10 Nov note's derived ≈₹600 and ≈₹554 were close. On 28 Nov, after an exchange query, the company confirmed that no price re-computation applies, because the shares have been listed for more than 90 trading days (Reg 164(3) and 167(5)).</td></tr>
+      <tr><th>Conversion</th><td style="text-align:left">CCPS convert 1:1 on the earlier of a date the parties agree and the <strong>mandatory conversion date, 17 months 15 days</strong> after allotment. The conversion price is fixed at ₹602, adjusted only for customary corporate actions, with no reset mechanism. Promoter warrants are exercisable in tranches within <strong>18 months</strong>. 25% is paid on allotment (₹316 cr) and 75% on exercise (₹948 cr), and the upfront money is forfeited if a warrant is not exercised. Warrants carry no voting or dividend rights.</td></tr>
+      <tr><th>CCPS dividend <small>(new)</small></th><td style="text-align:left">A <strong>cumulative preferential dividend</strong> accrues from allotment to the mandatory conversion date and depends on the share price on that date. It is <strong>nil at ₹825 or more</strong>. Below ₹825 it rises in a straight line, to a <strong>maximum of ₹108 per CCPS at ₹717 or less</strong>, which is about 12% a year on ₹602. Ordinary dividends the CCPS receive on an as-if-converted basis are deducted from it. The maximum cost is 8.55 cr CCPS × ₹108 = <strong>₹924 cr<sup>d</sup></strong>, about ₹17 per fully diluted share<sup>d</sup>. <strong>What it means:</strong> at today's price the full ₹108 would be due, so Blackstone's effective entry would be ₹494<sup>d</sup> (1.36x Sep-26 book). The board's stated rationale is that the dividend "falls away entirely as value is created for all shareholders". In practice it is a downside ratchet in the investor's favour, and it is the price of a deal struck at the regulatory floor.</td></tr>
+      <tr><th>Cash timing</th><td style="text-align:left">₹5,466 cr<sup>d</sup> arrives at allotment (all of the CCPS money plus 25% of the warrants). The remaining ₹948 cr arrives only if the promoters exercise.</td></tr>
+      <tr><th>Dilution</th><td style="text-align:left">10.65 cr new shares on 42.68 cr pre-issue shares: <strong>+25.0%</strong> to the share count, or <strong>20.0% of the post-issue fully diluted base</strong> of 53.34 cr<sup>d</sup>.</td></tr>
+      <tr><th>Control / open offer</th><td style="text-align:left">The notice states "there will be no change in the control of the Company". Blackstone at 15.57% is below the 25% open-offer threshold in SAST Reg 3(1). <span class="chip" style="font-size:.75rem;border:1px solid var(--line);border-radius:10px;padding:1px 6px">unresolved</span> The notice does not address sequencing: if the promoters exercised all their warrants <em>before</em> the CCPS converted, the promoter group would briefly hold 28.3%<sup>d</sup> of voting equity.</td></tr>
+      <tr><th>Blackstone's rights</th><td style="text-align:left">At 10% or more, it can nominate 2 directors. At 7.5% or more, it can nominate 1 director on IIFL Home Finance and 2 on IIFL Samasta. At 7.5% or more it also has consent rights over dividend-policy changes, related-party transactions at subsidiaries, prejudicial changes to the articles, and disposals, mergers or new lines of business at material subsidiaries, plus a pre-emptive right on new issues. Nominees must meet the RBI's fit-and-proper criteria. <strong>The 28 Nov amendment</strong> makes the thresholds percentages (10% and 7.5%) instead of fixed share counts. Blackstone also waived its single board seat at 7.5%, so it has board seats only while it holds 10% or more.</td></tr>
+      <tr><th>Use of proceeds <small>(new)</small></th><td style="text-align:left"><strong>₹4,490 cr (70%)</strong> for growth: building the capital base, lowering leverage, and onward lending. <strong>₹1,924 cr (30%)</strong> to repay or prepay borrowings (standalone borrowings were ₹51,340 cr at the notice date). Both are due within six months of receiving the funds, and the split may vary by ±10%. Pro forma on Sep-26, standalone CRAR rises from 17% to <strong>30.3%</strong>, Tier I from 12.5% to <strong>25.7%</strong>, and gearing falls from 4.6x to 2.8x. The regulatory minimums are 15% and 12%.</td></tr>
+      <tr><th>Lock-in <small>(new)</small></th><td style="text-align:left">The CCPS, warrants and resulting shares are under the statutory lock-in of ICDR Reg 167; the notice discloses no longer contractual lock-in. The promoters' <strong>entire pre-issue holding</strong> is locked from the 4 Nov relevant date until 90 trading days after the warrants are allotted (Reg 167(6)). Blackstone and Anchorage hold no pre-issue shares.</td></tr>
+      <tr><th>Approvals</th><td style="text-align:left">Special resolutions at the <strong>EGM on 4 Dec 2026</strong> (11:00 IST, by video conference; e-voting cut-off 27 Nov). The items are the capital increase, the issue, the restated articles with Blackstone's special rights (Reg 31B), and Venkataraman's re-designation. <strong>CCI approval</strong> is also required for Blackstone's subscription, along with in-principle approval from both exchanges. Allotment is due within 15 days of the later of shareholder approval and the last regulatory approval. The RBI is named among the authorities generally, but no specific RBI approval is a condition. As of 30 Nov, no CCI order and no proxy-advisor report were found.</td></tr>
+      <tr><th>Also at the EGM</th><td style="text-align:left">Co-promoter Venkataraman Rajamani is re-designated from Joint MD to Non-Executive Non-Independent Director (Item 4).</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Timeline</h3>
+  <ul class="news">
+    <li><span class="date">4 Nov 26</span><span>Relevant date for the SEBI floor, confirmed in the notice. 90-day VWAP ₹601.16.</span></li>
+    <li><span class="date">5 Nov 26</span><span>Board meeting intimated. The stock rose 8.2% over 5–6 Nov, in line with peers.</span></li>
+    <li><span class="date">10 Nov 26</span><span>Board approves the issue and the subscription agreements are signed. Filed after hours on an exchange holiday.</span></li>
+    <li><span class="date">11 Nov 26</span><span><strong>First session: +6.3% to ₹666.25 on 2.90 cr shares.</strong> Muthoot fell 0.6% and Manappuram 1.2% that day, so the move was IIFL's own. DAM Capital initiated at Buy, ₹880.</span></li>
+    <li><span class="date">12 Nov 26</span><span>EGM notice and explanatory statement filed.</span></li>
+    <li><span class="date">17–18 Nov 26</span><span><strong>Fairfax exits.</strong> FIH Mauritius sold 16.8 lakh shares on 17 Nov and 5.65 cr shares on 18 Nov, at ₹617 in a block. It holds nothing now (SAST Reg 29(2) disclosure, 20 Nov).</span></li>
+    <li><span class="date">23 Nov 26</span><span>Non-executive, non-independent director Gopalakrishnan Soundarajan resigns, citing "professional engagements", five days after Fairfax's exit.</span></li>
+    <li><span class="date">27 Nov 26</span><span>E-voting cut-off date.</span></li>
+    <li><span class="date">28 Nov 26</span><span>Clarification to the exchanges (no price re-computation). Blackstone's fall-away thresholds changed to percentages, and its 7.5% board seat waived.</span></li>
+    <li><span class="date">4 Dec 26</span><span><strong>EGM.</strong> Allotment follows within 15 days of the later of shareholder and CCI/exchange approval. Late Dec 2026 to Q4 FY27 is plausible but not confirmed.</span></li>
+    <li><span class="date">~mid-2028</span><span>Mandatory CCPS conversion, 17.5 months after allotment. The CCPS dividend is set by the share price on that date. The warrant window closes about 18 months after allotment.</span></li>
+  </ul>
+
+  <h3>Shareholding before and after <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· fully diluted, all securities converted</span></h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Holder</th><th>Sep-26 shares</th><th>Sep-26 %</th><th>New shares</th><th>Post shares</th><th>Post %</th></tr></thead>
+    <tbody>
+      <tr><th>Promoter group</th><td>10,56,74,667</td><td>24.76</td><td>2,10,00,000</td><td>12,66,74,667</td><td class="dn">23.75<sup>d</sup></td></tr>
+      <tr><th>&nbsp;&nbsp;of which Nirmal Jain</th><td>5,34,40,570</td><td>12.52</td><td>1,50,00,000</td><td>6,84,40,570</td><td>12.83</td></tr>
+      <tr><th>Blackstone (Ingot SG)</th><td>—</td><td>—</td><td>8,30,56,478</td><td>8,30,56,478</td><td>15.57</td></tr>
+      <tr><th>Anchorage AIFs</th><td>—</td><td>—</td><td>24,91,695</td><td>24,91,695</td><td>0.47</td></tr>
+      <tr><th>FIH Mauritius (Fairfax)</th><td>5,82,13,166</td><td>13.64</td><td>—</td><td>sold 17–18 Nov</td><td class="dn">0</td></tr>
+      <tr><th>All other public</th><td>26,29,24,057<sup>d</sup></td><td>61.60<sup>d</sup></td><td>—</td><td>32,11,37,223<sup>d</sup></td><td>60.21<sup>d</sup></td></tr>
+      <tr class="total"><th>Total</th><td>42,68,11,890</td><td>100</td><td>10,65,48,173</td><td>53,33,60,063</td><td>100</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Pre-issue figures are from the Sep-26 shareholding pattern. Allottee figures and their fully diluted percentages are from the 10 Nov filing; ESOPs are excluded, as in the filing. Fairfax's 5.82 cr shares are now inside "all other public". About 50 buyers took the ₹617 block. The largest were SBI MF (81.5 lakh, 1.91%<sup>d</sup>), Rimco India (60.8 lakh), Nippon India MF (44.6 lakh), HDFC MF and Aditya Birla Sun Life MF (28.4 lakh each) and Think India Opportunities (28.4 lakh). Blackstone will be the only non-promoter holder above 5%, by a wide margin.</div>
+
+  <h3>Dilution and book-value maths <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· pro forma on Sep-26</span></h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Item</th><th>Pre-issue</th><th>At allotment<br><small>CCPS + 25% warrants</small></th><th>Fully paid &amp; converted</th></tr></thead>
+    <tbody>
+      <tr><th>Shareholders' equity (₹ cr)</th><td>15,432</td><td>20,898<sup>d</sup></td><td>21,846<sup>d</sup></td></tr>
+      <tr><th>Shares (cr, CCPS counted)</th><td>42.68</td><td>51.24<sup>d</sup></td><td>53.34<sup>d</sup></td></tr>
+      <tr><th>Book value / share (₹)</th><td>362</td><td class="up">408<sup>d</sup> (+12.8%)</td><td class="up">410<sup>d</sup> (+13.3%)</td></tr>
+      <tr><th>… after the maximum CCPS dividend (₹924 cr)</th><td>—</td><td>—</td><td>392<sup>d</sup> (+8.3%)</td></tr>
+      <tr><th>Borrowings / equity</th><td>5.47x</td><td>4.04x<sup>d</sup></td><td>3.86x<sup>d</sup></td></tr>
+      <tr><th>Standalone gearing (company)</th><td>4.6x</td><td colspan="2" style="text-align:center">2.8x (EGM notice, pro forma Sep-26)</td></tr>
+      <tr><th>Standalone CRAR / Tier I</th><td>17.0% / 12.5%</td><td colspan="2" style="text-align:center">30.3% / 25.7% (EGM notice, pro forma Sep-26)</td></tr>
+      <tr><th>Consolidated CRAR (computed)</th><td>23.5%</td><td colspan="2" style="text-align:center;color:var(--ink3)">n/a: no pro forma given</td></tr>
+      <tr><th>P/BV at ₹577.95</th><td>1.60x</td><td>1.42x<sup>d</sup></td><td>1.41x<sup>d</sup> · 1.47x<sup>d</sup> on ₹392</td></tr>
+      <tr class="total"><th>ROE on H1 run-rate PAT</th><td>20.1%</td><td colspan="2" style="text-align:center">13.9%<sup>d</sup> with no return on the new money · 15.4%<sup>d</sup> with the money in treasury at 7%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>FY28E EPS, fully diluted</th><th>EPS (₹)</th><th>vs pre-deal ₹82.3</th><th>P/E at ₹577.95</th></tr></thead>
+    <tbody>
+      <tr><th>Pre-deal consensus (42.68 cr shares)</th><td>82.3</td><td>—</td><td>7.0x</td></tr>
+      <tr><th>New capital earns nothing</th><td>65.8<sup>d</sup></td><td class="dn">−20.0%</td><td>8.8x</td></tr>
+      <tr><th>New capital in treasury at 7% pre-tax</th><td>72.2<sup>d</sup></td><td class="dn">−12.3%</td><td>8.0x</td></tr>
+      <tr><th>New capital fully lent out at 18% ROE</th><td>87.5<sup>d</sup></td><td class="up">+6.3%</td><td>6.6x</td></tr>
+      <tr><th>Current consensus (30 Nov)</th><td>79.0</td><td class="dn">−4.0%</td><td>7.3x</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">All rows except the two consensus lines are <sup>d</sup>derived. Base: Sep-26 shareholders' equity ₹15,432 cr (excluding ₹1,782 cr minority interest); FY28 PAT implied by the pre-deal consensus EPS × 42.68 cr = ₹3,512 cr; 25% tax. <strong>Why the issue adds to book:</strong> it is priced at 1.66x book. <strong>Why EPS falls:</strong> 20% more shares, and the ₹6,414 cr earns only as it is lent out. The notice puts 30% of it into debt repayment, which saves interest at once, so the "treasury at 7%" row is the closer proxy for the first year. <strong>The CCPS dividend</strong> is charged to equity at conversion, not to earnings, so it lowers book value, not EPS. The consensus cut FY28 EPS by only 4%. Either brokers expect quick deployment, or not all of them have updated. The CCPS dividend does not appear in any broker summary found.</div>
+
+  <h3>Market reaction</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Session</th><th>IIFL close</th><th>Move</th><th>Volume</th><th style="text-align:left">What happened</th></tr></thead>
+    <tbody>
+      <tr><th>9 Nov</th><td>₹627.00</td><td>—</td><td>0.20 cr</td><td style="text-align:left">Last close before the news</td></tr>
+      <tr><th>11 Nov</th><td>₹666.25</td><td class="up">+6.3%</td><td>2.90 cr</td><td style="text-align:left">First session; DAM initiates at ₹880; Motilal Oswal ₹850</td></tr>
+      <tr><th>12–13 Nov</th><td>₹641.10</td><td class="dn">−3.8%</td><td>0.74 cr</td><td style="text-align:left">EGM notice; gold falls below $3,900</td></tr>
+      <tr><th>17 Nov</th><td>₹636.40</td><td class="dn">−2.4%</td><td>0.62 cr</td><td style="text-align:left">Fairfax block reported at a ₹611 floor</td></tr>
+      <tr><th>18 Nov</th><td>₹661.95</td><td class="up">+4.0%</td><td>3.94 cr</td><td style="text-align:left">Block prints at ₹617 and is absorbed</td></tr>
+      <tr><th>20 Nov</th><td>₹611.95</td><td class="dn">−5.0%</td><td>1.32 cr</td><td style="text-align:left">Gold at its low ($3,515)</td></tr>
+      <tr><th>26 Nov</th><td>₹593.95</td><td class="dn">−2.7%</td><td>1.15 cr</td><td style="text-align:left">SMALLCAP World Fund sells 56.2 lakh at ₹600; UBS buys 43.2 lakh</td></tr>
+      <tr class="total"><th>30 Nov</th><td>₹577.95</td><td class="dn">−7.8% since 9 Nov</td><td>0.31 cr</td><td style="text-align:left">13.3% below the 11 Nov high</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="delta">Over the same window (9 Nov to 30 Nov): Muthoot −13.1%, Manappuram −18.1%, Nifty +4.4%, COMEX gold −11.0%. <strong>Reading.</strong> The market liked the deal: IIFL rose 6.3% on the first day while gold-loan peers fell. The give-back came with gold and with supply from two exiting foreign holders, not with a reassessment of the deal. Fairfax's ₹3,592 cr<sup>d</sup> exit was absorbed without a break, and the stock closed up 4% on the day of the block. The stock now sits below both ₹602 and ₹717, the level below which the CCPS dividend is payable in full.</p>
+
+  <!-- ── 2b. DEEP DIVE (added 13 Oct 2026, updated 10 Nov and 30 Nov) ─ -->
+  <h2>Deep dive <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· added 13 Oct 2026 at ₹603 · updated 10 Nov at ₹627 · refreshed 30 Nov at ₹578</span></h2>
+  <p><strong>The 13 Oct call was "keep holding, don't add before 15 Oct". The print then cleared all three add conditions.</strong> The capital raise changed the balance in two ways. It lifts the bear-case book value per share by about 13% (8% after the maximum CCPS dividend), which raises the floor under the price. It also lowers the upside multiple for the next year, because ROE dips while the money is lent out. <strong>30 Nov:</strong> no new operating data. Sections 1 and 2 are unchanged from 10 Nov. The valuation and scenarios below are re-based to ₹577.95, and the bear case now uses book value after the CCPS dividend.</p>
+
+  <h3>1 · Q2 FY27: preview vs actual <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· results 15 Oct 2026</span></h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Metric</th><th>Q1 FY27</th><th>13 Oct bar (good / warning)</th><th>Q2 FY27 actual</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr><th>PAT (pre-minority)</th><td>₹713 cr</td><td>≥ ₹720 cr / &lt; ₹650 cr</td><td>₹805 cr (+13% QoQ, +93% YoY)</td><td class="up">Beat</td></tr>
+      <tr><th>Gold-loan AUM</th><td>₹58,406 cr</td><td>+6–10% QoQ with tonnage up</td><td>₹65,729 cr, +12.5% QoQ; tonnage 64 → 69.3 MT (+8%)</td><td class="up">Beat</td></tr>
+      <tr><th>Gold LTV</th><td>70%</td><td>≤ 72%</td><td>70%</td><td class="up">Met</td></tr>
+      <tr><th>GNPA (consolidated)</th><td>1.55%</td><td>Back under 1.5% / &gt; 1.7%</td><td>1.48%. Gold GNPA up 0.61% → 0.90%; NNPA 0.82% → 0.87%</td><td class="up">Met, barely</td></tr>
+      <tr><th>Credit cost</th><td>₹294 cr</td><td>Held or lower / &gt; 1.8%</td><td>₹281 cr (−5% QoQ, −44% YoY); ≈0.94% of avg AUM ann.<sup>d</sup></td><td class="up">Met</td></tr>
+      <tr><th>Samasta (microfinance)</th><td>Growing 3–4% a quarter</td><td>Stable collections</td><td>AUM flat at ₹10,816 cr; GNPA 3.28% → 2.82%; PAT +13% QoQ</td><td class="up">Met</td></tr>
+      <tr><th>NII / margin</th><td>₹1,311 cr</td><td>Margin holds</td><td>₹1,481 cr (+13% QoQ); spread 7.42% flat; NII ÷ on-book loans ≈7.0% ann.<sup>d</sup></td><td class="up">Met</td></tr>
+      <tr><th>ROA / ROE (ann.)</th><td>3.1% / 19.5%</td><td>ROE ≥ 20%</td><td>3.2% / 20.8% (H1: 3.1% / 20.1%)</td><td class="up">Met</td></tr>
+      <tr class="total"><th>AUM (consolidated)</th><td>₹1,15,523 cr</td><td>Inside the guide</td><td>₹1,24,268 cr: +8% QoQ, +38% YoY, +14.9% in H1</td><td>Above the guide</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">The company does not publish a NIM. The figures disclosed are yield (16.50%), cost of borrowing (9.08%) and spread (7.42%). The NII ratio above is <sup>d</sup>derived on Sep-26 on-book loan assets of ₹84,173 cr. Credit cost is <sup>d</sup>derived on average consolidated AUM including off-book loans, so it is not like-for-like with the 1.5–1.7% guide, whose base is not stated. On on-book loans it would be about 1.3%<sup>d</sup>, still inside the guide. Liquidity is ₹13,805 cr. Fitch upgraded IIFL to BB- (stable), and Crisil reaffirmed AA/Stable on 6 Nov.</div>
+
+  <h3>2 · Asset quality and the gold book</h3>
+  <ul>
+    <li><strong>Mix.</strong> Gold is 52.9% of AUM (₹65,729 cr), up from 51%. Home loans are 27.2%, MSME 9.6% and microfinance 7.6%. The secured share is 90%. Off-book loans (assignment plus co-lending) are ₹42,796 cr, about 34% of AUM, with 18 bank partners.</li>
+    <li><strong>The gold book is still clean, but less so.</strong> Gold GNPA rose from 0.61% to 0.90% after gold fell late in the quarter. Loans already in NPA carry LTV near 85%. Management expects losses to stay small because the collateral covers them. Non-gold quality improved: MSME GNPA fell from 3.67% to 3.03% and microfinance from 3.39% to 2.90%. Run-off of the discontinued unsecured book continued (₹2,507 cr to ₹2,008 cr).</li>
+    <li><strong>Rules are uniform.</strong> The RBI gold-loan directions have applied to all lenders since 1 Apr 2026, with LTV caps of 85%, 80% and 75% by ticket size. Management also flagged a draft consultation on insurance cross-selling norms as an industry fee-income risk.</li>
+    <li><strong>Track record.</strong> The RBI stopped new gold loans from March to September 2024. A Blackstone nominee board and reserved-matter rights add outside oversight. That is a modest but real offset to the regulatory tail.</li>
+  </ul>
+
+  <h3>3 · Valuation against peers <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· Screener fundamentals of 10 Nov re-based to 30 Nov closes</span></h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Lender</th><th>9 Nov → 30 Nov</th><th>TTM P/E</th><th>P/BV</th><th>RoE</th></tr></thead>
+    <tbody>
+      <tr class="total"><th>IIFL Finance</th><td class="dn">−7.8%</td><td>9.9x <small>(8.6x FY27E)</small></td><td>1.60x<sup>d</sup> · 1.41x pro forma<sup>d</sup></td><td>12.6% FY26 · 20.1% H1 ann.</td></tr>
+      <tr><th>Muthoot Finance</th><td class="dn">−13.1%</td><td>8.3x<sup>d</sup></td><td>2.32x<sup>d</sup></td><td>30.9%</td></tr>
+      <tr><th>Manappuram Finance</th><td class="dn">−18.1%</td><td>17.2x<sup>d</sup></td><td>1.55x<sup>d</sup></td><td>7.0%</td></tr>
+      <tr><th>Shriram Finance</th><td class="dn">−2.7%</td><td>17.4x<sup>d</sup></td><td>1.99x<sup>d</sup></td><td>16.4%</td></tr>
+      <tr><th>Cholamandalam Finance</th><td style="color:var(--ink3)">n/a</td><td>23.6x</td><td>4.45x<sup>d</sup></td><td>19.4%</td></tr>
+      <tr><th>Bajaj Finance</th><td style="color:var(--ink3)">n/a</td><td>29.3x</td><td>5.25x<sup>d</sup></td><td>18.2%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">None of these companies has reported since 10 Nov, so Screener's 10 Nov P/E and P/BV for IIFL, Muthoot, Manappuram and Shriram are re-based to Yahoo closes of 30 Nov. Chola and Bajaj Finance are carried from the 13 Oct note. The two pure gold lenders de-rated 13–18% with gold. IIFL de-rated less, because half its book is not gold and because the capital raise improves its balance sheet. On pro-forma book, IIFL is now cheaper than Manappuram while earning nearly three times its ROE.</div>
+
+  <h3>4 · Hold, add or exit <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· re-based on pro-forma book, 30 Nov</span></h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Scenario</th><th>What happens</th><th>P/BV</th><th>Price</th><th>vs ₹577.95</th></tr></thead>
+    <tbody>
+      <tr><th>Bull</th><td>New capital lent out by FY28; ROE back to 20%; rating upgrade cuts funding cost; price above ₹825 at conversion, so no CCPS dividend</td><td>2.0x on ₹410</td><td>~₹820</td><td class="up">+42%</td></tr>
+      <tr><th>Base</th><td>On track for the 18–20% medium-term ROE; gold steadies; a partial CCPS dividend of ₹7–17 a share<sup>d</sup> at conversion</td><td>1.75–1.9x on ₹410</td><td>₹715–780</td><td class="up">+24% to +35%</td></tr>
+      <tr><th>Bear</th><td>Gold keeps falling; gold GNPA 2–3%; capital sits idle with ROE stuck at 14–15%; full CCPS dividend paid</td><td>1.3x on ₹392</td><td>~₹510</td><td class="dn">−12%</td></tr>
+      <tr><th>Tail</th><td>Another RBI action on gold loans, or the deal is blocked</td><td>~1.0x on pre-deal ₹362</td><td>~₹360–400</td><td class="dn">−38% to −31%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Prices are <sup>d</sup>derived. The bear case is valued on ₹392 of book because below ₹717 the full ₹924 cr CCPS dividend is payable. The base range brackets the ₹790 consensus. The skew has improved since 10 Nov (from +14–24% against −15% to +24–35% against −12%), because the price fell while targets rose. That improvement depends on gold, which has not stopped falling and has not yet appeared in reported asset quality.</div>
+  <div class="callout">
+    <p><strong>Add</strong> below the ₹602 issue price once the EGM has passed and CCI has cleared the deal, in tranches. Use the Q3 gold GNPA (due by 14 Feb 2027) as the check before the second tranche.<br>
+    <strong>Trim or exit</strong> on any RBI or supervisory action on gold lending (exit, given 2024). Trim toward a starter position if gold GNPA exceeds 2% and credit cost runs above the 1.7% guide for two straight quarters. If the EGM vote or CCI blocks the deal, re-rate on the pre-deal capital constraint: Tier I is 12.5% at 53% gold.</p>
+  </div>
+
+  <!-- ── 3. BROKER ESTIMATES & FORWARD MULTIPLE ───────────────────── -->
+  <h2>Broker estimates</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Broker</th><th>Rating</th><th>Target</th><th>vs spot ₹577.95</th><th>Dated</th></tr></thead>
+    <tbody>
+      <tr><th>DAM Capital <span class="sub">(initiation)</span></th><td>Buy</td><td>₹880</td><td class="up">+52.3%</td><td>11 Nov 26</td></tr>
+      <tr><th>Motilal Oswal <span class="sub">(SOTP)</span></th><td>Buy</td><td>₹850 <small>(from ₹760)</small></td><td class="up">+47.1%</td><td>10 Nov 26</td></tr>
+      <tr><th>HSBC</th><td>Buy</td><td>₹810 <small>(from ₹760)</small></td><td class="up">+40.2%</td><td>~11 Nov 26</td></tr>
+      <tr><th>Highest of 6</th><td>—</td><td>₹880 <small>(from ₹815)</small></td><td class="up">+52.3%</td><td>—</td></tr>
+      <tr><th>Median of 6</th><td>—</td><td>₹795 <small>(from ₹765)</small></td><td class="up">+37.6%</td><td>—</td></tr>
+      <tr><th>Lowest of 6</th><td>—</td><td>₹650 <small>(unchanged)</small></td><td class="up">+12.5%</td><td>—</td></tr>
+      <tr class="total"><th>Consensus (n=6)</th><td>Buy · 5 buy / 1 hold</td><td>₹790 <small>(from ₹754)</small></td><td class="up">+36.7%</td><td>30 Nov 26</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="kd" style="grid-template-columns:repeat(3,1fr)">
+    <div><span class="k">Forward P/E (FY27E)</span><span class="v">8.6x<sup>d</sup></span></div>
+    <div><span class="k">Forward P/E (FY28E)</span><span class="v">7.3x<sup>d</sup> <small>· 8.0x diluted<sup>d</sup></small></span></div>
+    <div><span class="k">Consensus EPS FY27E / FY28E</span><span class="v">₹67.51 / ₹78.99</span></div>
+  </div>
+  <div class="delta"><strong>Since the deal:</strong> all three houses that published rate it Buy. Motilal Oswal raised its target to ₹850 on 10 Nov ("Onboards strategic investor Blackstone; strengthens capital base"). It sees FY28 RoA at 3.6% and RoE at 17%, and flags a Fairfax sale and slower gold growth as risks; the first has now happened. DAM Capital initiated at Buy, ₹880, expecting 20% AUM CAGR, RoA of about 3% and mid-teens RoE after the raise. HSBC raised its target to ₹810 from ₹760 and expects Tier I of about 21.8%. HSBC's figures come from secondary coverage (Zee Business, via search); the note itself was not opened. Trendlyne's consensus rose from ₹754 to ₹790 in the past week, and the high from ₹815 to ₹880. FY27 EPS was cut 1.8% (₹68.74 to ₹67.51) and FY28 4.0% (₹82.28 to ₹78.99), less than the mechanical dilution shown above. Three of the six houses are not named on Trendlyne. The ₹650 low and the one Hold are unnamed. Forward P/E is the 30 Nov close over consensus EPS. The "diluted" FY28 figure uses the derived ₹72.2 treasury-case EPS.</div>
+
+  <!-- ── 5. FINANCIALS ────────────────────────────────────────────── -->
+  <h2>Financials</h2>
+  <h3>Annual · consolidated, ₹ cr</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>₹ crore</th><th>FY24</th><th>FY25</th><th>FY26</th><th>TTM Sep-26</th></tr></thead>
+    <tbody>
+      <tr><th>Revenue</th><td>10,472</td><td>10,233</td><td>13,366</td><td>15,286</td></tr>
+      <tr><th>Growth</th><td>+24.0%</td><td class="dn">−2.3%</td><td>+30.6%</td><td>+35%</td></tr>
+      <tr><th>Financing profit</th><td>2,734</td><td>1,478</td><td>2,612</td><td>3,723</td></tr>
+      <tr><th>Financing margin</th><td>26%</td><td>14%</td><td>20%</td><td>24%</td></tr>
+      <tr><th>PAT</th><td>1,974</td><td>578</td><td>1,817</td><td>2,643</td></tr>
+      <tr><th>Growth</th><td>+22.8%</td><td class="dn">−70.7%</td><td>+214%</td><td>—</td></tr>
+      <tr><th>Net worth</th><td>10,637</td><td>12,412</td><td>13,920</td><td>15,432 <small>(Sep 26)</small></td></tr>
+      <tr><th>Borrowings</th><td>47,136</td><td>51,068</td><td>69,176</td><td>84,360 <small>(Sep 26)</small></td></tr>
+      <tr class="total"><th>EPS (₹)</th><td>44.90</td><td>8.92</td><td>39.05</td><td>58.55</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">FY25 is the year of the RBI gold-loan embargo. TTM PAT of ₹2,643 cr is now 34% above the FY24 peak. Screener now shows FY24 EPS as ₹44.90; the 12 Oct note carried ₹41.60. Borrowings rose 22% in six months to fund growth. That is the leverage the issue resets.</div>
+
+  <h3>Quarterly · last 4 · consolidated, ₹ cr</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>₹ crore</th><th>Q3 FY26</th><th>Q4 FY26</th><th>Q1 FY27</th><th>Q2 FY27</th></tr></thead>
+    <tbody>
+      <tr><th>Revenue</th><td>3,427</td><td>3,692</td><td>3,919</td><td>4,246</td></tr>
+      <tr><th>YoY growth</th><td>+40.3%</td><td>+42.5%</td><td>+32.7%</td><td>+28.5%</td></tr>
+      <tr><th>Financing profit</th><td>710</td><td>889</td><td>989</td><td>1,135</td></tr>
+      <tr><th>Financing margin</th><td>21%</td><td>24%</td><td>25%</td><td>27%</td></tr>
+      <tr><th>PAT (pre-minority)</th><td>501</td><td>623</td><td>713</td><td>805</td></tr>
+      <tr><th>YoY growth</th><td>+511%</td><td>+148%</td><td>+160%</td><td>+93%</td></tr>
+      <tr><th>AUM</th><td>98,336</td><td>1,08,180</td><td>1,15,523</td><td>1,24,268</td></tr>
+      <tr><th>Gold share of AUM</th><td>44%</td><td>49%</td><td>51%</td><td>53%</td></tr>
+      <tr><th>Gross NPA</th><td>1.60%</td><td>1.46%</td><td>1.55%</td><td class="up">1.48%</td></tr>
+      <tr><th>Net NPA</th><td>0.75%</td><td>0.73%</td><td>0.82%</td><td class="dn">0.87%</td></tr>
+      <tr><th>ROA (ann.)</th><td>2.5%</td><td>3.0%</td><td>3.1%</td><td>3.2%</td></tr>
+      <tr><th>ROE (ann.)</th><td style="color:var(--ink3)">n/a</td><td style="color:var(--ink3)">n/a</td><td>19.5%</td><td>20.8%</td></tr>
+      <tr class="total"><th>Net margin</th><td>14.6%</td><td>16.9%</td><td>18.2%</td><td>19.0%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Q2 FY27 is the first quarter compared against a post-embargo base (Q2 FY26 PAT ₹418 cr), so +93% YoY is a real comparison. Q2 GNPA and NNPA are from the company deck; Screener had not yet filled them. ROA is from the deck chart. ROE for Q3 and Q4 FY26 was not labelled in the sources opened. Minority interest takes about ₹38 cr a quarter: Q2 PAT after it was ₹766 cr.</div>
+
+  <!-- ── 6. MUTUAL FUND HOLDINGS ──────────────────────────────────── -->
+  <h2>Mutual fund holdings <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· Oct 2026 disclosure</span></h2>
+  <div class="callout">
+    <p><strong>80 schemes</strong>, index funds included, held 1.50 cr shares at end-October: <strong>3.52%</strong><sup>d</sup> of equity, worth <strong>₹869 cr</strong><sup>d</sup> at ₹577.95. In October, 46 schemes bought and 17 sold, for a net <strong>−2.59 lakh shares</strong>. The selling came from a few names. Franklin India Opportunities exited its whole 11.58 lakh, WhiteOak Special Opportunities cut 5.16 lakh, and Mahindra Manulife Large &amp; Mid Cap exited (2.48 lakh). The buying was broad: Abakkus Flexi Cap +6.0 lakh, Abakkus Small Cap +2.9 lakh, a new 3.38 lakh position in JioBlackRock Flexi Cap, Sundaram Financial Services Opportunities +2.36 lakh and WhiteOak Flexi Cap +1.80 lakh. <strong>November will look very different.</strong> In the 18 Nov Fairfax block, fund houses bought about <strong>2.42 cr shares</strong><sup>d</sup>, more than all mutual funds held at end-October. The buyers were SBI MF (81.5 lakh), Nippon India (44.6 lakh), HDFC and Aditya Birla Sun Life (28.4 lakh each), Franklin (16.2 lakh), Axis and Edelweiss (12.2 lakh each), Abakkus (6.5 lakh), and ITI, Baroda BNP and Mahindra Manulife (4.05 lakh each). The November disclosure is due in mid-December.</p>
+  </div>
+  <h3>Top 5 holders by value held</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Scheme</th><th>Category</th><th>Shares</th><th>Value held<br>₹ cr<sup>d</sup></th><th>% of scheme</th><th>Scheme AUM<br>₹ cr<sup>d</sup></th><th>Chg Oct</th></tr></thead>
+    <tbody>
+      <tr><th>HSBC Small Cap Fund Reg Gr</th><td>Small Cap</td><td>30,46,147</td><td>176</td><td>0.93%</td><td>17,283</td><td>unch</td></tr>
+      <tr><th>Abakkus Flexi Cap Reg Gr</th><td>Flexi Cap</td><td>30,00,000</td><td>173</td><td>1.94%</td><td>8,160</td><td class="up">+6,00,000</td></tr>
+      <tr><th>Abakkus Small Cap Reg Gr</th><td>Small Cap</td><td>12,40,000</td><td>72</td><td>1.95%</td><td>3,355</td><td class="up">+2,90,000</td></tr>
+      <tr><th>360 ONE Flexicap Reg Gr</th><td>Flexi Cap</td><td>8,01,570</td><td>46</td><td>1.92%</td><td>2,203</td><td>unch</td></tr>
+      <tr><th>WhiteOak Capital Flexi Cap Reg Gr</th><td>Flexi Cap</td><td>7,80,952</td><td>45</td><td>0.43%</td><td>9,583</td><td class="up">+1,80,353</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Value held is at ₹577.95. Scheme AUM is <sup>d</sup>derived from each position at the 30 Oct close (₹527.65) divided by its weight, so it reflects the scheme's size at the disclosure date. Franklin India Opportunities, No. 3 in September, has left the table; WhiteOak Flexi Cap enters. By conviction (weight in the scheme), the largest holders are ITI ELSS at 2.07%, WhiteOak Banking &amp; Financial Services at 2.02%, Abakkus Small Cap at 1.95%, Abakkus Flexi Cap at 1.94% and 360 ONE Flexicap at 1.92%. The two DynaSIF long-short funds that opened in September have exited. <strong>Own holdings overlap: none found.</strong> Motilal Oswal Large &amp; Midcap is not a holder; the only Motilal Oswal holders are passive index funds and ETFs. Total DII was 7.85% at Sep-26; the block alone adds about 5.7 points<sup>d</sup> from mutual funds.</div>
+  <details class="fundlist">
+    <summary>Show all 80 schemes holding this stock, plus 5 exits (Oct 2026)</summary>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Scheme</th><th>Shares</th><th>% of scheme</th><th>Chg Oct 2026</th></tr></thead>
+      <tbody>
+<tr><th>HSBC Small Cap Fund Reg Gr</th><td>30,46,147</td><td>0.93%</td><td>unch</td></tr>
+        <tr><th>Abakkus Flexi Cap Reg Gr</th><td>30,00,000</td><td>1.94%</td><td class="up">+6,00,000</td></tr>
+        <tr><th>Abakkus Small Cap Reg Gr</th><td>12,40,000</td><td>1.95%</td><td class="up">+2,90,000</td></tr>
+        <tr><th>360 ONE Flexicap Reg Gr</th><td>8,01,570</td><td>1.92%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Flexi Cap Reg Gr</th><td>7,80,952</td><td>0.43%</td><td class="up">+1,80,353</td></tr>
+        <tr><th>HDFC Large &amp; Mid Cap Reg Gr</th><td>7,07,385</td><td>0.13%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Mid Cap Reg Gr</th><td>4,81,654</td><td>0.33%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Multi Cap Reg Gr</th><td>4,21,635</td><td>0.51%</td><td class="up">+82,865</td></tr>
+        <tr><th>Nippon India Nifty Smallcap 250 I Reg Gr</th><td>3,46,532</td><td>0.58%</td><td class="dn">−14,336</td></tr>
+        <tr><th>JioBlackRock Flexi Cap Dir Gr</th><td>3,38,299</td><td>0.57%</td><td class="up">new</td></tr>
+        <tr><th>HDFC Nifty Smallcap 250 ETF</th><td>2,95,200</td><td>0.58%</td><td class="up">+12,026</td></tr>
+        <tr><th>Sundaram Fin Services Opp Reg Gr</th><td>2,90,612</td><td>0.99%</td><td class="up">+2,35,967</td></tr>
+        <tr><th>ITI Mid Cap Reg Gr</th><td>2,43,514</td><td>0.92%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Bkg &amp; Fincl Svcs Reg Gr</th><td>2,35,720</td><td>2.02%</td><td class="dn">−29,322</td></tr>
+        <tr><th>Axis Nifty Smallcap 50 Index Reg Gr</th><td>2,04,481</td><td>1.49%</td><td class="dn">−8,773</td></tr>
+        <tr><th>Kotak Nifty Alpha 50 ETF</th><td>2,02,854</td><td>1.22%</td><td class="up">+2,006</td></tr>
+        <tr><th>SBI Nifty Smallcap 250 Index Reg Gr</th><td>1,84,589</td><td>0.58%</td><td class="up">+1,273</td></tr>
+        <tr><th>Axis ESG Integration Strategy Reg Gr</th><td>1,70,631</td><td>0.94%</td><td>unch</td></tr>
+        <tr><th>ITI ELSS Tax Saver Reg Gr</th><td>1,62,764</td><td>2.07%</td><td>unch</td></tr>
+        <tr><th>ITI Large &amp; Mid Cap Reg Gr</th><td>1,61,416</td><td>1.29%</td><td>unch</td></tr>
+        <tr><th>Mahindra Manulife Value Reg Gr</th><td>1,50,000</td><td>0.80%</td><td>unch</td></tr>
+        <tr><th>Bandhan Nifty Alpha 50 Index Reg Gr</th><td>1,32,789</td><td>1.22%</td><td class="dn">−1,135</td></tr>
+        <tr><th>Motilal Oswal Nifty Smcp 250 Idx Reg Gr</th><td>1,30,064</td><td>0.58%</td><td class="up">+31</td></tr>
+        <tr><th>ITI Banking and Fin Svcs Reg Gr</th><td>1,16,474</td><td>1.75%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Special Opps Reg Gr</th><td>1,16,259</td><td>0.30%</td><td class="dn">−5,16,287</td></tr>
+        <tr><th>ITI Large Cap Reg Gr</th><td>1,10,955</td><td>1.70%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Nifty SmCp 50 Idx Reg Gr</th><td>91,513</td><td>1.49%</td><td class="dn">−8,489</td></tr>
+        <tr><th>Bandhan Financial Services Reg Gr</th><td>84,504</td><td>0.44%</td><td>unch</td></tr>
+        <tr><th>ICICI Pru Nifty SmCp 250 Idx Reg Gr</th><td>81,709</td><td>0.58%</td><td class="dn">−488</td></tr>
+        <tr><th>HDFC Nifty Smallcap 250 Index Reg Gr</th><td>80,347</td><td>0.58%</td><td class="up">+1,517</td></tr>
+        <tr><th>Kotak Nifty Smallcap 50 Reg Gr</th><td>72,076</td><td>1.49%</td><td class="up">+404</td></tr>
+        <tr><th>ITI Value Reg Gr</th><td>70,407</td><td>1.13%</td><td>unch</td></tr>
+        <tr><th>ITI Balanced Advantage Reg Gr</th><td>67,149</td><td>1.18%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital ELSS Tax Saver RegGr</th><td>42,578</td><td>0.47%</td><td class="up">+9,137</td></tr>
+        <tr><th>JioBlackRock Nifty SmCp 250 Idx Dir Gr</th><td>42,079</td><td>0.58%</td><td class="up">+944</td></tr>
+        <tr><th>Motilal Oswal Nifty 500 Reg Gr</th><td>38,283</td><td>0.06%</td><td class="up">+754</td></tr>
+        <tr><th>Edelweiss Nifty SmCp 250 Idx Reg Gr</th><td>29,518</td><td>0.58%</td><td class="up">+474</td></tr>
+        <tr><th>WhiteOak Capital Agrsv Hyb Reg Gr</th><td>26,981</td><td>0.22%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Nifty Smallcap 250 ETF</th><td>25,856</td><td>0.58%</td><td class="dn">−348</td></tr>
+        <tr><th>ITI Multi Asset Allocation Reg Gr</th><td>23,684</td><td>0.85%</td><td>unch</td></tr>
+        <tr><th>360 ONE Balanced Hybrid Reg Gr</th><td>20,381</td><td>0.17%</td><td>unch</td></tr>
+        <tr><th>Zerodha CASE Nifty Smallcap 100 ETF</th><td>19,572</td><td>1.03%</td><td class="up">+592</td></tr>
+        <tr><th>ITI Business Cycle Reg Gr</th><td>18,459</td><td>0.87%</td><td>unch</td></tr>
+        <tr><th>Nippon Ind Nifty 500 Eql Wtd Idx Rg Gr</th><td>15,049</td><td>0.18%</td><td class="up">+108</td></tr>
+        <tr><th>Groww Nifty Smallcap 250 Idx Reg Gr</th><td>14,292</td><td>0.58%</td><td class="up">+125</td></tr>
+        <tr><th>Kotak Nifty Alpha 50 Index Reg Gr</th><td>14,122</td><td>1.22%</td><td class="up">+1,686</td></tr>
+        <tr><th>Bandhan Nifty SmCp 250 Idx Reg Gr</th><td>11,604</td><td>0.58%</td><td class="up">+507</td></tr>
+        <tr><th>Kotak Nifty Smallcap 250 Idx Reg Gr</th><td>9,328</td><td>0.58%</td><td class="up">+266</td></tr>
+        <tr><th>SBI Nifty 500 Index Reg Gr</th><td>9,060</td><td>0.06%</td><td class="up">+141</td></tr>
+        <tr><th>Mirae Asset Nifty Smallcap 250 ETF</th><td>8,696</td><td>0.58%</td><td class="up">+130</td></tr>
+        <tr><th>ICICI Prudential BSE 500 ETF</th><td>4,605</td><td>0.07%</td><td class="dn">−11</td></tr>
+        <tr><th>HDFC BSE 500 ETF</th><td>4,507</td><td>0.07%</td><td class="up">+1,927</td></tr>
+        <tr><th>HDFC BSE 500 Index Reg Gr</th><td>4,273</td><td>0.07%</td><td class="up">+128</td></tr>
+        <tr><th>Groww Nifty Total Market Idx Reg Gr</th><td>4,168</td><td>0.06%</td><td class="up">+40</td></tr>
+        <tr><th>Axis Nifty 500 Index Reg Gr</th><td>3,904</td><td>0.06%</td><td class="up">+87</td></tr>
+        <tr><th>Sapphire Equity Long-Short SIF Reg Gr</th><td>3,656</td><td>0.09%</td><td class="dn">−5,220</td></tr>
+        <tr><th>Motilal Oswal Nifty 500 ETF</th><td>3,632</td><td>0.06%</td><td>unch</td></tr>
+        <tr><th>Mirae Asset Nifty500 Mltcp 50:25:25 ETF</th><td>2,391</td><td>0.14%</td><td class="up">+75</td></tr>
+        <tr><th>DSP Nifty SmallCap 250 Index Reg Gr</th><td>1,962</td><td>0.58%</td><td class="up">+145</td></tr>
+        <tr><th>Groww Nifty Smallcap 250 ETF</th><td>1,823</td><td>0.58%</td><td class="up">+52</td></tr>
+        <tr><th>JioBlackRock Sector Rotation Dir Gr</th><td>1,741</td><td>0.06%</td><td class="dn">−124</td></tr>
+        <tr><th>ICICI Prudential Nifty 500 Idx Reg Gr</th><td>1,276</td><td>0.06%</td><td class="up">+34</td></tr>
+        <tr><th>UTI Nifty 500 Index Reg Gr</th><td>1,269</td><td>0.06%</td><td class="up">+35</td></tr>
+        <tr><th>Zerodha CASE NftyMidSmCp40050:50IdxDirGr</th><td>1,111</td><td>0.29%</td><td class="up">+108</td></tr>
+        <tr><th>ICICI Prudential Nifty Smallcap 250 ETF</th><td>1,034</td><td>0.58%</td><td class="up">+48</td></tr>
+        <tr><th>Aditya Birla Sun Life BSE Ttl MktIdxRgGr</th><td>1,034</td><td>0.07%</td><td class="up">new</td></tr>
+        <tr><th>SBI Nifty Smallcap 250 ETF</th><td>922</td><td>0.58%</td><td class="up">+35</td></tr>
+        <tr><th>DSP Nifty Smallcap 250 ETF</th><td>861</td><td>0.58%</td><td class="dn">−1</td></tr>
+        <tr><th>Motilal Oswal Nifty Alpha 50 ETF</th><td>749</td><td>1.21%</td><td class="dn">−10</td></tr>
+        <tr><th>Motilal Oswal BSE 1000 Index Reg Gr</th><td>745</td><td>0.07%</td><td class="up">+6</td></tr>
+        <tr><th>Navi Nifty 500 Multicap 50 25 25IdxRegGr</th><td>744</td><td>0.14%</td><td class="up">+9</td></tr>
+        <tr><th>Angel One Nifty Total Market Idx Reg Gr</th><td>700</td><td>0.06%</td><td class="up">+12</td></tr>
+        <tr><th>Angel One Nifty Total Market ETF</th><td>526</td><td>0.06%</td><td class="up">+46</td></tr>
+        <tr><th>Bandhan Nifty Total Market Index Reg Gr</th><td>497</td><td>0.06%</td><td class="up">+6</td></tr>
+        <tr><th>Navi Nifty MidSmallcap 400 Index Reg Gr</th><td>472</td><td>0.19%</td><td class="up">+14</td></tr>
+        <tr><th>Mirae Asset Nifty Total Mkt Idx Reg Gr</th><td>414</td><td>0.06%</td><td class="dn">−153</td></tr>
+        <tr><th>DSP Nifty 500 Index Reg Gr</th><td>209</td><td>0.06%</td><td class="up">+8</td></tr>
+        <tr><th>Aditya Birla Sun Life BSE Total Mkt ETF</th><td>197</td><td>0.07%</td><td class="up">new</td></tr>
+        <tr><th>Kotak Nifty 500 Index Reg Gr</th><td>85</td><td>0.06%</td><td class="up">new</td></tr>
+        <tr><th>UTI Nifty 500 Exchange Traded Fund</th><td>83</td><td>0.06%</td><td>unch</td></tr>
+        <tr><th>Franklin India Opportunities Reg Gr</th><td>exited</td><td>—</td><td class="dn">−11,57,548</td></tr>
+        <tr><th>Mahindra Manulife Lrg &amp; Md cap Reg Gr</th><td>exited</td><td>—</td><td class="dn">−2,47,563</td></tr>
+        <tr><th>Franklin India Multi-Factor Reg Gr</th><td>exited</td><td>—</td><td class="dn">−33,353</td></tr>
+        <tr><th>DynaSIF Equity Long - Short Reg Gr</th><td>exited</td><td>—</td><td class="dn">−1,48,568<sup>d</sup></td></tr>
+        <tr><th>DynaSIF Equity Ex-Top 100 L-S Reg Gr</th><td>exited</td><td>—</td><td class="dn">−1,76,191<sup>d</sup></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </details>
+
+  <!-- ── 7. LATEST NEWS ───────────────────────────────────────────── -->
+  <h2>Latest news <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· last 3 months</span></h2>
+  <ul class="news">
+    <li><span class="date">28 Nov 26</span><span><strong>Clarification and amendment.</strong> No price re-computation applies to the issue. Blackstone's fall-away thresholds become percentages (10% / 7.5%), and it waives its single board seat at 7.5%.</span></li>
+    <li><span class="date">26 Nov 26</span><span><strong>Moody's affirms Ba3/Stable</strong> (action dated 25 Nov). It expects TCE/TMA above 20% pro forma (15.6% at Mar-26) and above 17% over 2–3 years, and flags lower gold prices as a near-term delinquency risk. In bulk deals the same day, SMALLCAP World Fund sold 56.2 lakh shares at ₹600.16 and UBS AG bought 43.2 lakh at ₹600.</span></li>
+    <li><span class="date">23 Nov 26</span><span><strong>Director Gopalakrishnan Soundarajan resigns</strong> (non-executive, non-independent), citing professional engagements.</span></li>
+    <li><span class="date">19 Nov 26</span><span><strong>ICRA reaffirms AA and revises its outlook from Negative to Stable</strong> for IIFL Finance and IIFL Home Finance. CP is reaffirmed at A1+.</span></li>
+    <li><span class="date">17–20 Nov 26</span><span><strong>Fairfax exits</strong>: FIH Mauritius sells its entire 13.64% stake, chiefly in a ₹617 block on 18 Nov. Gold hits a 14-month low the same week, and gold-loan stocks fall up to 5% on 18 Nov.</span></li>
+    <li><span class="date">12 Nov 26</span><span><strong>EGM notice</strong> for 4 Dec: floor price ₹601.16, CCPS dividend terms, objects 70% growth and 30% debt repayment, KPMG and BDO valuations.</span></li>
+    <li><span class="date">11 Nov 26</span><span><strong>Stock +6.3% on the deal.</strong> DAM Capital initiates at Buy (₹880). Motilal Oswal (₹850) and HSBC (₹810) raise their targets.</span></li>
+    <li><span class="date">10 Nov 26</span><span><strong>Board approves the ₹6,414.2 cr preferential issue:</strong> Blackstone ₹5,000 cr and Anchorage ₹150 cr in CCPS, promoters ₹1,264 cr in warrants, all at ₹602. R. Venkataraman moves from Joint MD to non-executive director.</span></li>
+    <li><span class="date">6 Nov 26</span><span><strong>Crisil reaffirms AA/Stable and A1+</strong> and enhances bank lines to ₹15,000 cr. Its Sep-26 figures: standalone CAR 17.0% (Tier I 12.5%), gearing 6.0x.</span></li>
+    <li><span class="date">21–27 Oct 26</span><span><strong>Sector sell-off.</strong> IIFL fell 14% from ₹612.5 to ₹527.6, alongside Muthoot (−8%) and Manappuram (−11%).</span></li>
+    <li><span class="date">15 Oct 26</span><span><strong>Q2 FY27: PAT ₹805 cr (+93% YoY), AUM ₹1,24,268 cr (+38%), GNPA 1.48%, ROE 20.8%.</strong> Fitch upgraded the rating to BB- (stable). Motilal Oswal raised its target to ₹760.</span></li>
+    <li><span class="date">Q2 FY27</span><span>$300 mn social-bond tap (about 2.3x subscribed), taking H1 offshore bond issuance to $800 mn.</span></li>
+    <li><span class="date">11 Sep 26</span><span><strong>The head of legal and the LAP business head resign on the same day.</strong> Neither is a control function. Nothing further has been disclosed.</span></li>
+  </ul>
+
+  <!-- ── 8. CORPORATE GOVERNANCE ──────────────────────────────────── -->
+  <h2>Corporate governance</h2>
+  <h3>Shareholding · last 5 quarters</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>%</th><th>Sep 25</th><th>Dec 25</th><th>Mar 26</th><th>Jun 26</th><th>Sep 26</th></tr></thead>
+    <tbody>
+      <tr><th>Promoter</th><td>24.86</td><td>24.85</td><td>24.84</td><td>24.84</td><td>24.76</td></tr>
+      <tr><th>FII</th><td>26.77</td><td>27.77</td><td>28.16</td><td>23.86</td><td class="up">25.63</td></tr>
+      <tr><th>DII</th><td>9.13</td><td>9.16</td><td>7.09</td><td>7.50</td><td>7.85</td></tr>
+      <tr><th>Public / other</th><td>39.23</td><td>38.20</td><td>39.92</td><td>43.80</td><td>41.75</td></tr>
+      <tr><th>&nbsp;&nbsp;of which FIH Mauritius (Fairfax)</th><td colspan="4" style="color:var(--ink3);text-align:center">≈15.2% at Mar-25 (Trendlyne); later quarters not opened</td><td>13.64 <small>→ nil 18 Nov</small></td></tr>
+      <tr><th>Shareholders (no.)</th><td>1,42,808</td><td>1,34,274</td><td>1,24,543</td><td>1,27,688</td><td>1,22,889</td></tr>
+      <tr class="total"><th>Promoter pledge</th><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="delta">The December-quarter pattern is not yet filed, but two large moves are already public. <strong>Fairfax's 13.64% is gone</strong>, mostly to domestic funds: the December DII line should rise by roughly 6 points<sup>d</sup>. And <strong>Capital Group's SMALLCAP World Fund</strong>, which held 1.81% after a May sale, sold 56.2 lakh shares (1.32%<sup>d</sup>) on 26 Nov. That leaves about 0.5%<sup>d</sup> if it made no other trades. Promoter shares were unchanged at 10.57 cr through September. The slip to 24.76% is ESOP dilution. Pledge is nil in every quarter.</p>
+  <div class="kd" style="grid-template-columns:repeat(3,1fr)">
+    <div><span class="k">Shares outstanding</span><span class="v">42.68 cr <small>→ 53.34 cr diluted</small></span></div>
+    <div><span class="k">Promoter stake</span><span class="v">24.76% <small>→ 23.75%<sup>d</sup></small></span></div>
+    <div><span class="k">Largest outside holder</span><span class="v">Blackstone 15.6% <small>post-issue · Fairfax exited</small></span></div>
+  </div>
+  <h3>Promoter &amp; management</h3>
+  <div class="people">
+    <div class="person"><div class="rl">Promoter · Founder &amp; MD</div><div class="nm">Nirmal Jain</div>
+      Founder of the IIFL group, which was later split into IIFL Finance, IIFL Capital and 360 ONE. He led the company through the 2024 RBI embargo. He is putting ₹903 cr of his own money into warrants at ₹602 (₹226 cr upfront), taking his stake to 12.83% fully diluted. His whole existing holding is locked in until 90 trading days after the warrants are allotted.</div>
+    <div class="person"><div class="rl">Co-promoter · Joint MD → Non-Executive Director (EGM Item 4)</div><div class="nm">Venkataraman Rajamani</div>
+      Co-founder. He is subscribing ₹271 cr of warrants (to 3.15%). The board re-designated him with effect from 15 Oct 2026, citing his "increased professional commitments"; the EGM is asked to approve it. Succession for his executive responsibilities has not been disclosed.</div>
+    <div class="person"><div class="rl">Incoming · Board nominees</div><div class="nm">Blackstone (2 seats while ≥10%)</div>
+      Two non-executive nominees, retiring by rotation, while Blackstone holds at least 10%. While it holds 7.5% or more it also gets seats on the IIFL Home Finance and Samasta boards and consent rights over reserved matters. Since the 28 Nov amendment it has no board seat below 10%. Nominees must meet the RBI's fit-and-proper criteria.</div>
+  </div>
+  <ul>
+    <li><strong>Regulatory record.</strong> The RBI barred new gold loans in March 2024 over assaying, LTV, cash-disbursal and auction lapses, and lifted the bar on 19 September 2024 after a special audit.</li>
+    <li><strong>Fairfax: fully out.</strong> It sold steadily from 20.9% in 2023, then sold its last 13.64% on 17–18 Nov 2026. The overhang the 10 Nov note flagged is gone. A non-executive, non-independent director, Gopalakrishnan Soundarajan, resigned on 23 Nov, citing professional engagements. The filing does not link the resignation to Fairfax.</li>
+  </ul>
+
+  <!-- ── 9. BUSINESS SUMMARY ──────────────────────────────────────── -->
+  <h2>Business</h2>
+  <h3>Nature of business</h3>
+  <p>A diversified retail NBFC with ₹1,24,268 cr of AUM across 5,091 branches. The mix is gold loans 53% (₹65,729 cr, 69.3 tonnes, average ticket ₹1.2 lakh), home loans 27% (IIFL Home Finance, CRAR 39%), secured MSME 9.6%, microfinance 7.6% (IIFL Samasta) and a ₹2,008 cr unsecured book in run-off. The gold business sits in the standalone parent, whose 17% CRAR and 12.5% Tier I were the binding constraint, which is why the new equity goes there. About 34% of AUM is off balance sheet. Funding includes $800 mn of offshore bonds raised in H1.</p>
+  <h3>Peers</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Company</th><th>Mkt cap</th><th>TTM P/E</th><th>P/BV</th><th>RoE</th></tr></thead>
+    <tbody>
+      <tr><th>IIFL Finance</th><td>₹24,667 cr<sup>d</sup></td><td>9.9x<sup>d</sup></td><td>1.60x<sup>d</sup></td><td>12.6% <small>(FY26; 20.1% H1 ann.)</small></td></tr>
+      <tr><th>Muthoot Finance</th><td>₹1,01,812 cr<sup>d</sup></td><td>8.3x<sup>d</sup></td><td>2.32x<sup>d</sup></td><td>30.9%</td></tr>
+      <tr><th>Manappuram Finance</th><td>₹24,892 cr<sup>d</sup></td><td>17.2x<sup>d</sup></td><td>1.55x<sup>d</sup></td><td>7.0%</td></tr>
+      <tr><th>Shriram Finance</th><td>₹2,21,050 cr<sup>d</sup></td><td>17.4x<sup>d</sup></td><td>1.99x<sup>d</sup></td><td>16.4%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Market cap, P/E and P/BV are Screener's 10 Nov figures re-based to 30 Nov closes. Muthoot, the pure gold lender, earns 31% ROE at 2.3x book. After the issue, IIFL's fully diluted market value at ₹577.95 is about ₹30,800 cr<sup>d</sup>, above Manappuram's.</div>
+  <h3>Moat</h3>
+  <p>Narrow. The gold-loan branch network, appraisal and vaulting take years and regulatory trust to build, which is a real barrier. Muthoot and Manappuram are larger in gold, though, and banks compete hard for secured gold credit. The other lines are commoditised retail lending. The edge is execution and cost of funds. The Blackstone capital and a possible rating upgrade bear directly on cost of funds, the one lever IIFL had least of.</p>
+  <p class="delta">Confirmed order book: not applicable to a lender. The forward-visibility equivalents are AUM guidance (~25% FY27) and ₹13,805 cr of liquidity.</p>
+
+  <!-- ── 10. RISKS ─────────────────────────────────────────────────── -->
+  <h2>Risks</h2>
+  <div class="callout warn"><strong>A regulatory repeat on gold loans still breaks the thesis.</strong> Gold is 53% of AUM (₹65,700 cr). A second RBI action would hit most of the earnings, and the stock would de-rate below book, deal or no deal.</div>
+  <ul>
+    <li><strong>Gold has fallen, and the book will show it.</strong> COMEX gold is down 11% since 9 Nov and about 15% at its 20 Nov low. In Q2, gold GNPA rose 29 bps to 0.90%, about 7% of the gold book was 1–30 days past due, and NPA loans carried LTV near 85%. Management's own range for a sharp gold fall is gold NPAs of 1–3%. Moody's flags the same risk. Q3 (due by 14 Feb 2027) is the first print after the fall.</li>
+    <li><strong>The CCPS dividend (new).</strong> Up to ₹924 cr<sup>d</sup> is payable to Blackstone and Anchorage if the stock is at or below ₹717 on the mandatory conversion date (about mid-2028). That is about ₹17 a share<sup>d</sup> of book. It costs nothing above ₹825. It turns a weak share price at conversion into a direct transfer from other shareholders.</li>
+    <li><strong>Dilution before deployment.</strong> EPS falls 12–20% and ROE drops to about 14–16%<sup>d</sup> until the ₹6,414 cr is lent out. The 30% earmarked for debt repayment softens this. The consensus has cut FY28 EPS by only 4%.</li>
+    <li><strong>Deal execution.</strong> A special resolution is needed on 4 Dec, plus CCI approval (none found yet) and exchange in-principle approvals (exchanges have already queried the notice once). The SAST sequencing of warrants versus CCPS is still unaddressed. The promoter warrants (₹948 cr) are optional: 75% of that money arrives only if the promoters exercise.</li>
+    <li><strong>Overhangs.</strong> Fairfax is gone. Capital Group's remaining ~0.5%<sup>d</sup> and Blackstone's eventual exit in 4–6 years are future supply. Blackstone's 6-month statutory lock-in on CCPS-derived shares is short.</li>
+    <li><strong>Growth above guidance.</strong> AUM grew 14.9% in H1 alone, with gold +90% YoY on a high gold price. Growth at this speed is how 2024 started.</li>
+  </ul>
+
+  <!-- ── 11. RATING TRIGGERS ──────────────────────────────────────── -->
+  <h2>What would change the rating</h2>
+  <h3>The 10 Nov triggers, tested</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Trigger (10 Nov)</th><th style="text-align:left">Test</th><th>Outcome</th></tr></thead>
+    <tbody>
+      <tr><th>Add more aggressively: EGM passes on 4 Dec and CCI clears</th><td style="text-align:left">EGM not yet held; no CCI order found</td><td>Pending</td></tr>
+      <tr><th>… no adverse CCPS terms</th><td style="text-align:left">Notice discloses a preferential dividend of up to ₹108 per CCPS (~12% p.a.) below ₹717, nil above ₹825. A cost only on the downside, but not neutral</td><td class="dn">Not met (judged mildly adverse)</td></tr>
+      <tr><th>… stock at or below ₹602</th><td style="text-align:left">Closed below ₹602 on 26, 27 and 30 Nov (₹577.95)</td><td class="up">Met</td></tr>
+      <tr><th>… gold GNPA under 1.2% in Q3 FY27</th><td style="text-align:left">Q3 not reported (due by 14 Feb 2027)</td><td>Pending</td></tr>
+      <tr><th>Downgrade to Hold: gold or consolidated GNPA &gt; 2%</th><td style="text-align:left">No new data; Q2 was 0.90% / 1.48%</td><td>Not triggered</td></tr>
+      <tr><th>… ROA below 2.5% annualised</th><td style="text-align:left">No new data; Q2 3.2%</td><td>Not triggered</td></tr>
+      <tr><th>… deal voted down or blocked</th><td style="text-align:left">Vote on 4 Dec; nothing adverse filed</td><td>Not triggered</td></tr>
+      <tr><th>… price reaches the consensus target (₹754) with no upgrades</th><td style="text-align:left">₹577.95, and targets were raised</td><td>Not triggered</td></tr>
+      <tr><th>Downgrade to Sell: RBI action / credit cost ≫ 1.7%</th><td style="text-align:left">No RBI action; no new credit-cost data</td><td>Not triggered</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="delta"><strong>Outcome: Buy maintained.</strong> No trigger fired. The add trigger is met only on price; its two approval legs and the Q3 test are pending, and the CCPS terms are judged mildly adverse. No downgrade trigger has any new data to fire on. The real tests are the 4 Dec vote and the Q3 gold book.</p>
+  <h3>Triggers from here</h3>
+  <ul>
+    <li><strong>Add more aggressively:</strong> the EGM passes and CCI clears, the stock is at or below ₹602, and Q3 FY27 shows gold GNPA at or below 1.2% and consolidated GNPA at or below 1.5% despite the gold fall.</li>
+    <li><strong>Downgrade to Hold:</strong> gold GNPA above 2%, or consolidated GNPA above 2%. ROA below 2.5% annualised (ROE below 15% applies again from Q2 FY28). The deal is voted down, blocked or materially re-cut against minority holders. Or the price reaches the consensus target (₹790 today) with no further upgrades.</li>
+    <li><strong>Downgrade to Sell:</strong> any fresh RBI supervisory action on the gold-loan book, or credit cost well beyond the guided 1.7%.</li>
+  </ul>
+
+  <!-- ── 12. SOURCES ──────────────────────────────────────────────── -->
+  <h2>Sources</h2>
+  <ul>
+    <li><strong>Preferential issue (primary):</strong> BSE filings: board-meeting outcome and press release, 10 Nov 2026; <strong>EGM notice and explanatory statement, 12 Nov 2026</strong> (floor price and valuers, CCPS dividend terms, objects and use of proceeds, lock-in, investor rights, Item 4); clarification and amendment, 28 Nov 2026. All were read from bseindia.com.</li>
+    <li><strong>Fairfax exit (primary):</strong> FIH Mauritius SAST Reg 29(2) disclosure dated 20 Nov 2026 (5,82,13,166 shares sold on 17–18 Nov, on market, nil after). Block and bulk deal records for 18 and 26 Nov from Trendlyne's bulk/block-deal page.</li>
+    <li><strong>Ratings and board (primary):</strong> ICRA outlook revision (filed 19 Nov), Moody's affirmation (action 25 Nov, filed 26 Nov), director resignation (23 Nov), all BSE filings.</li>
+    <li><strong>Q2 FY27 (primary, carried):</strong> results press release, investor presentation and earnings-call transcript of 15 Oct 2026. Crisil rationale, 6 Nov 2026.</li>
+    <li><strong>Brokers:</strong> Trendlyne consensus page (S&amp;P Capital IQ), fetched 30 Nov 2026: target ₹790, range ₹650–880, 6 analysts, 7/30/60/90-day revisions, FY27/FY28 EPS. Trendlyne research-report list (Motilal Oswal ₹850, 10 Nov). DAM Capital ₹880 from <a href="https://www.businesstoday.in/markets/stocks/story/iifl-finance-shares-jump-as-dam-capital-gives-thumbs-up-for-blackstone-stake-buy-566764-2026-11-11">Business Today, 11 Nov</a>. HSBC ₹810 from Zee Business coverage, via web search; the page itself returned 403 and was not read.</li>
+    <li>Trendlyne monthly mutual-fund disclosure, <strong>Oct 2026</strong> (80 schemes), via tools/mf-holdings.py and tools/fundtable.py. Value held is at ₹577.95; scheme AUM is derived at the 30 Oct close of ₹527.65.</li>
+    <li>Screener.in (consolidated), fetched 30 Nov 2026: key data, results and shareholding to Sep-26 (unchanged since 10 Nov), filing list. Peer fundamentals from Screener on 10 Nov, re-based to 30 Nov closes.</li>
+    <li>Yahoo Finance chart API (IIFL.NS, MUTHOOTFIN.NS, MANAPPURAM.NS, SHRIRAMFIN.NS, ^NSEI, GC=F): daily closes and volumes to 30 Nov 2026, six-month liquidity.</li>
+    <li>Web search: gold-loan stocks on 18 Nov (Kotak Neo, Angel One), the Fairfax block (reported ₹611 floor; Reuters via DealStreetAsia), CCI and proxy-advisor status (nothing found).</li>
+    <li><strong>Carried from the 13 Oct deep dive:</strong> RBI gold-loan directions; the 2024 RBI order and its lifting.</li>
+  </ul>
+
+  <div class="foot">Generated 30 Nov 2026 (refresh of the 10 Nov 2026 note; Buy maintained) · Price basis ₹577.95 (NSE close 30 Nov 2026, Yahoo IIFL.NS) · Consensus target ₹790 (Trendlyne, 6 analysts, fetched 30 Nov) · Results: Q2 FY27 declared 15 Oct 2026; Q3 FY27 due by 14 Feb 2027, date not yet filed · ⚠ verify: EGM outcome (4 Dec) and CCI approval (none found); HSBC target from secondary coverage; three of six brokers unnamed; SAST sequencing of warrants vs CCPS unaddressed; ROE for Q3/Q4 FY26 not sourced; Nov-2026 MF disclosure not yet published; Capital Group's residual stake derived; pro-forma, market-cap, P/BV, P/E and CCPS-dividend figures derived <sup>d</sup>. Not investment advice.</div>
+</div>
+</body>
+</html>
