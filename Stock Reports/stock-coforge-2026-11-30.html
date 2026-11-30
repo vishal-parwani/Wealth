@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coforge Limited (NSE: COFORGE) | Stock Research</title>
+
+<!-- ── Machine-readable meta (template v2) ─────────────────────────────
+     Required: ticker, name, generated, price
+     rating   : Buy | Hold | Sell   — nothing else
+     risk     : high               — omit entirely for ordinary risk
+     hasgaps  : true               — omit/false when fully primary-sourced
+------------------------------------------------------------------------->
+<meta name="type"      content="stock">
+<meta name="ticker"    content="COFORGE">
+<meta name="exchange"  content="NSE">
+<meta name="name"      content="Coforge Limited">
+<meta name="sector"    content="IT Services">
+<meta name="rating"    content="Hold">
+<meta name="generated" content="2026-11-30">
+<meta name="price"     content="2099.90">
+<meta name="target"    content="2195">
+<meta name="targetsrc" content="consensus · 36 brokers">
+<meta name="hasgaps"   content="true">
+
+<style>
+  /* ── Type scale & palette ─────────────────────────────────────────────
+     Serif display for headings, system UI sans for body, tabular numerals
+     for every figure. All system fonts — no network, no CSP issues, and
+     instant render inside the app's sandboxed iframe.                    */
+  :root{
+    --paper:#fcfcfa;      /* page                */
+    --card:#ffffff;       /* raised surfaces     */
+    --ink:#1a1f28;        /* primary text        */
+    --ink2:#4a5462;       /* secondary text      */
+    --ink3:#7b8694;       /* labels, captions    */
+    --line:#e6e4de;       /* hairlines           */
+    --line2:#f0efea;      /* inner table rules   */
+    --accent:#0f6e62;     /* teal — links, rules */
+    --soft:#f1f7f6;       /* accent tint         */
+    --warn:#a35a09;       /* amber — cautions    */
+    --warnbg:#fdf7ee;
+    --up:#12734f;
+    --dn:#b3261e;
+    --serif:"Iowan Old Style","Charter","Bitstream Charter","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.62 var(--sans);
+    font-variant-numeric:tabular-nums;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:36px 24px 72px}
+
+  /* ── Masthead ─────────────────────────────────────────────────────── */
+  .kicker{color:var(--ink3);font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;font-weight:600}
+  h1{font-family:var(--serif);font-size:2rem;line-height:1.15;margin:.28em 0 .12em;letter-spacing:-.01em;font-weight:600}
+  h1 .tik{color:var(--ink3);font-weight:400;font-size:1.15rem;font-family:var(--sans);letter-spacing:0}
+  .subline{color:var(--ink2);font-size:.9rem;margin:.2em 0 1.1em}
+  .rating-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:1.6em}
+  .badge{display:inline-block;border-radius:5px;padding:5px 13px;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+  .badge-buy{background:#e6f2ec;color:#0d5c40;box-shadow:inset 0 0 0 1px #bfdccf}
+  .badge-hold{background:#fbf2e3;color:#8a5a10;box-shadow:inset 0 0 0 1px #eddcbd}
+  .badge-sell{background:#fbeae9;color:#9c211b;box-shadow:inset 0 0 0 1px #f0cbc8}
+  .risk-tag{display:inline-block;border-radius:5px;padding:5px 11px;font-size:.72rem;font-weight:700;
+            letter-spacing:.05em;text-transform:uppercase;background:#f4f1fb;color:#5b4a94;box-shadow:inset 0 0 0 1px #ded6f2}
+
+  /* ── Headings ─────────────────────────────────────────────────────── */
+  h2{font-family:var(--serif);font-size:1.22rem;font-weight:600;margin:2.4em 0 .7em;padding-bottom:.34em;
+     border-bottom:2px solid var(--accent);letter-spacing:-.005em}
+  h2:first-of-type{margin-top:1.6em}
+  h3{font-size:.82rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);margin:1.7em 0 .5em}
+  p{margin:0 0 1em}
+  a{color:var(--accent)}
+
+  /* ── Key-data grid (the top table) ────────────────────────────────── */
+  .kd{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+      border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 1.5em}
+  .kd div{background:var(--card);padding:11px 13px}
+  .kd .k{display:block;font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);font-weight:700;margin-bottom:3px}
+  .kd .v{font-size:1.02rem;font-weight:600;line-height:1.25}
+  .kd .v small{font-weight:500;color:var(--ink2);font-size:.8rem}
+  .up{color:var(--up)}.dn{color:var(--dn)}
+
+  /* ── Tables ───────────────────────────────────────────────────────── */
+  table{width:100%;border-collapse:collapse;font-size:.9rem;margin:0 0 1.2em}
+  thead th{font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);font-weight:700;
+           text-align:right;padding:8px 10px;border-bottom:1.5px solid var(--line)}
+  thead th:first-child{text-align:left}
+  tbody th{text-align:left;font-weight:600;padding:9px 10px;border-bottom:1px solid var(--line2);color:var(--ink)}
+  tbody td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line2)}
+  tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
+  tbody tr.total th,tbody tr.total td{border-top:1.5px solid var(--line);font-weight:700}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:4px 10px;margin-bottom:1.4em}
+
+  /* ── Callouts ─────────────────────────────────────────────────────── */
+  .callout{background:var(--soft);border-left:3px solid var(--accent);padding:14px 17px;border-radius:0 9px 9px 0;margin:1.3em 0;font-size:.94rem}
+  .callout.warn{border-left-color:var(--warn);background:var(--warnbg)}
+  .callout p:last-child{margin-bottom:0}
+
+  /* ── Collapsible full fund-holdings list ──────────────────────────── */
+  .fundlist{margin:-.6em 0 1.4em}
+  .fundlist>summary{cursor:pointer;display:inline-block;list-style:none;font-size:.8rem;font-weight:700;
+                    letter-spacing:.04em;color:var(--accent);padding:6px 12px;border:1px solid var(--line);
+                    border-radius:20px;background:var(--card);user-select:none}
+  .fundlist>summary::-webkit-details-marker{display:none}
+  .fundlist>summary::before{content:'+ ';font-weight:800}
+  .fundlist[open]>summary::before{content:'– ';font-weight:800}
+  .fundlist>summary:hover{background:var(--soft)}
+  .fundlist[open]>summary{margin-bottom:.9em}
+
+  /* ── News / governance ────────────────────────────────────────────── */
+  .news{list-style:none;padding:0;margin:0 0 1.2em}
+  .news li{padding:11px 0;border-bottom:1px solid var(--line2);display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:baseline}
+  .news li:last-child{border-bottom:none}
+  .news .date{font-size:.74rem;color:var(--ink3);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+  .people{display:grid;gap:10px;margin-bottom:1.2em}
+  .person{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+  .person .nm{font-weight:700}
+  .person .rl{font-size:.76rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em;font-weight:700;margin-bottom:4px}
+
+  .delta{font-size:.83rem;color:var(--ink3);margin:-.6em 0 1.3em}
+  ul{padding-left:1.15em;margin:0 0 1.1em}
+  li{margin:.4em 0}
+  .foot{margin-top:3em;padding-top:1.1em;border-top:1px solid var(--line);color:var(--ink3);font-size:.79rem;line-height:1.55}
+
+  @media (max-width:640px){
+    .wrap{padding:24px 16px 56px}
+    h1{font-size:1.55rem}
+    .kd{grid-template-columns:repeat(2,1fr)}
+    .news li{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">Stock Research · IT Services · 30 Nov 2026</div>
+  <h1>Coforge Limited <span class="tik">· NSE: COFORGE</span></h1>
+  <div class="subline">The market bought the Q2 miss: brokers lifted targets for the record $1.04 bn of deals and the raised margin guide, and the stock is up 10.5% since results, ahead of the Nifty IT. Two events landed today. Coforge joined the MSCI India Standard index, and the six-month lock-up on the Encora sellers' shares, led by Advent's roughly 20%, expired. Q3 is not due until late January.</div>
+  <div class="rating-row">
+    <span class="badge badge-hold">Hold</span>
+  </div>
+
+  <!-- ── 1. KEY DATA ──────────────────────────────────────────────── -->
+  <div class="kd">
+    <div><span class="k">Share price</span><span class="v">₹2,099.9</span></div>
+    <div><span class="k">52W range</span><span class="v">₹1,008 – ₹2,186</span></div>
+    <div><span class="k">Market cap</span><span class="v">₹93,049 cr<sup>d</sup></span></div>
+    <div><span class="k">Dividend yield</span><span class="v">0.57%</span></div>
+    <div><span class="k">TTM P/E</span><span class="v">42.9x</span></div>
+    <div><span class="k">P/BV</span><span class="v">4.2x<sup>d</sup> <small>on Sep-26 book</small></span></div>
+    <div><span class="k">Net debt <small>· Sep 26</small></span><span class="v">₹3,718 cr<sup>d</sup></span></div>
+    <div><span class="k">Debt / equity <small>· Sep 26</small></span><span class="v">0.25x<sup>d</sup></span></div>
+    <div><span class="k">Avg daily volume <span style="font-weight:400;color:var(--ink3)">· 6M</span></span><span class="v">33.0 L sh</span></div>
+    <div><span class="k">Avg daily turnover <span style="font-weight:400;color:var(--ink3)">· 6M</span></span><span class="v">₹584.7 cr</span></div>
+  </div>
+  <div class="delta">No new balance sheet since the last note. The 30 Sep figures from the Q2 factsheet still apply: borrowings of ₹5,646 cr, cash and bank of ₹1,928 cr, net debt of <strong>₹3,718 cr</strong>, and attributable equity of ₹22,362 cr<sup>d</sup>, almost all of it goodwill and acquired intangibles. Screener now shows Sep-26 borrowings of ₹6,026 cr and cash of ₹1,874 cr, which puts net debt at ₹4,152 cr. The ₹380 cr gap is probably lease liabilities, which the factsheet keeps outside borrowings (not verified). This note stays on the factsheet basis. ESOP allotments on 21 Nov took the share count to <strong>44,31,10,688</strong>, and market cap and P/BV use that figure. The six-month volume average includes today's MSCI rebalancing session of about 3.46 cr shares, roughly ten times a normal day. Without it the average is about 30.4 lakh shares<sup>d</sup>.</div>
+
+  <!-- ── 2. VERDICT ───────────────────────────────────────────────── -->
+  <h2>Verdict</h2>
+  <div class="callout">
+    <p><strong>Results status.</strong> Q2 FY27 (Sep quarter) is the latest declared quarter, filed 23 Oct 2026. The Q3 board date has not been filed. Going by past years it falls in the last week of January. Coforge has scheduled an analyst and investor call on AI initiatives for <strong>9 Dec 2026, 17:00 IST</strong>. That call is a strategy session, not a results meeting.</p>
+    <ul>
+      <li><strong>Reaction to Q2.</strong> On Monday 26 Oct the stock opened lower and touched ₹1,812 (−4.6%) on the PAT miss. It reversed to close at <strong>₹1,993 (+4.9%)</strong>. Brokers looked past the one-offs to the record deal intake and the raised EBIT guide. The stock reached ₹2,099 by 2 Nov and made a 52-week high of ₹2,185.6 intraday on 25 Nov.</li>
+      <li><strong>Brokers raised targets.</strong> Motilal Oswal moved to ₹2,370 from ₹2,200, ICICI Securities to ₹2,290 from ₹1,950, Emkay to ₹2,100 from ₹2,000, and JM Financial to ₹2,115. UBS (₹2,460), Nomura (₹2,300) and Jefferies (₹2,230, EPS up 3–5%) are Buy in press reports. Citi stays at Sell, ₹1,750. Trendlyne's consensus target rose to <strong>₹2,195 from ₹2,017</strong> (36 analysts) and FY27 consensus EPS to ₹58.98 from ₹58.2.</li>
+      <li><strong>Price vs IT peers, 23 Oct → 30 Nov.</strong> Coforge <strong>+10.5%</strong>, Persistent +12.5%, LTIMindtree +5.9%, Infosys +2.7%, Mphasis −1.4%, Nifty IT +4.5%. Coforge beat the sector but lagged the Nifty 50's +15.7% rebound (Yahoo closes).</li>
+      <li><strong>Block-deal scare (26–27 Nov).</strong> CNBC-TV18 reported that Advent entities would sell about 10% of Coforge in block trades. The stock fell as much as 6% intraday to ₹1,945.6 and closed −2.9% at ₹2,000. Advent called the speculation "unfounded" and said it remains "a committed and active shareholder". The stock recovered 3.5% the next day. No block deal has been reported.</li>
+      <li><strong>MSCI inclusion and lock-up expiry (30 Nov).</strong> MSCI announced on 11 Nov that Coforge joins the India Standard index after today's close. Nuvama estimated about $630 mn of passive buying, against about $97 mn leaving with the Smallcap index exit. The same day, the six-month lock-up on the shares issued to Encora's sellers expired. Those are about 9.4 cr shares at ₹1,815.91, roughly 20% of equity, by press accounts. Today about 3.46 cr shares traded. The stock fell about 4% intraday to ₹1,982, then closed at its high of <strong>₹2,099.90 (+1.4%)</strong> as the index buying arrived.</li>
+      <li><strong>Deals.</strong> No new contract announcement since 23 Oct. Filings in November are product and partner releases: BridgeCX, Coforge joining SpaceX's partner network to deploy Grok, Nuuron security agents, an ET AI product award, and AWS forward-deployed-engineering competency. Management guided about eight more large deals in Q3; that test comes in January.</li>
+    </ul>
+  </div>
+  <p><strong>Hold. The business case has firmed since Q2. The market treated the PAT miss as noise, brokers raised targets, and the deal engine is the strongest in mid-cap IT. But at ₹2,100 the stock sits only 4.5% below the ₹2,195 consensus and trades at 35.6x FY27E. From tomorrow about a fifth of the register is free to sell. Keep the position; don't add into the overhang.</strong></p>
+  <div class="callout">
+    <p><strong>What changed since 23 Oct 2026.</strong> The price rose from ₹1,900.50 to ₹2,099.90 (+10.5%). The rating stays <strong>Hold</strong>. None of the last note's triggers fired. The upgrade route through Q3 is untested until late January, and the ₹1,700 pullback never came: the low since results is ₹1,812 intraday on 26 Oct. No sell trigger fired either. There was no board or senior-management departure, no cut to guidance, and no Q3 print. The last note listed three unknowns, and all three are now answered:</p>
+    <ul>
+      <li>The market's reaction to the miss turned out to be a rally.</li>
+      <li>Broker revisions are out, and they are upward.</li>
+      <li>The Encora consideration shares carried a <strong>six-month lock-up ending 30 Nov</strong>. Press reports confirm this; it is not from a filing.</li>
+    </ul>
+    <p>The Oct-2026 MF disclosure shows active funds adding while arbitrage books unwound. The consensus target rose 8.8%, less than the share price, so implied upside narrowed from 6.2% to 4.5%.</p>
+  </div>
+  <p><strong>Why not Buy.</strong> The re-rating has already happened. At ₹2,100 the stock is on 35.6x FY27 and 27.7x FY28 consensus EPS<sup>d</sup>, against 32.7x and 26.7x at the last note. EPS estimates barely moved (FY27 +1.3%) while the price rose 10.5%. The bull case still rests on three promised outcomes that Q3 has to show: hedge losses falling, exceptional costs going to zero, and Encora growing at the group rate. Supply is now the near-term issue. Advent's denial covered an "imminent" sale, not a sale at any point, and a private-equity seller sitting about 16% above its ₹1,815.91 entry price, with the lock-up gone, is a standing overhang. Today's MSCI buying was a one-day event. A block at a discount is the likeliest route to a better entry price.</p>
+  <p><strong>Why not Sell.</strong> Nothing fundamental has weakened since the Q2 print. Three IT-specialist brokers back the name, with Motilal Oswal at ₹2,370, CLSA's high-conviction Outperform (₹2,522 per one press report) and Jefferies naming it a preferred IT pick. Index inclusion broadens the foreign holder base just as the PE seller may exit. The order book ($2.38 bn, +45% YoY) and the raised 16% EBIT guide stand. <strong>For a holder, keep the position.</strong> A block deal that takes the price toward ₹1,820, which is 24x FY28E, with the thesis intact would be the level to add.</p>
+
+  <!-- ── 3. BROKER ESTIMATES & FORWARD MULTIPLE ───────────────────── -->
+  <h2>Broker estimates</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Broker</th><th>Rating</th><th>Target</th><th>vs spot</th><th>Dated</th></tr></thead>
+    <tbody>
+      <tr><th>CLSA <span style="color:var(--ink3);font-weight:400">(press)</span></th><td>Outperform</td><td>₹2,522 <span style="font-size:.7rem;font-weight:700;color:var(--warn);background:var(--warnbg);border-radius:4px;padding:1px 6px">unreconciled</span></td><td class="up">+20.1%</td><td>18 Nov 26</td></tr>
+      <tr><th>Motilal Oswal</th><td>Buy</td><td>₹2,370</td><td class="up">+12.9%</td><td>24 Oct 26</td></tr>
+      <tr><th>ICICI Securities</th><td>Buy</td><td>₹2,290</td><td class="up">+9.1%</td><td>24 Oct 26</td></tr>
+      <tr><th>Emkay</th><td>Buy</td><td>₹2,100</td><td>0.0%</td><td>24 Oct 26</td></tr>
+      <tr><th>UBS <span style="color:var(--ink3);font-weight:400">(press)</span></th><td>Buy</td><td>₹2,460</td><td class="up">+17.1%</td><td>26 Oct 26</td></tr>
+      <tr><th>Nomura <span style="color:var(--ink3);font-weight:400">(press)</span></th><td>Buy</td><td>₹2,300</td><td class="up">+9.5%</td><td>26 Oct 26</td></tr>
+      <tr><th>Jefferies <span style="color:var(--ink3);font-weight:400">(press)</span></th><td>Buy</td><td>₹2,230</td><td class="up">+6.2%</td><td>26 Oct 26</td></tr>
+      <tr><th>JM Financial <span style="color:var(--ink3);font-weight:400">(press)</span></th><td>Add</td><td>₹2,115</td><td class="up">+0.7%</td><td>26 Oct 26</td></tr>
+      <tr><th>Nirmal Bang <span style="color:var(--ink3);font-weight:400">(press)</span></th><td>Hold</td><td>₹2,150</td><td class="up">+2.4%</td><td>Oct 26</td></tr>
+      <tr><th>Citi <span style="color:var(--ink3);font-weight:400">(press)</span></th><td>Sell</td><td>₹1,750</td><td class="dn">−16.7%</td><td>26 Oct 26</td></tr>
+      <tr><th>Axis Direct</th><td>Buy</td><td>₹1,980</td><td class="dn">−5.7%</td><td>29 Sep 26</td></tr>
+      <tr><th>Prabhudas Lilladher</th><td>Buy</td><td>₹2,120</td><td class="up">+1.0%</td><td>18 Sep 26</td></tr>
+      <tr class="total"><th>Consensus (n=36)</th><td>—</td><td>₹2,195</td><td class="up">+4.5%</td><td>30 Nov 26</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="kd" style="grid-template-columns:repeat(3,1fr)">
+    <div><span class="k">Forward P/E (FY27E)</span><span class="v">35.6x<sup>d</sup></span></div>
+    <div><span class="k">Forward P/E (FY28E)</span><span class="v">27.7x<sup>d</sup></span></div>
+    <div><span class="k">Consensus EPS FY27E</span><span class="v">₹58.98</span></div>
+  </div>
+  <div class="delta">The target is <strong>Trendlyne's 36-analyst consensus of ₹2,195.06</strong>, read on 30 Nov 2026: median ₹2,255, range ₹1,267–₹2,750, up from ₹2,017 at the last note. The recommendation mix is 25 Strong Buy, 6 Buy, 1 Hold, 1 Sell and 3 Strong Sell. Consensus EPS is ₹58.98 for FY27 (19 analysts) and ₹75.89 for FY28 (29), against ₹58.2 and ₹71.3 a month ago. FY28 went up more because of the 17% EBIT guide. Q3 consensus is revenue of ₹6,398 cr and EPS of ₹15.38, but only five analysts contribute. For reference, Q2 consensus EPS was ₹14.72 against an actual ₹13.19. Forward P/E is <sup>d</sup>derived from spot ÷ consensus EPS. The Motilal Oswal, ICICI Securities and Emkay notes are listed on Trendlyne. The UBS, Nomura, Jefferies, JM Financial and Citi figures come from a post-results press round-up of 26 Oct, and Nirmal Bang's from a search excerpt. CLSA's ₹2,522 comes from one Business Today report of 18 Nov whose page refused to open, and no second source confirms it, hence the unreconciled chip. Two targets now sit below spot, Axis Direct's and Citi's. Axis's dates from before the results.</div>
+
+  <!-- ── 5. FINANCIALS ────────────────────────────────────────────── -->
+  <h2>Financials</h2>
+  <h3>Annual · consolidated, ₹ cr</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>₹ crore</th><th>FY24</th><th>FY25</th><th>FY26</th></tr></thead>
+    <tbody>
+      <tr><th>Revenue</th><td>9,009</td><td>12,073</td><td>16,403</td></tr>
+      <tr><th>Growth</th><td>+12.4%</td><td>+34.0%</td><td>+35.9%</td></tr>
+      <tr><th>EBITDA</th><td>1,447</td><td>1,694</td><td>2,936</td></tr>
+      <tr><th>Growth</th><td>+12.9%</td><td>+17.1%</td><td>+73.3%</td></tr>
+      <tr><th>EBITDA margin</th><td>16.1%</td><td>14.0%</td><td>17.9%</td></tr>
+      <tr><th>PAT</th><td>836</td><td>936</td><td>1,745</td></tr>
+      <tr><th>Growth</th><td>+12.2%</td><td>+12.0%</td><td>+86.4%</td></tr>
+      <tr><th>Free cash flow</th><td>644</td><td>680</td><td>1,197</td></tr>
+      <tr class="total"><th>EPS (₹)</th><td>26.14</td><td>24.29</td><td>46.33</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">These figures are unchanged since the last note; no new period has been reported. FY26 PAT is flattered by tax. The effective rate was 13%, because Q4 booked a −7% rate. Normalised at 24%, FY26 PAT would be about ₹1,520 cr<sup>d</sup>. For H1 FY27, revenue is ₹11,699 cr<sup>d</sup> and attributable PAT ₹1,107 cr<sup>d</sup>. Consensus FY27 revenue is ₹24,794 cr (35 analysts), which implies H2 revenue of about ₹13,095 cr<sup>d</sup>, or about ₹6,550 cr a quarter. That is 6% above Q2.</div>
+
+  <h3>Quarterly — last 4 · consolidated, ₹ cr</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>₹ crore</th><th>Q3 FY26</th><th>Q4 FY26</th><th>Q1 FY27</th><th>Q2 FY27</th></tr></thead>
+    <tbody>
+      <tr><th>Revenue</th><td>4,232</td><td>4,450</td><td>5,528</td><td>6,171</td></tr>
+      <tr><th>YoY growth</th><td>+29.9%</td><td>+30.0%</td><td>+49.2%</td><td class="up">+53.7%</td></tr>
+      <tr><th>EBITDA</th><td>723</td><td>876</td><td>1,058</td><td>1,223</td></tr>
+      <tr><th>EBITDA margin</th><td>17.1%</td><td>19.7%</td><td>19.1%</td><td>19.8%</td></tr>
+      <tr><th>Interest</th><td>42</td><td>40</td><td class="dn">87</td><td class="dn">108</td></tr>
+      <tr><th>Depreciation &amp; amortisation</th><td>171</td><td>180</td><td class="dn">241</td><td class="dn">285</td></tr>
+      <tr><th>PAT (pre-minority)</th><td>297</td><td>666</td><td>532</td><td>605</td></tr>
+      <tr><th>YoY growth</th><td>+16.0%</td><td>+116.9%</td><td>+49.4%</td><td>+42.4%</td></tr>
+      <tr><th>PAT attributable (company)</th><td><span style="color:var(--ink3)">n/a</span></td><td><span style="color:var(--ink3)">n/a</span></td><td>518.6</td><td>588.1</td></tr>
+      <tr><th>Net margin</th><td>7.0%</td><td>15.0%</td><td>9.6%</td><td>9.8%</td></tr>
+      <tr class="total"><th>EPS (₹)</th><td>7.47</td><td>18.23</td><td>11.71</td><td>13.27</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Figures are from Screener (re-fetched 30 Nov; unchanged) and the PAT-attributable row from Coforge's factsheet. Screener shows profit before minority interest. Company PAT plus minority interest reconciles to Screener's figure in both FY27 quarters (₹518.6 + 13.1 ≈ ₹532 cr; ₹588.1 + 16.8 ≈ ₹605 cr). Screener's EBITDA of ₹1,223 cr sits below the company's ₹1,270 cr (20.6%) because Screener puts the ₹46.5 cr FX loss above the EBITDA line. <strong>Read EPS, not PAT.</strong> Q2 EPS of ₹13.3 rose 18% YoY on a roughly one-third larger share count. The Q2 drags were ₹145 cr of acquired-intangible amortisation, ₹84 cr of net interest, ₹56 cr of exceptional integration costs and a ₹97 cr hedge loss in revenue. The last two are guided to fade from Q3, and the CFO's indication of ₹19–20 Q4 EPS depends on that.</div>
+
+  <!-- ── 6. MUTUAL FUND HOLDINGS ──────────────────────────────────── -->
+  <h2>Mutual fund holdings <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· Oct 2026 disclosure</span></h2>
+  <div class="callout">
+    <p><strong>349 schemes</strong> hold 13.80 cr shares, worth <strong>₹28,978 cr</strong><sup>d</sup> at ₹2,099.9. That is 31.1% of equity<sup>d</sup>, still the broadest fund ownership in this library. The scheme count rose from 332, but shares held fell by a <strong>net 41.8 lakh</strong>. That fall is almost entirely <strong>arbitrage funds unwinding</strong> their September build: arbitrage books net −65.3 lakh, led by Kotak Arbitrage at −32.4 lakh. Outside arbitrage, funds were net buyers of about +23.5 lakh shares<sup>d</sup>, and 140 schemes bought against 89 that sold. The disclosure is as of 31 Oct, so it captures the post-results rally but not the MSCI or Advent news.</p>
+  </div>
+  <h3>Top 5 holders by value held</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Scheme</th><th>Category</th><th>Shares</th><th>Value held<br>₹ cr<sup>d</sup></th><th>% of scheme</th><th>Scheme AUM<br>₹ cr<sup>d</sup></th><th>Chg Oct</th></tr></thead>
+    <tbody>
+      <tr><th>HDFC Mid Cap Regular Gr</th><td>Mid Cap</td><td>1,56,20,600</td><td>3,280</td><td>3.17%</td><td>1,03,475</td><td>unch</td></tr>
+      <tr><th>Motilal Oswal Midcap Reg Gr</th><td>Mid Cap</td><td>1,24,88,926</td><td>2,623</td><td>6.44%</td><td>40,723</td><td>unch</td></tr>
+      <tr><th>SBI Aggressive Hybrid Fund Reg IDCW-P</th><td>Aggressive Hybrid</td><td>90,00,000</td><td>1,890</td><td>2.14%</td><td>88,314</td><td>unch</td></tr>
+      <tr><th>UTI Flexi Cap Reg Gr</th><td>Flexi Cap</td><td>47,63,500</td><td>1,000</td><td>4.35%</td><td>22,995</td><td class="dn">−84,250</td></tr>
+      <tr><th>DSP Midcap Reg Gr</th><td>Mid Cap</td><td>45,39,422</td><td>953</td><td>4.92%</td><td>19,375</td><td>unch</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Value held is at ₹2,099.9. Scheme AUM is <sup>d</sup>derived as value ÷ weight. The top five are the same funds as in September. Four held their share counts, so their rising portfolio weights are the price move. Motilal Oswal Midcap is now 6.44% of its fund, the conviction holder. Active buyers in October:</div>
+  <ul>
+    <li>HSBC Midcap (+11.3 lakh, now 4.05%)</li>
+    <li>Tata Digital India (+8.6 lakh)</li>
+    <li>SBI Flexicap (+5.4 lakh), reversing part of its September sale</li>
+    <li>HSBC Large &amp; Mid Cap (+3.8 lakh)</li>
+    <li>New positions in Axis Flexi Cap (7.8 lakh shares) and Franklin India Technology</li>
+  </ul>
+  <p>Sellers were ICICI Pru Technology (−3.9 lakh), ICICI Pru Innovation (−3.2 lakh), Nippon India Vision Large &amp; Mid Cap (−3.0 lakh) and DSP Large &amp; Mid Cap (−2.7 lakh). <strong>Own holdings overlap: none</strong>, carried from the last note's portfolio check. Your Motilal Oswal Large &amp; Midcap is still not a disclosed holder. Helios, which you track, holds the stock in four schemes. Mid Cap added 55,096 shares and Large &amp; Mid Cap 20,150. Together they hold about ₹426 cr<sup>d</sup>, up from ₹371 cr.</p>
+  <details class="fundlist">
+    <summary>Show all 349 schemes holding this stock</summary>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Scheme</th><th>Shares</th><th>% of scheme</th><th>Chg Oct 2026</th></tr></thead>
+      <tbody>
+        <tr><th>HDFC Mid Cap Regular Gr</th><td>1,56,20,600</td><td>3.17%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Midcap Reg Gr</th><td>1,24,88,926</td><td>6.44%</td><td>unch</td></tr>
+        <tr><th>SBI Aggressive Hybrid Fund Reg IDCW-P</th><td>90,00,000</td><td>2.14%</td><td>unch</td></tr>
+        <tr><th>UTI Flexi Cap Reg Gr</th><td>47,63,500</td><td>4.35%</td><td class="dn">−84,250</td></tr>
+        <tr><th>DSP Midcap Reg Gr</th><td>45,39,422</td><td>4.92%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Flexicap Reg Gr</th><td>33,50,000</td><td>5.18%</td><td>unch</td></tr>
+        <tr><th>HSBC Midcap Reg Gr</th><td>33,18,018</td><td>4.05%</td><td class="up">+11,30,022</td></tr>
+        <tr><th>SBI Flexicap Reg Gr</th><td>31,44,000</td><td>2.97%</td><td class="up">+5,40,500</td></tr>
+        <tr><th>Axis Midcap Reg Gr</th><td>29,21,071</td><td>1.79%</td><td>unch</td></tr>
+        <tr><th>ICICI Pru Technology Reg Gr</th><td>24,14,802</td><td>3.75%</td><td class="dn">−3,88,373</td></tr>
+        <tr><th>Edelweiss Mid Cap Reg Gr</th><td>22,37,247</td><td>2.44%</td><td class="up">+57,418</td></tr>
+        <tr><th>Invesco India Contra Reg Gr</th><td>21,52,902</td><td>2.29%</td><td class="dn">−74,212</td></tr>
+        <tr><th>SBI Multicap Reg Gr</th><td>21,20,600</td><td>1.90%</td><td>unch</td></tr>
+        <tr><th>UTI Mid Cap Reg Gr</th><td>20,00,000</td><td>3.54%</td><td class="dn">−50,000</td></tr>
+        <tr><th>Invesco India Focused Reg Gr</th><td>18,54,238</td><td>5.85%</td><td>unch</td></tr>
+        <tr><th>Tata Digital India Reg Gr</th><td>17,19,314</td><td>3.52%</td><td class="up">+8,56,000</td></tr>
+        <tr><th>Sundaram Mid Cap Regular Gr</th><td>16,00,000</td><td>2.43%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Focused Gr</th><td>15,39,062</td><td>4.11%</td><td class="dn">−1,96,248</td></tr>
+        <tr><th>DSP Large & Mid Cap Fund Reg Gr</th><td>14,84,005</td><td>1.39%</td><td class="dn">−2,68,339</td></tr>
+        <tr><th>DSP ELSS Tax Saver Reg Gr</th><td>14,22,280</td><td>1.87%</td><td>unch</td></tr>
+        <tr><th>HDFC Large & Mid Cap Reg Gr</th><td>13,82,005</td><td>1.01%</td><td>unch</td></tr>
+        <tr><th>Helios Flexi Cap Reg Gr</th><td>13,64,488</td><td>3.08%</td><td>unch</td></tr>
+        <tr><th>Axis Large & Mid Cap Reg Gr</th><td>13,62,180</td><td>1.71%</td><td>unch</td></tr>
+        <tr><th>Franklin India Mid Cap Reg Gr</th><td>13,25,747</td><td>2.33%</td><td>unch</td></tr>
+        <tr><th>DSP Flexi Cap Fund IDCW-P</th><td>12,86,411</td><td>2.28%</td><td class="dn">−60,398</td></tr>
+        <tr><th>Nippon India ETF Nifty IT</th><td>12,09,214</td><td>6.54%</td><td class="dn">−80,817</td></tr>
+        <tr><th>SBI Technology Opportunities Reg IDCW-P</th><td>12,00,000</td><td>5.48%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Mid Cap Reg Gr</th><td>11,95,345</td><td>3.14%</td><td class="up">+20,099</td></tr>
+        <tr><th>Axis Small Cap Fund Reg Gr</th><td>11,29,938</td><td>0.79%</td><td>unch</td></tr>
+        <tr><th>360 ONE Focused Reg Gr</th><td>10,48,168</td><td>3.30%</td><td>unch</td></tr>
+        <tr><th>ICICI Pru Balanced Adv Reg Gr</th><td>10,25,974</td><td>0.29%</td><td>unch</td></tr>
+        <tr><th>HDFC Multi Cap Reg Gr</th><td>10,00,000</td><td>1.07%</td><td class="dn">−2,00,000</td></tr>
+        <tr><th>Aditya BSL Digital India Gr</th><td>9,83,041</td><td>5.25%</td><td class="dn">−71,755</td></tr>
+        <tr><th>HSBC Large & Mid Cap Reg IDCW-P</th><td>8,58,661</td><td>3.01%</td><td class="up">+3,76,786</td></tr>
+        <tr><th>Nippon India Flexi Cap Reg Gr</th><td>8,17,784</td><td>1.86%</td><td>unch</td></tr>
+        <tr><th>SBI Innovative Opportunities Reg Gr</th><td>8,00,000</td><td>3.22%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Multi Cap Reg Gr</th><td>8,00,000</td><td>3.54%</td><td>unch</td></tr>
+        <tr><th>Sundaram large and Mid Cap Regular Gr</th><td>7,94,532</td><td>2.38%</td><td>unch</td></tr>
+        <tr><th>Axis Flexi Cap Reg Gr</th><td>7,81,745</td><td>1.22%</td><td class="up">new</td></tr>
+        <tr><th>Mahindra Manulife Mid Cap Reg Gr</th><td>7,65,870</td><td>3.20%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Flexi Cap Reg Gr</th><td>7,42,409</td><td>1.60%</td><td class="up">+50,320</td></tr>
+        <tr><th>Sundaram Agg Hybrid Regular Gr</th><td>7,38,849</td><td>1.73%</td><td>unch</td></tr>
+        <tr><th>SBI Dividend Yield Fund Reg Gr</th><td>7,00,000</td><td>1.84%</td><td>unch</td></tr>
+        <tr><th>Nippon India Vsn Lg & Md Cap Gr</th><td>7,00,000</td><td>1.95%</td><td class="dn">−3,00,000</td></tr>
+        <tr><th>SBI Quant Reg Gr</th><td>6,81,594</td><td>5.48%</td><td class="dn">−1,02,839</td></tr>
+        <tr><th>Axis Multicap Reg Gr</th><td>6,77,437</td><td>1.13%</td><td class="up">+1,28,954</td></tr>
+        <tr><th>HSBC Flexi Cap Reg Gr</th><td>6,40,757</td><td>2.34%</td><td>unch</td></tr>
+        <tr><th>Sundaram Services Reg Gr</th><td>6,29,453</td><td>2.61%</td><td>unch</td></tr>
+        <tr><th>Tata Arbitrage Reg Gr</th><td>6,16,075</td><td>0.51%</td><td class="dn">−1,91,900</td></tr>
+        <tr><th>Franklin India Large Cap Reg Gr</th><td>5,83,374</td><td>1.69%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Large & Mid Cap Reg Gr</th><td>5,70,788</td><td>2.14%</td><td>unch</td></tr>
+        <tr><th>Canara Robeco Mid Cap Reg Gr</th><td>5,33,131</td><td>2.25%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Multi-Cap Reg Gr</th><td>5,30,264</td><td>1.53%</td><td>unch</td></tr>
+        <tr><th>SBI MNC Reg IDCW-P</th><td>5,00,000</td><td>1.67%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Multi Asset Allc Reg Gr</th><td>4,84,465</td><td>1.34%</td><td>unch</td></tr>
+        <tr><th>Invesco India Multi Cap Reg Gr</th><td>4,81,982</td><td>2.32%</td><td class="dn">−22,087</td></tr>
+        <tr><th>Mahindra Manulife Small Cap Reg Gr</th><td>4,80,000</td><td>1.89%</td><td>unch</td></tr>
+        <tr><th>Franklin India Lrg & Md Cp Reg Gr</th><td>4,71,299</td><td>2.94%</td><td>unch</td></tr>
+        <tr><th>UTI Unit Linked Insurance Plan</th><td>4,56,000</td><td>1.91%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Arbitrage Reg Gr</th><td>4,48,875</td><td>0.33%</td><td class="dn">−1,53,425</td></tr>
+        <tr><th>UTI Focused Reg Gr</th><td>4,35,000</td><td>3.83%</td><td>unch</td></tr>
+        <tr><th>Bandhan Innovation Reg Gr</th><td>4,21,661</td><td>2.71%</td><td class="up">+40,652</td></tr>
+        <tr><th>WhiteOak Capital Mlt Ast Allc Reg Gr</th><td>4,18,773</td><td>0.92%</td><td>unch</td></tr>
+        <tr><th>Helios Mid Cap Reg Gr</th><td>4,15,007</td><td>3.50%</td><td class="up">+55,096</td></tr>
+        <tr><th>Motilal Oswal Focused Reg Gr</th><td>4,05,291</td><td>4.48%</td><td class="up">+14,350</td></tr>
+        <tr><th>Tata Aggressive Hybrid Reg Gr</th><td>4,00,000</td><td>2.05%</td><td class="dn">−1,00,000</td></tr>
+        <tr><th>ICICI Pru Flexi Cap Reg Gr</th><td>4,00,000</td><td>0.32%</td><td>unch</td></tr>
+        <tr><th>Invesco India Flexi Cap Reg Gr</th><td>3,96,378</td><td>1.48%</td><td class="dn">−55,317</td></tr>
+        <tr><th>Edelweiss Large & Mid Regular Gr</th><td>3,91,309</td><td>1.74%</td><td>unch</td></tr>
+        <tr><th>Nippon India Arbitrage Gr</th><td>3,52,925</td><td>0.40%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Nifty Midcap 150 Idx RegGr</th><td>3,51,382</td><td>1.82%</td><td class="up">+8,479</td></tr>
+        <tr><th>Nippon India Multi Asset Allc Reg Gr</th><td>3,51,215</td><td>0.40%</td><td>unch</td></tr>
+        <tr><th>HDFC Technology Reg Gr</th><td>3,50,030</td><td>4.65%</td><td class="dn">−7,500</td></tr>
+        <tr><th>Nippon India ETF Nifty Midcap 150</th><td>3,43,005</td><td>1.83%</td><td class="up">+13,728</td></tr>
+        <tr><th>SBI Arbitrage Reg Gr</th><td>3,41,525</td><td>0.15%</td><td class="dn">−5,05,400</td></tr>
+        <tr><th>DSP Focused Reg Gr</th><td>3,38,145</td><td>2.78%</td><td class="dn">−38,804</td></tr>
+        <tr><th>UTI MNC Reg Gr</th><td>3,25,000</td><td>2.62%</td><td class="dn">−50,000</td></tr>
+        <tr><th>WhiteOak Capital Bal Advtg Reg Gr</th><td>3,18,406</td><td>2.91%</td><td>unch</td></tr>
+        <tr><th>Sundaram Multi Cap Regular Gr</th><td>3,15,113</td><td>2.30%</td><td>unch</td></tr>
+        <tr><th>SBI ESG Exclusionary Strategy Reg Gr</th><td>3,00,000</td><td>1.22%</td><td>unch</td></tr>
+        <tr><th>DSP Multi Cap Reg Gr</th><td>2,97,421</td><td>2.17%</td><td class="dn">−1,75,652</td></tr>
+        <tr><th>TrustMF Small Cap Reg Gr</th><td>2,96,221</td><td>1.52%</td><td class="up">+90,490</td></tr>
+        <tr><th>Bajaj Finserv Large & Mid Cap Reg Gr</th><td>2,96,189</td><td>2.65%</td><td>unch</td></tr>
+        <tr><th>SBI Quality Reg Gr</th><td>2,82,600</td><td>2.20%</td><td class="up">+82,600</td></tr>
+        <tr><th>Edelweiss Balanced Adv Gr</th><td>2,80,937</td><td>0.45%</td><td>unch</td></tr>
+        <tr><th>Nippon India Innovation Reg Gr</th><td>2,75,989</td><td>1.99%</td><td class="dn">−25,000</td></tr>
+        <tr><th>Sundaram Business Cycle Reg Gr</th><td>2,75,933</td><td>3.52%</td><td>unch</td></tr>
+        <tr><th>Invesco India Large Cap Reg Gr</th><td>2,71,545</td><td>2.78%</td><td>unch</td></tr>
+        <tr><th>Altiva Hybrid Long-Short Reg Gr</th><td>2,71,225</td><td>0.45%</td><td>unch</td></tr>
+        <tr><th>Altiva Equity Ex-Top 100 L-S Reg Gr</th><td>2,66,043</td><td>3.44%</td><td class="up">+14,111</td></tr>
+        <tr><th>LIC MF Flexi Cap Reg Gr</th><td>2,65,231</td><td>5.39%</td><td class="up">+1,08,731</td></tr>
+        <tr><th>Sundaram Multi Asset Allc Reg Gr</th><td>2,50,528</td><td>1.64%</td><td class="dn">−5,442</td></tr>
+        <tr><th>Tata Multicap Reg Gr</th><td>2,46,830</td><td>1.50%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Multi Cap Reg Gr</th><td>2,44,403</td><td>1.14%</td><td>unch</td></tr>
+        <tr><th>Bandhan Mid Cap Reg Gr</th><td>2,39,680</td><td>1.95%</td><td class="up">+61,760</td></tr>
+        <tr><th>Mahindra Manulife Lrg & Md cap Reg Gr</th><td>2,37,500</td><td>1.78%</td><td class="up">+21,500</td></tr>
+        <tr><th>SBI Ret Benefit - Agrsv Pln Reg Gr</th><td>2,35,000</td><td>1.59%</td><td>unch</td></tr>
+        <tr><th>Invesco India ELSS Tax Saver Reg Gr</th><td>2,34,430</td><td>1.89%</td><td class="dn">−27,715</td></tr>
+        <tr><th>Nippon India Nifty Midcap 150 Idx Reg Gr</th><td>2,34,364</td><td>1.83%</td><td class="up">+3,719</td></tr>
+        <tr><th>Motilal Oswal Digital India Reg Gr</th><td>2,31,263</td><td>4.86%</td><td class="dn">−88,373</td></tr>
+        <tr><th>UTI Multi Cap Reg Gr</th><td>2,30,000</td><td>2.28%</td><td>unch</td></tr>
+        <tr><th>Helios Large & Mid Cap Reg Gr</th><td>2,25,751</td><td>3.10%</td><td class="up">+20,150</td></tr>
+        <tr><th>Nippon India Agrsv Hyb Gr</th><td>2,22,383</td><td>1.20%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL MNC IDCW-P</th><td>2,20,000</td><td>1.56%</td><td>unch</td></tr>
+        <tr><th>Union Midcap Reg Gr</th><td>2,18,785</td><td>2.39%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Business Cycle Reg Gr</th><td>2,17,964</td><td>3.23%</td><td class="dn">−1,66,974</td></tr>
+        <tr><th>360 ONE Flexicap Reg Gr</th><td>2,10,882</td><td>1.96%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Aggressive Hyb Reg Gr</th><td>2,00,155</td><td>0.61%</td><td class="dn">−1,14,845</td></tr>
+        <tr><th>ICICI Prudential Quality Reg Gr</th><td>1,98,124</td><td>2.07%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Active Momentum Reg Gr</th><td>1,96,891</td><td>2.73%</td><td>unch</td></tr>
+        <tr><th>ICICI Pru Nifty IT ETF</th><td>1,91,251</td><td>6.54%</td><td class="dn">−2,684</td></tr>
+        <tr><th>Edelweiss Flexi Cap Reg Gr</th><td>1,91,143</td><td>1.11%</td><td>unch</td></tr>
+        <tr><th>Edelweiss Focused Reg Gr</th><td>1,88,618</td><td>4.12%</td><td>unch</td></tr>
+        <tr><th>Bandhan Agrsv Hyb Reg Gr</th><td>1,82,412</td><td>1.36%</td><td class="up">+40,169</td></tr>
+        <tr><th>Franklin India Technology Reg Gr</th><td>1,81,720</td><td>2.13%</td><td class="up">new</td></tr>
+        <tr><th>HSBC ELSS Tax saver Reg Gr</th><td>1,77,000</td><td>0.94%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Innovation Opps Reg Gr</th><td>1,76,077</td><td>4.28%</td><td class="dn">−56,902</td></tr>
+        <tr><th>Edelweiss Arbitrage Fund Reg Gr</th><td>1,72,425</td><td>0.25%</td><td class="dn">−2,72,650</td></tr>
+        <tr><th>Mahindra Manulife Agrsv Hy Reg Gr</th><td>1,68,000</td><td>1.21%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Digital Bharat Reg Gr</th><td>1,66,431</td><td>6.66%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Bal Advtg Reg Gr</th><td>1,65,020</td><td>4.80%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Mid Cap Gr</th><td>1,62,961</td><td>0.53%</td><td class="up">+98,836</td></tr>
+        <tr><th>Bandhan Large Cap Gr</th><td>1,60,144</td><td>1.53%</td><td class="up">+19,350</td></tr>
+        <tr><th>Union Flexi Cap Regular Gr</th><td>1,60,000</td><td>1.42%</td><td>unch</td></tr>
+        <tr><th>Mirae Asset Nifty Midcap 150 ETF</th><td>1,59,002</td><td>1.82%</td><td class="up">+3,064</td></tr>
+        <tr><th>ICICI Pru Nifty IT Index Reg Gr</th><td>1,55,013</td><td>6.56%</td><td class="dn">−4,032</td></tr>
+        <tr><th>DSP Dynamic Asset Alloc Reg Gr</th><td>1,54,257</td><td>0.86%</td><td>unch</td></tr>
+        <tr><th>UTI Small Cap Reg Gr</th><td>1,52,763</td><td>0.62%</td><td class="up">+13,988</td></tr>
+        <tr><th>WhiteOak Capital Arbitrage Reg Gr</th><td>1,51,050</td><td>1.04%</td><td class="dn">−19,475</td></tr>
+        <tr><th>HSBC Equity Savings Reg Gr</th><td>1,50,000</td><td>1.90%</td><td class="up">+50,000</td></tr>
+        <tr><th>Invesco India Technology Reg Gr</th><td>1,44,214</td><td>8.69%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Special Opps Reg Gr</th><td>1,41,512</td><td>1.44%</td><td class="up">+22,303</td></tr>
+        <tr><th>HDFC Innovation Reg Gr</th><td>1,38,978</td><td>0.90%</td><td>unch</td></tr>
+        <tr><th>Axis ESG Integration Strategy Reg Gr</th><td>1,31,805</td><td>2.80%</td><td>unch</td></tr>
+        <tr><th>Edelweiss Business Cycle Reg Gr</th><td>1,29,938</td><td>2.03%</td><td>unch</td></tr>
+        <tr><th>Sundaram Multi-Factor Reg Gr</th><td>1,26,963</td><td>3.37%</td><td class="up">new</td></tr>
+        <tr><th>Baroda BNP P Mid Cap Reg Gr</th><td>1,25,000</td><td>1.04%</td><td class="dn">−20,000</td></tr>
+        <tr><th>Kotak Technology Fund Reg Gr</th><td>1,24,800</td><td>4.96%</td><td>unch</td></tr>
+        <tr><th>Mahindra Manulife Flexi Cap Reg Gr</th><td>1,24,000</td><td>1.73%</td><td class="up">+8,000</td></tr>
+        <tr><th>Sundaram Dynamic Ast Allc Regular Gr</th><td>1,22,475</td><td>1.59%</td><td class="up">+7,018</td></tr>
+        <tr><th>Axis Services Opportunities Reg Gr</th><td>1,15,800</td><td>1.82%</td><td class="up">new</td></tr>
+        <tr><th>Union Multicap Reg Gr</th><td>1,15,112</td><td>1.56%</td><td>unch</td></tr>
+        <tr><th>Mirae Asset Arbitrage Reg Gr</th><td>1,14,000</td><td>0.63%</td><td class="up">+30,875</td></tr>
+        <tr><th>Kotak Arbitrage Reg Gr</th><td>1,10,675</td><td>0.03%</td><td class="dn">−32,40,925</td></tr>
+        <tr><th>UTI Balanced Advantage Reg Gr</th><td>1,10,220</td><td>0.79%</td><td class="up">+22,716</td></tr>
+        <tr><th>Aditya BSL Special Opports Reg Gr</th><td>1,10,000</td><td>1.66%</td><td>unch</td></tr>
+        <tr><th>SBI Nifty Midcap 150 Index Reg Gr</th><td>1,09,232</td><td>1.82%</td><td class="up">+2,801</td></tr>
+        <tr><th>Kotak Nifty IT ETF</th><td>1,07,846</td><td>6.54%</td><td class="dn">−3,117</td></tr>
+        <tr><th>ICICI Pru Nifty Midcap 150 Idx Reg Gr</th><td>1,07,210</td><td>1.82%</td><td class="up">+859</td></tr>
+        <tr><th>UTI Balanced Hybrid Fund Reg Gr</th><td>1,02,009</td><td>0.47%</td><td class="up">new</td></tr>
+        <tr><th>WhiteOak Capital Large Cap Reg Gr</th><td>1,01,139</td><td>1.66%</td><td>unch</td></tr>
+        <tr><th>Whiteoak Capital Large & Mid Cap Reg Gr</th><td>97,523</td><td>0.83%</td><td>unch</td></tr>
+        <tr><th>Bandhan Contra Reg Gr</th><td>97,503</td><td>1.15%</td><td class="up">+1,684</td></tr>
+        <tr><th>SBI Ret Benefit - Agrsv Hyb Pln Reg Gr</th><td>97,500</td><td>1.28%</td><td>unch</td></tr>
+        <tr><th>Parag Parikh Dyn Ast Allc Reg MlyIDCW-P</th><td>96,900</td><td>0.81%</td><td>unch</td></tr>
+        <tr><th>ITI Multi Cap Reg Gr</th><td>93,937</td><td>1.30%</td><td class="up">+4,582</td></tr>
+        <tr><th>Nippon India Nifty IT Index Reg Gr</th><td>93,655</td><td>6.52%</td><td class="up">+2,870</td></tr>
+        <tr><th>Motilal Oswal Nifty Midcap 100 ETF</th><td>89,552</td><td>2.26%</td><td class="up">+1,934</td></tr>
+        <tr><th>Axis Multi Asset Allocation Reg Gr</th><td>85,314</td><td>0.67%</td><td>unch</td></tr>
+        <tr><th>Bandhan Arbitrage Reg Gr</th><td>79,800</td><td>0.21%</td><td class="dn">−63,175</td></tr>
+        <tr><th>Nippon India Active Momentum Reg Gr</th><td>79,798</td><td>2.69%</td><td>unch</td></tr>
+        <tr><th>Groww Multicap Reg Gr</th><td>79,120</td><td>0.85%</td><td class="up">+40,000</td></tr>
+        <tr><th>HSBC Multi Asset Allocation Reg Gr</th><td>78,875</td><td>0.51%</td><td class="up">new</td></tr>
+        <tr><th>ICICI Prudential Arbitrage Reg Gr</th><td>78,850</td><td>0.05%</td><td class="dn">−6,80,675</td></tr>
+        <tr><th>TRUSTMF Mid Cap Reg Gr</th><td>77,188</td><td>2.17%</td><td class="up">new</td></tr>
+        <tr><th>ITI Small Cap Reg Gr</th><td>74,176</td><td>0.42%</td><td class="up">new</td></tr>
+        <tr><th>UTI Children's Equity Fd Reg Gr</th><td>73,457</td><td>1.40%</td><td class="up">+2,625</td></tr>
+        <tr><th>LIC MF Balanced Advantage Reg Gr</th><td>69,500</td><td>2.24%</td><td class="dn">−5,500</td></tr>
+        <tr><th>Zerodha CASE Nfty Lrg Mdcp 250 Idx DirGr</th><td>69,178</td><td>0.89%</td><td class="up">+1,916</td></tr>
+        <tr><th>TRUSTMF Multi Cap Regular Growth</th><td>67,513</td><td>1.42%</td><td class="up">+6,054</td></tr>
+        <tr><th>LIC MF Nifty Midcap 100 ETF</th><td>66,675</td><td>2.24%</td><td class="dn">−1,442</td></tr>
+        <tr><th>ICICI Pru Nifty Midcap 150 ETF</th><td>64,810</td><td>1.82%</td><td class="up">+1,905</td></tr>
+        <tr><th>Summit Equity Long-Short Reg Gr</th><td>63,254</td><td>3.10%</td><td class="up">+11,543</td></tr>
+        <tr><th>Axis Business Cycles Reg Gr</th><td>62,311</td><td>0.65%</td><td>unch</td></tr>
+        <tr><th>HDFC NIFTY Midcap 150 Index Reg Gr</th><td>61,801</td><td>1.82%</td><td class="up">+1,782</td></tr>
+        <tr><th>Edelweiss Large Cap Reg Gr</th><td>61,497</td><td>0.90%</td><td>unch</td></tr>
+        <tr><th>DSP Nifty IT ETF</th><td>61,454</td><td>6.53%</td><td class="dn">−634</td></tr>
+        <tr><th>Sundaram Div Yield Regular Gr</th><td>60,000</td><td>1.63%</td><td>unch</td></tr>
+        <tr><th>LIC MF Midcap Fund Reg Gr</th><td>59,000</td><td>3.42%</td><td>unch</td></tr>
+        <tr><th>Union Large & Midcap Reg Gr</th><td>58,000</td><td>1.23%</td><td class="up">+30,000</td></tr>
+        <tr><th>HDFC Arbitrage Growth</th><td>57,950</td><td>0.05%</td><td class="dn">−2,80,725</td></tr>
+        <tr><th>Motilal Oswal Nifty 500 Reg Gr</th><td>57,128</td><td>0.37%</td><td class="up">+1,125</td></tr>
+        <tr><th>DSP Nifty Midcap 150 Qul 50 Reg Gr</th><td>54,979</td><td>2.91%</td><td class="dn">−291</td></tr>
+        <tr><th>Union Business Cycle Reg Gr</th><td>53,526</td><td>2.32%</td><td class="up">+11,565</td></tr>
+        <tr><th>Motilal Oswal Quant Reg Gr</th><td>53,277</td><td>4.72%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital ELSS Tax Saver RegGr</th><td>51,456</td><td>2.19%</td><td>unch</td></tr>
+        <tr><th>Axis Value Reg Gr</th><td>49,219</td><td>0.54%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Nifty MdSm IT &TeleIdxRgGr</th><td>48,316</td><td>17.56%</td><td class="up">+661</td></tr>
+        <tr><th>Mahindra Manulife Value Reg Gr</th><td>48,000</td><td>0.99%</td><td class="up">new</td></tr>
+        <tr><th>Franklin India Arbitrage Reg Gr</th><td>46,550</td><td>0.41%</td><td class="dn">−30,400</td></tr>
+        <tr><th>Mahindra Manulife Bal Advtg Reg Gr</th><td>46,500</td><td>1.09%</td><td>unch</td></tr>
+        <tr><th>Axis Nifty IT Index Reg Gr</th><td>45,843</td><td>6.54%</td><td class="dn">−664</td></tr>
+        <tr><th>SBI Nifty IT Index Reg Gr</th><td>45,765</td><td>6.56%</td><td class="dn">−2,984</td></tr>
+        <tr><th>SBI Balanced Hybrid Reg Gr</th><td>45,625</td><td>0.47%</td><td class="up">new</td></tr>
+        <tr><th>Kotak Quant Reg Gr</th><td>45,004</td><td>2.16%</td><td class="up">+10,246</td></tr>
+        <tr><th>Aditya BSL ESG Intg Stgy Reg Gr</th><td>45,000</td><td>1.69%</td><td>unch</td></tr>
+        <tr><th>360 ONE Balanced Hybrid Reg Gr</th><td>44,950</td><td>1.42%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Ret Fd 30s Reg Gr</th><td>44,481</td><td>2.00%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Eq Savings Reg Gr</th><td>43,396</td><td>3.28%</td><td>unch</td></tr>
+        <tr><th>Sundaram Equity Svgs Regular Gr</th><td>42,051</td><td>0.95%</td><td>unch</td></tr>
+        <tr><th>Union ELSS Tax Saver Regular Gr</th><td>41,000</td><td>1.05%</td><td class="up">+18,000</td></tr>
+        <tr><th>UTI Arbitrage Reg Gr</th><td>40,375</td><td>0.08%</td><td class="dn">−91,675</td></tr>
+        <tr><th>Aditya BSL Nifty MdCp 150 Idx Reg Gr</th><td>40,089</td><td>1.82%</td><td class="dn">−99</td></tr>
+        <tr><th>DSP Nifty500 Flxcp Qul 30 Idx Reg Gr</th><td>39,413</td><td>3.88%</td><td class="up">+1,438</td></tr>
+        <tr><th>TrustMF Flexi Cap Reg Gr</th><td>39,004</td><td>0.78%</td><td class="up">new</td></tr>
+        <tr><th>WhiteOak Capital Agrsv Hyb Reg Gr</th><td>38,921</td><td>1.23%</td><td class="up">+4,930</td></tr>
+        <tr><th>DSP Nifty IT Index Reg Gr</th><td>38,299</td><td>6.54%</td><td class="dn">−572</td></tr>
+        <tr><th>Axis Balanced Advantage Reg Gr</th><td>37,320</td><td>0.21%</td><td class="dn">−29,908</td></tr>
+        <tr><th>Taurus Discovery (Midcap) Regular Gr</th><td>36,550</td><td>5.55%</td><td>unch</td></tr>
+        <tr><th>Tata Nifty India Digital ETF</th><td>35,435</td><td>3.94%</td><td class="up">+1,722</td></tr>
+        <tr><th>UTI Nifty Midcap 150 Qual 50 Idx Reg Gr</th><td>34,699</td><td>2.91%</td><td class="up">+30</td></tr>
+        <tr><th>Mirae Asset Nfty MdSmcp400 Mmt Ql 100ETF</th><td>33,591</td><td>1.49%</td><td class="up">+209</td></tr>
+        <tr><th>Navi Nifty Midcap 150 Index Reg Gr</th><td>32,957</td><td>1.82%</td><td class="up">+241</td></tr>
+        <tr><th>Axis Equity Savings Reg Gr</th><td>32,700</td><td>0.79%</td><td>unch</td></tr>
+        <tr><th>ICICI Pru Innovt Reg Gr</th><td>32,412</td><td>0.09%</td><td class="dn">−3,18,181</td></tr>
+        <tr><th>TRUSTMF Large & Mid Cap Reg Gr</th><td>32,033</td><td>1.43%</td><td class="up">new</td></tr>
+        <tr><th>Mirae Asset Nifty IT ETF</th><td>31,010</td><td>6.54%</td><td class="dn">−3,655</td></tr>
+        <tr><th>Tata Nifty Midcap 150 Index Reg Gr</th><td>29,875</td><td>1.82%</td><td class="up">+2,534</td></tr>
+        <tr><th>Invesco India ESG Int StgyReg Gr</th><td>29,769</td><td>1.69%</td><td class="dn">−4,092</td></tr>
+        <tr><th>HDFC Nifty India Digital Index Reg Gr</th><td>29,141</td><td>3.94%</td><td class="up">+20</td></tr>
+        <tr><th>Mahindra Manulife Innovt Opps Reg Gr</th><td>29,000</td><td>2.29%</td><td>unch</td></tr>
+        <tr><th>ICICI Pru BSE Midcap Select ETF</th><td>28,815</td><td>5.42%</td><td class="dn">−126</td></tr>
+        <tr><th>Taurus Ethical Regular Gr</th><td>27,900</td><td>1.34%</td><td>unch</td></tr>
+        <tr><th>Bank of India Value Reg Gr</th><td>27,000</td><td>1.54%</td><td class="up">new</td></tr>
+        <tr><th>Baroda BNP Paribas Services Reg Gr</th><td>25,000</td><td>0.90%</td><td class="dn">−5,000</td></tr>
+        <tr><th>SBI Nifty IT ETF</th><td>24,782</td><td>6.54%</td><td class="dn">−1,432</td></tr>
+        <tr><th>HDFC Nifty IT ETF</th><td>24,404</td><td>6.54%</td><td class="dn">−2,852</td></tr>
+        <tr><th>Altiva Equity Long-Short Reg Gr</th><td>23,852</td><td>0.96%</td><td class="up">+13,210</td></tr>
+        <tr><th>JioBlackRock Nifty Midcap 150 Idx Dir Gr</th><td>23,640</td><td>1.82%</td><td class="up">+735</td></tr>
+        <tr><th>Edelweiss ELSS Tax saver Reg Gr</th><td>23,630</td><td>1.13%</td><td>unch</td></tr>
+        <tr><th>Zerodha CASE Nifty Midcap 150 ETF</th><td>23,430</td><td>1.82%</td><td class="up">+686</td></tr>
+        <tr><th>Kotak Dividend Yield Reg Gr</th><td>22,000</td><td>1.64%</td><td class="up">new</td></tr>
+        <tr><th>Helios Balanced Advantage Reg Gr</th><td>21,700</td><td>1.68%</td><td>unch</td></tr>
+        <tr><th>Mirae Asset Equity Savings Reg IDCW-P</th><td>21,375</td><td>0.22%</td><td>unch</td></tr>
+        <tr><th>HDFC Nifty LargeMidcap 250 Index Reg Gr</th><td>20,247</td><td>0.89%</td><td class="up">+984</td></tr>
+        <tr><th>Nippon India MNC Regular Growth</th><td>20,000</td><td>1.06%</td><td>unch</td></tr>
+        <tr><th>Axis NIFTY IT ETF</th><td>19,203</td><td>6.54%</td><td class="dn">−314</td></tr>
+        <tr><th>The Wealth Com Mlt Ast Allc Reg Gr</th><td>17,900</td><td>1.76%</td><td class="up">+7,000</td></tr>
+        <tr><th>Nippon India ETF BSE Sensex Next 50</th><td>17,645</td><td>2.69%</td><td>unch</td></tr>
+        <tr><th>The Wealth Company Lrg & MdCp Reg Gr</th><td>17,635</td><td>3.36%</td><td class="up">+5,000</td></tr>
+        <tr><th>Samco Multi Asset Allocation Reg Gr</th><td>17,421</td><td>0.97%</td><td class="up">new</td></tr>
+        <tr><th>Axis Aggresive Hybrid Fund Reg Gr</th><td>15,867</td><td>0.23%</td><td class="dn">−10,731</td></tr>
+        <tr><th>LIC MF Technology Reg Gr</th><td>15,500</td><td>3.33%</td><td>unch</td></tr>
+        <tr><th>HSBC Conservative Hybrid Reg Gr</th><td>15,000</td><td>2.08%</td><td>unch</td></tr>
+        <tr><th>Edelweiss NIFTY Lrg Md Cp 250 Idx Rg Gr</th><td>14,482</td><td>0.89%</td><td class="up">+265</td></tr>
+        <tr><th>Bank of India Multi Asst Allc Reg Gr</th><td>14,400</td><td>0.82%</td><td>unch</td></tr>
+        <tr><th>WhiteOak Capital Bal Hyb Reg Gr</th><td>14,112</td><td>0.98%</td><td>unch</td></tr>
+        <tr><th>HDFC NIFTY Midcap 150 ETF</th><td>13,589</td><td>1.82%</td><td class="up">+135</td></tr>
+        <tr><th>SBI Nifty 500 Index Reg Gr</th><td>13,519</td><td>0.37%</td><td class="up">+209</td></tr>
+        <tr><th>WhiteOak Capital Dividend Yld Reg Gr</th><td>13,300</td><td>0.54%</td><td class="dn">−19,950</td></tr>
+        <tr><th>Groww Multi Asset Allc Reg Gr</th><td>12,788</td><td>0.69%</td><td class="up">+2,184</td></tr>
+        <tr><th>ICICI Pru Nifty LargeMidcap250IdxReg Gr</th><td>12,706</td><td>0.89%</td><td class="up">+338</td></tr>
+        <tr><th>DSP Nifty Midcap 150 Quality 50 ETF</th><td>12,537</td><td>2.91%</td><td class="dn">−400</td></tr>
+        <tr><th>Aditya BSL Ret Fd 40s Reg Gr</th><td>12,415</td><td>2.35%</td><td>unch</td></tr>
+        <tr><th>Samco Mid Cap Reg Gr</th><td>12,297</td><td>3.37%</td><td class="up">new</td></tr>
+        <tr><th>ZerodhaCASEELSSTxSvrNftyLgMcap250IdxDrGr</th><td>12,130</td><td>0.89%</td><td class="up">+146</td></tr>
+        <tr><th>Bandhan Nifty IT Index Reg Gr</th><td>11,699</td><td>6.55%</td><td class="dn">−319</td></tr>
+        <tr><th>NJ Arbitrage Reg Gr</th><td>11,400</td><td>0.96%</td><td>unch</td></tr>
+        <tr><th>Axis Children's Reg Loc in Gr</th><td>11,152</td><td>0.26%</td><td class="dn">−6,614</td></tr>
+        <tr><th>Diviniti Equity Long Short Reg Gr</th><td>10,361</td><td>0.94%</td><td class="up">new</td></tr>
+        <tr><th>Quantum Ethical Reg Gr</th><td>10,248</td><td>1.59%</td><td class="up">+671</td></tr>
+        <tr><th>UTI Nifty Mdsmcp 400 Momt Qul100IdxRegGr</th><td>9,636</td><td>1.49%</td><td class="up">+274</td></tr>
+        <tr><th>Bajaj Arbitrage Reg Gr</th><td>9,500</td><td>0.14%</td><td>unch</td></tr>
+        <tr><th>Samco Large & Mid Cap Reg Gr</th><td>9,385</td><td>2.11%</td><td class="up">new</td></tr>
+        <tr><th>Axis Retirement Agrsv Reg Gr</th><td>8,726</td><td>0.27%</td><td class="dn">−5,082</td></tr>
+        <tr><th>Motilal Oswal Quality Reg Gr</th><td>8,630</td><td>3.79%</td><td class="up">+2,185</td></tr>
+        <tr><th>360 ONE Multi Asset Allocation Rg Gr</th><td>8,505</td><td>0.34%</td><td>unch</td></tr>
+        <tr><th>MSIF Equity Long-Short Reg Gr</th><td>7,906</td><td>0.95%</td><td class="up">new</td></tr>
+        <tr><th>Shriram Flexi Cap Reg Gr</th><td>7,900</td><td>1.34%</td><td class="up">+1,650</td></tr>
+        <tr><th>Navi Nifty IT Index Regular Growth</th><td>7,690</td><td>6.52%</td><td class="dn">−113</td></tr>
+        <tr><th>SBI Ret Benefit - Cnsrv Hyb Pln Reg Gr</th><td>7,550</td><td>0.63%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Nifty IT ETF</th><td>7,486</td><td>6.53%</td><td class="dn">−1,988</td></tr>
+        <tr><th>Edelweiss Nifty LargeMidcap 250 ETF</th><td>7,153</td><td>0.89%</td><td class="up">+423</td></tr>
+        <tr><th>Groww Large Cap Gr</th><td>7,100</td><td>1.05%</td><td class="up">new</td></tr>
+        <tr><th>UTI Nifty Midcap 150 Index Reg Gr</th><td>6,671</td><td>1.82%</td><td class="up">+148</td></tr>
+        <tr><th>Bandhan Nifty Midcap 150 Index Reg Gr</th><td>6,430</td><td>1.82%</td><td class="dn">−1,081</td></tr>
+        <tr><th>The Wealth Company Ethical Reg Gr</th><td>6,400</td><td>3.43%</td><td>unch</td></tr>
+        <tr><th>ICICI Prudential BSE 500 ETF</th><td>6,336</td><td>0.38%</td><td class="dn">−15</td></tr>
+        <tr><th>Groww Nifty Total Market Idx Reg Gr</th><td>6,220</td><td>0.36%</td><td class="up">+60</td></tr>
+        <tr><th>HDFC BSE 500 ETF</th><td>6,185</td><td>0.38%</td><td class="up">+2,685</td></tr>
+        <tr><th>HDFC BSE 500 Index Reg Gr</th><td>5,875</td><td>0.38%</td><td class="up">+170</td></tr>
+        <tr><th>WhiteOak Capital Quality Equity Reg Gr</th><td>5,867</td><td>0.22%</td><td>unch</td></tr>
+        <tr><th>Axis Nifty 500 Index Reg Gr</th><td>5,825</td><td>0.37%</td><td class="up">+129</td></tr>
+        <tr><th>Bajaj Finserv ELSS - Tax Saver Reg Gr</th><td>5,500</td><td>1.29%</td><td>unch</td></tr>
+        <tr><th>UTI Nifty500 Shariah Index Re Gr</th><td>5,498</td><td>1.20%</td><td class="up">+418</td></tr>
+        <tr><th>Motilal Oswal Nifty 500 ETF</th><td>5,420</td><td>0.37%</td><td class="dn">−1</td></tr>
+        <tr><th>WhiteOak Cptl ESG Bst-In-Cls Stgy Reg Gr</th><td>5,394</td><td>2.38%</td><td>unch</td></tr>
+        <tr><th>Union Arbitrage Reg Gr</th><td>5,225</td><td>0.46%</td><td>unch</td></tr>
+        <tr><th>Nippon Ind Nifty 500 Eql Wtd Idx Rg Gr</th><td>5,204</td><td>0.25%</td><td class="up">+37</td></tr>
+        <tr><th>Bank of India Large Cap Reg Gr</th><td>5,000</td><td>0.45%</td><td>unch</td></tr>
+        <tr><th>UTI BSE Sensex Next 50 ETF</th><td>4,082</td><td>2.69%</td><td>unch</td></tr>
+        <tr><th>Mirae Asset BSE Info Tech Idx Reg Gr</th><td>3,566</td><td>5.01%</td><td class="up">+580</td></tr>
+        <tr><th>Shriram Aggresive Hybrid Reg Gr</th><td>3,327</td><td>1.37%</td><td class="dn">−240</td></tr>
+        <tr><th>Arudha Hybrid L-S Reg Gr</th><td>3,325</td><td>0.36%</td><td>unch</td></tr>
+        <tr><th>Samco Dynamic Asset Allc Reg Gr</th><td>3,123</td><td>0.42%</td><td class="up">new</td></tr>
+        <tr><th>SBI S&P BSE Sensex Next 50 ETF</th><td>3,106</td><td>2.69%</td><td>unch</td></tr>
+        <tr><th>DSP Nifty500 Flexicap Quality 30 ETF</th><td>3,033</td><td>3.88%</td><td class="up">+110</td></tr>
+        <tr><th>Union Children's Regular Growth</th><td>2,972</td><td>0.68%</td><td>unch</td></tr>
+        <tr><th>Shriram ELSS Tax Saver Reg Gr</th><td>2,835</td><td>1.31%</td><td class="up">+600</td></tr>
+        <tr><th>LIC MF Eq Savings Reg Gr</th><td>2,375</td><td>1.29%</td><td>unch</td></tr>
+        <tr><th>Groww Aggressive Hybrid Reg Gr</th><td>2,348</td><td>0.92%</td><td class="up">+209</td></tr>
+        <tr><th>UTI Nifty IT ETF</th><td>2,274</td><td>6.52%</td><td class="up">+3</td></tr>
+        <tr><th>Mirae Asset BSE LrgMd(60 40)StblDiv50ETF</th><td>2,190</td><td>2.01%</td><td>unch</td></tr>
+        <tr><th>JioBlackRock Sector Rotation Dir Gr</th><td>2,177</td><td>0.27%</td><td class="up">+344</td></tr>
+        <tr><th>SBI Ret Benefit - Cnsrv Pln Reg Gr</th><td>2,075</td><td>0.31%</td><td>unch</td></tr>
+        <tr><th>Mirae Asset Nifty500 Mltcp 50:25:25 ETF</th><td>1,941</td><td>0.44%</td><td class="up">+60</td></tr>
+        <tr><th>ICICI Prudential Nifty 500 Idx Reg Gr</th><td>1,907</td><td>0.37%</td><td class="up">+53</td></tr>
+        <tr><th>UTI Nifty 500 Index Reg Gr</th><td>1,894</td><td>0.37%</td><td class="up">+45</td></tr>
+        <tr><th>Edelweiss BSE LrgMd 60:40 Stbl Div 50ETF</th><td>1,826</td><td>2.01%</td><td>unch</td></tr>
+        <tr><th>DSP Nifty Midcap 150 Index Reg Gr</th><td>1,567</td><td>1.82%</td><td class="up">+65</td></tr>
+        <tr><th>Mirae Asset Nifty Lrg Mdcp 250 Idx RegGr</th><td>1,486</td><td>0.89%</td><td class="up">+12</td></tr>
+        <tr><th>EdelweissNftyLMc250P813yGSc7030IdRgGr</th><td>1,472</td><td>0.61%</td><td class="up">+83</td></tr>
+        <tr><th>Aditya Birla Sun Life BSE Ttl MktIdxRgGr</th><td>1,423</td><td>0.35%</td><td class="up">new</td></tr>
+        <tr><th>Groww Nifty Midcap 150 Index Reg Gr</th><td>1,310</td><td>1.83%</td><td class="up">+34</td></tr>
+        <tr><th>Kotak Nifty Midcap 150 ETF</th><td>1,217</td><td>1.82%</td><td>unch</td></tr>
+        <tr><th>DSP Nifty Midcap 150 ETF</th><td>1,202</td><td>1.82%</td><td>unch</td></tr>
+        <tr><th>Groww ELSS Tax Saver Reg Gr</th><td>1,198</td><td>0.51%</td><td class="dn">−488</td></tr>
+        <tr><th>UTI Nifty Midcap 150 ETF</th><td>1,074</td><td>1.82%</td><td class="dn">−65</td></tr>
+        <tr><th>SBI Nifty Midcap 150 ETF</th><td>1,053</td><td>1.82%</td><td class="dn">−74</td></tr>
+        <tr><th>Angel One Nifty Total Market Idx Reg Gr</th><td>1,043</td><td>0.36%</td><td class="up">+16</td></tr>
+        <tr><th>Motilal Oswal BSE 1000 Index Reg Gr</th><td>1,026</td><td>0.35%</td><td class="up">+9</td></tr>
+        <tr><th>Baroda BNP P Arbtrg Reg Gr</th><td>950</td><td>0.02%</td><td class="up">new</td></tr>
+        <tr><th>Zerodha CASE NftyMidSmCp40050:50IdxDirGr</th><td>905</td><td>0.92%</td><td class="up">+83</td></tr>
+        <tr><th>Baroda BNP P NIFTY Midcap 150 Idx Reg Gr</th><td>900</td><td>1.83%</td><td class="up">+68</td></tr>
+        <tr><th>MotilalOswalNftyMc150Pl813yGSc7030IdRgGr</th><td>803</td><td>1.27%</td><td class="up">new</td></tr>
+        <tr><th>Angel One Nifty Total Market ETF</th><td>785</td><td>0.36%</td><td class="up">+68</td></tr>
+        <tr><th>Zerodha CASE Nifty Next 100 ETF</th><td>754</td><td>1.57%</td><td class="up">new</td></tr>
+        <tr><th>Bandhan Nifty Total Market Index Reg Gr</th><td>742</td><td>0.36%</td><td class="up">+9</td></tr>
+        <tr><th>quant Nifty Midcap 150 Index Reg Gr</th><td>717</td><td>1.81%</td><td class="up">new</td></tr>
+        <tr><th>Navi Nifty MidSmallcap 400 Index Reg Gr</th><td>704</td><td>1.09%</td><td class="up">+20</td></tr>
+        <tr><th>HDFCNiftyLMdcp250Pl813yGsc7030IdxRgGr</th><td>682</td><td>0.66%</td><td class="up">new</td></tr>
+        <tr><th>Zerodha CASE Life Cycle 2041 Dir Gr</th><td>639</td><td>0.69%</td><td class="up">+36</td></tr>
+        <tr><th>Mirae Asset Nifty Total Mkt Idx Reg Gr</th><td>617</td><td>0.36%</td><td class="dn">−229</td></tr>
+        <tr><th>Zerodha CASE Life Cycle 2036 Dir Gr</th><td>617</td><td>0.57%</td><td class="up">+31</td></tr>
+        <tr><th>Navi Nifty 500 Multicap 50 25 25IdxRegGr</th><td>604</td><td>0.45%</td><td class="up">+7</td></tr>
+        <tr><th>Groww Nifty Midcap 150 ETF</th><td>541</td><td>1.82%</td><td class="up">+23</td></tr>
+        <tr><th>Mirae Asset BSE 200 Equal Weight ETF</th><td>528</td><td>0.53%</td><td class="dn">−31</td></tr>
+        <tr><th>JioBlackRock Large Cap Dir Gr</th><td>489</td><td>0.20%</td><td>unch</td></tr>
+        <tr><th>Axis Arbitrage Reg Gr</th><td>475</td><td>0.00%</td><td class="dn">−1,36,325</td></tr>
+        <tr><th>ZerodhaCASENfyLgMcp250Pl813yGSc7030IdDGr</th><td>447</td><td>0.62%</td><td class="up">+35</td></tr>
+        <tr><th>Groww Nifty 200 ETF</th><td>350</td><td>0.44%</td><td class="up">+12</td></tr>
+        <tr><th>DSP Nifty 500 Index Reg Gr</th><td>311</td><td>0.37%</td><td class="up">+11</td></tr>
+        <tr><th>Aditya Birla Sun Life BSE Total Mkt ETF</th><td>272</td><td>0.35%</td><td class="up">new</td></tr>
+        <tr><th>SBI S&P BSE 100 ETF</th><td>238</td><td>0.53%</td><td>unch</td></tr>
+        <tr><th>Zerodha CASE Life Cycle 2031 Dir Gr</th><td>218</td><td>0.43%</td><td>unch</td></tr>
+        <tr><th>Axis Retirement Dynamic Reg Gr</th><td>157</td><td>0.01%</td><td>unch</td></tr>
+        <tr><th>Kotak Nifty 500 Index Reg Gr</th><td>127</td><td>0.37%</td><td class="up">new</td></tr>
+        <tr><th>UTI Nifty 500 Exchange Traded Fund</th><td>124</td><td>0.37%</td><td>unch</td></tr>
+        <tr><th>HDFC FTSE India Equity ETF</th><td>109</td><td>0.46%</td><td class="up">new</td></tr>
+        <tr><th>UTI Children's Hybrid- Reg</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>UTI ELSS Tax Saver Reg IDCW-P</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>LIC MF Aggressive Hybrid Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>LIC MF Large Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>LIC MF Childrens Fd</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>LIC MF Multi Asset Allocation Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>LIC MF Conservative Hybrid Mn IDCW-P</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>ICICI Pru MNC Reg Gr</th><td>exited</td><td>—</td><td class="dn">−83,611</td></tr>
+        <tr><th>Kotak Nifty Midcap 50 ETF</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Axis Nifty Midcap 50 Index Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Kotak Nifty Midcap 50 Index Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Bajaj Multi Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Kotak Active Momentum Regular Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Nippon India Balanced Adv Gr</th><td>exited</td><td>—</td><td class="dn">−1,98,952</td></tr>
+        <tr><th>Invesco India Agrsv HybReg Gr</th><td>exited</td><td>—</td><td class="dn">−43,000</td></tr>
+        <tr><th>Templeton India Value Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>ITI Mid Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Franklin India Multi Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Union Value Fund Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM Large Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM Aggressive Hybrid Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM Focused Reg Growth Option</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM Multi Asset Allocation Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>PGIM India Midcap Fund Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Invesco India Equity Savings Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Edelweiss Multi Asset Allc Reg Gr</th><td>exited</td><td>—</td><td class="dn">−54,625</td></tr>
+        <tr><th>Invesco India Arbitrage Reg Gr</th><td>exited</td><td>—</td><td class="dn">−7,94,675</td></tr>
+        <tr><th>Invesco India Balanced Advtg Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>HSBC Arbitrage Reg Gr</th><td>exited</td><td>—</td><td class="dn">−8,550</td></tr>
+        <tr><th>Sundaram Arbitrage Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Arbitrage Reg Gr</th><td>exited</td><td>—</td><td class="dn">−16,625</td></tr>
+        <tr><th>DSP Arbitrage Reg Gr</th><td>exited</td><td>—</td><td class="dn">−44,650</td></tr>
+        <tr><th>JioBlackRock Arbitrage Dir Gr</th><td>exited</td><td>—</td><td class="dn">−1,425</td></tr>
+        <tr><th>Capitalmind Arbitrage Reg-Gr</th><td>exited</td><td>—</td><td class="dn">−7,125</td></tr>
+        <tr><th>Groww Small Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM Flexi Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM Large & Mid Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM ELSS - Tax Saver Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JM Mid Cap Reg Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>JioBlackRock Flexi Cap Dir Gr</th><td>exited</td><td>—</td><td class="dn">−16,082</td></tr>
+        <tr><th>Zerodha CASE Arbitrage Dir Gr</th><td>exited</td><td>—</td><td class="dn">−2,850</td></tr>
+        <tr><th>Arthaya Equity Long Short Regu Gr</th><td>exited</td><td>—</td><td>unch</td></tr>
+        <tr><th>Parag Parikh Arbitrage Dir Gr</th><td>exited</td><td>—</td><td class="dn">−15,200</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </details>
+
+  <!-- ── 7. LATEST NEWS ───────────────────────────────────────────── -->
+  <h2>Latest news <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· last 3 months</span></h2>
+  <ul class="news">
+    <li><span class="date">30 Nov 26</span><span><strong>MSCI inclusion takes effect, and the Encora sellers' lock-up expires.</strong> Coforge enters the MSCI India Standard index at today's close; Nuvama estimated about $630 mn of passive inflow. About 3.46 cr shares traded, roughly ten times normal volume. The stock swung from −4.3% intraday (₹1,982) to close at its high of ₹2,099.90 (+1.4%). The same day Coforge announced AWS forward-deployed-engineering competency for its Momentuum Blue unit.</span></li>
+    <li><span class="date">26–27 Nov 26</span><span><strong>Advent denies an imminent block sale.</strong> CNBC-TV18 reported, citing sources, that Advent entities had appointed two banks to sell about 10% of Coforge. The shares fell as much as 6% to ₹1,945.6 and closed at ₹2,000. Advent called the speculation unfounded and said it is "a committed and active shareholder". Advent's entities hold about 20%, received at ₹1,815.91 a share as Encora consideration. The shares recovered 3.5% on 27 Nov.</span></li>
+    <li><span class="date">25 Nov 26</span><span><strong>Analyst and investor call on AI initiatives set for 9 Dec 2026.</strong> Nuuron gained agentic vulnerability-remediation capabilities. On 26 Nov, EvolveOps.AI won the ET Most Innovative AI Product award.</span></li>
+    <li><span class="date">21 Nov 26</span><span><strong>ESOP allotment of 47,824 shares.</strong> The paid-up count is now 44,31,10,688 shares of ₹2.</span></li>
+    <li><span class="date">17–18 Nov 26</span><span><strong>CLSA reiterates high-conviction Outperform</strong> on execution and AI-era share gains; Business Today reports a ₹2,522 target, unconfirmed. Jefferies' sector note keeps Coforge among its preferred Indian IT picks while warning that the sector's re-rating potential is limited. Management met investors at the JM Financial and CITIC CLSA conferences on 16–17 Nov.</span></li>
+    <li><span class="date">11 Nov 26</span><span><strong>MSCI November review</strong> adds Coforge, LIC, Adani Green and Meesho to the India Standard index, effective after the 30 Nov close.</span></li>
+    <li><span class="date">3–6 Nov 26</span><span><strong>Product and partner releases.</strong> BridgeCX launched, and Coforge joined SpaceX's partner network to build and integrate Grok-based applications for clients through Momentuum Blue. No financial terms.</span></li>
+    <li><span class="date">24–26 Oct 26</span><span><strong>Brokers raise targets after Q2.</strong> Motilal Oswal ₹2,370, ICICI Securities ₹2,290, Emkay ₹2,100, UBS ₹2,460, Nomura ₹2,300, Jefferies ₹2,230, JM Financial ₹2,115 (Add). Citi stays at Sell, ₹1,750. The shares reversed an early 4.6% drop to close +4.9% at ₹1,993 on 26 Oct.</span></li>
+    <li><span class="date">23 Oct 26</span><span><strong>Q2 FY27 results.</strong> Revenue was ₹6,171 cr / $652.2 mn (+10.9% QoQ CC, of which 3.8% organic). EBITDA margin was 20.6% and EBIT 16.0%. Attributable PAT was ₹588 cr, a miss against the ₹673 cr expected. TCV was a record $1.04 bn and the order book $2.38 bn. FY27 EBIT guidance was raised to 16%, with 17% guided for Q4 and FY28. PwC will be auditor from the 2027 AGM.</span></li>
+    <li><span class="date">29 Sep 26</span><span><strong>Akhil Gupta appointed independent chairperson</strong> for five years, after the September resignations of chairman O P Bhatt and NRC chair D K Singh over withheld board-evaluation findings.</span></li>
+  </ul>
+
+  <!-- ── 8. CORPORATE GOVERNANCE ──────────────────────────────────── -->
+  <h2>Corporate governance</h2>
+  <h3>Shareholding — last 5 quarters</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>%</th><th>Sep 25</th><th>Dec 25</th><th>Mar 26</th><th>Jun 26</th><th>Sep 26</th></tr></thead>
+    <tbody>
+      <tr><th>Promoter</th><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+      <tr><th>FII</th><td>34.09</td><td>34.53</td><td>30.66</td><td class="dn">24.31</td><td class="up">24.75</td></tr>
+      <tr><th>DII</th><td>54.87</td><td>53.67</td><td>56.18</td><td class="dn">42.62</td><td class="up">43.79</td></tr>
+      <tr><th>Public / other</th><td>11.03</td><td>11.80</td><td>13.16</td><td class="up">33.07</td><td class="dn">31.47</td></tr>
+      <tr><th>Shareholders (no.)</th><td>2,23,492</td><td>2,43,366</td><td>2,93,510</td><td>3,40,980</td><td class="dn">3,12,271</td></tr>
+      <tr class="total"><th>Promoter pledge</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="callout">
+    <p><strong>No new quarter yet; the December pattern will be the one to read.</strong> Screener still shows Sep-26 as the latest. The June jump in "public/other" is the Encora consideration issue. Press accounts put it at about 9.4 cr shares to Encora's sellers at ₹1,815.91, with Advent's entities holding about 20%. The share count, however, rose by about 10.8 cr between March and September. The remaining ~1.4 cr<sup>d</sup> is not explained by the press figure. The Cigniti merger swap is a possible source, but that is not confirmed from a filing <span style="font-size:.7rem;font-weight:700;color:var(--warn);background:var(--warnbg);border-radius:4px;padding:1px 6px">unreconciled</span>. The lock-up, unconfirmed in the last note, is now reported as <strong>six months, expiring 30 Nov 2026</strong>. The Dec-26 pattern (filed mid-January) will show which way the stock moved. If Advent sells, public/other falls and FII/DII rise. MSCI trackers will lift FII regardless.</p>
+  </div>
+  <div class="kd" style="grid-template-columns:repeat(3,1fr)">
+    <div><span class="k">Shares outstanding</span><span class="v">44.31 cr</span></div>
+    <div><span class="k">Promoter</span><span class="v" style="font-size:.86rem">None (Baring exited)</span></div>
+    <div><span class="k">Chair</span><span class="v" style="font-size:.86rem">Akhil Gupta <small>(ind., from 29 Sep 26)</small></span></div>
+  </div>
+  <h3>Management &amp; board</h3>
+  <div class="people">
+    <div class="person"><div class="rl">Chairperson · Independent director</div><div class="nm">Akhil Gupta</div>
+      Former vice-chairman of Bharti Enterprises, chair of 360 ONE WAM and Bharti Life Insurance, and a director at several other companies. Appointed 29 Sep 2026 for five years, subject to shareholder approval. A heavyweight appointment with a busy outside portfolio. No governance events since Q2.</div>
+    <div class="person"><div class="rl">CEO &amp; Executive director</div><div class="nm">Sudhir Singh</div>
+      CEO since 2017. He drove the Encora deal and is pushing the forward-deployed-engineering model: the Momentuum Blue unit, AWS FDE competency and the SpaceX/Grok partnership. He targets 17% EBIT for Q4 and FY28.</div>
+    <div class="person"><div class="rl">CFO</div><div class="nm">Saurabh Goel</div>
+      Gave the Q2 bridge: Encora revenue of about $147–148 mn, integration costs of about $17 mn in total, hedge losses of $7.1 mn in Q3 and $1.2 mn in Q4, and a Q4 EPS indication of ₹19–20.</div>
+  </div>
+  <ul>
+    <li><strong>No promoter.</strong> The board is the only check on management. The largest single holder is now a private-equity seller whose lock-up has expired.</li>
+    <li><strong>Auditor change.</strong> PwC replaces S R Batliboi at the 2027 AGM. The change is pre-announced and the Q2 review is unmodified, so it reads as routine.</li>
+    <li><strong>Still open:</strong> the remaining independent-director vacancies and the follow-through on the internal audit of board evaluation. Nothing new has been filed on either since September.</li>
+  </ul>
+
+  <!-- ── 9. BUSINESS SUMMARY ──────────────────────────────────────── -->
+  <h2>Business</h2>
+  <h3>Nature of business</h3>
+  <p>Offshore-led IT services sold on multi-year contracts. Q2 revenue by vertical: BFS 25.3%, travel, transport and hospitality 20.2%, healthcare and hi-tech 17.6% (mostly Encora), insurance 12.8%, overseas government 6.5%, others 17.5%. By geography: Americas 63.1%, EMEA 24.6%, rest of world 12.3%. Encora closed on 1 May 2026 at an enterprise value of $2.35 bn. It adds AI-native product engineering and Latin American nearshore delivery. The group runs at about $2.6 bn<sup>d</sup> of annualised revenue. Fixed-price work is 40.5% of revenue. Recent releases (Nuuron, EvolveOps.AI, BridgeCX, the Momentuum Blue forward-deployed engineers) are the AI-led positioning brokers cite for the premium. None carries disclosed revenue.</p>
+  <h3>Peers</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Company</th><th>Mkt cap</th><th>TTM P/E</th><th>OPM FY26</th><th>RoE</th><th>Since 23 Oct</th></tr></thead>
+    <tbody>
+      <tr><th>Coforge</th><td>₹93,049 cr<sup>d</sup></td><td>42.9x</td><td>18%</td><td>21.4%</td><td class="up">+10.5%</td></tr>
+      <tr><th>Persistent Systems</th><td>₹1,06,905 cr</td><td>57.2x</td><td>19%</td><td>27.2%</td><td class="up">+12.5%</td></tr>
+      <tr><th>LTIMindtree</th><td>₹1,29,899 cr</td><td>23.2x</td><td>18%</td><td>23.1%</td><td class="up">+5.9%</td></tr>
+      <tr><th>Mphasis</th><td>₹46,652 cr</td><td>23.0x</td><td>19%</td><td>18.5%</td><td class="dn">−1.4%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Market cap and P/E are Screener figures from 30 Nov 2026. LTIMindtree now trades as LTM. OPM and RoE are FY26 figures, carried over. Price moves are from Yahoo closes, 23 Oct → 30 Nov; the Nifty IT index rose 4.5% over the same period. The two faster growers, Coforge and Persistent, led the rally and widened their premium over LTIMindtree and Mphasis to roughly double. Coforge's FY26 RoE of 21.4% predates Encora. On the post-deal book of ₹22,362 cr, reported RoE is about 11.6% on consensus FY27 earnings<sup>d</sup>.</div>
+  <h3>Moat</h3>
+  <p>Moderate. Domain depth in insurance, travel and financial services creates switching costs, shown in a 95.5% repeat-business rate. Beyond that, IT services is defended by delivery record and scale, not proprietary technology. Encora adds engineering depth and nearshore reach. Q2's record EMEA intake, including a $230 mn UK public-sector deal, shows the combined platform winning larger contracts. The new partner credentials (AWS FDE, SpaceX/Grok) are positioning, not yet revenue.</p>
+  <h3>Order book</h3>
+  <p><strong>$2.38 bn executable over the next twelve months</strong> at 30 Sep 2026, up 45.4% YoY and 6.7% QoQ. That is about ₹22,500 cr<sup>d</sup>, or 1.10x trailing revenue of ₹20,380 cr. Q2 order intake was $1.04 bn. This is firm contracted work, not pipeline. <strong>No new deal has been announced since 23 Oct.</strong> Management guided about eight more large deals in Q3, and the TCV figure arrives with Q3 results in late January.</p>
+
+  <!-- ── 10. RISKS ─────────────────────────────────────────────────── -->
+  <h2>Risks</h2>
+  <div class="callout warn"><strong>PE seller overhang is now live.</strong> From 1 Dec, Advent's roughly 20% (about 9.4 cr shares, ₹19,700 cr<sup>d</sup> at spot) is free to sell. Advent denied an "imminent" block, but a seller sitting on about a 16% gain after six months has an obvious exit window. That window opens just after the MSCI flows, which can absorb a block. A 10% block, about ₹9,300 cr<sup>d</sup>, equals about 16 sessions of average turnover<sup>d</sup>, and blocks of that size usually clear at a discount.</div>
+  <ul>
+    <li><strong>Encora still has to grow.</strong> Revenue was flat QoQ in its first full quarter. If it stays flat in Q3 while ₹145 cr a quarter of acquired-intangible amortisation and about ₹84 cr of net interest keep running, EPS stalls at ₹13–15, far from the ₹19–20 Q4 run-rate the bull case needs.</li>
+    <li><strong>Valuation after the re-rating.</strong> The stock trades at 42.9x trailing and 35.6x FY27E, against about 23x for LTIMindtree and Mphasis. Consensus upside is 4.5%, and it fell about 6% after an imperfect Q1 print, though not after Q2.</li>
+    <li><strong>Organic growth is high single digit.</strong> Headline growth is acquisition-flattered until Q1 FY28. Organic USD growth is about 8% YoY<sup>d</sup>.</li>
+    <li><strong>Working capital.</strong> Total DSO including unbilled rose to 110 days from 102 as Encora contracts were novated. FCF was 89% of PAT, against the 100% guide.</li>
+    <li><strong>Leverage and hedges.</strong> Net debt is about 1x EBITDA, mostly in dollars, and a $7.1 mn hedge loss is guided for Q3.</li>
+    <li><strong>Governance.</strong> The chair is settled. Independent seats remain open, and any further departure would reopen the September questions.</li>
+    <li><strong>Sector.</strong> Jefferies warns of limited re-rating room for Indian IT: subdued bookings, rising subcontracting costs, and AI pricing deflation.</li>
+  </ul>
+
+  <!-- ── 11. RATING TRIGGERS ──────────────────────────────────────── -->
+  <h2>What would change the rating</h2>
+  <ul>
+    <li><strong>Upgrade to Buy:</strong> Q3 FY27, due late January, would need to show three things: Encora revenue growing at least in line with the group, exceptional items at zero, and EBIT margin at or above 16.5%, putting EPS on the path to ₹19–20 in Q4. Alternatively, a pullback to about <strong>₹1,820 (24x FY28 consensus EPS)</strong> with the order book and the 16% EBIT guide intact. The likeliest route there is an Advent block at a discount. <em>Not fired since 23 Oct: Q3 is pending, and the post-results low was ₹1,812 intraday against the old ₹1,700 bar.</em></li>
+    <li><strong>Downgrade to Sell:</strong> another board or senior-management departure, or any adverse finding from the internal audit. Also: the FY27 EBIT guide cut below 16%, Encora revenue declining QoQ in Q3, quarterly TCV below $500 mn, or organic CC growth turning negative. <em>None fired since 23 Oct.</em></li>
+  </ul>
+
+  <!-- ── 12. SOURCES ──────────────────────────────────────────────── -->
+  <h2>Sources</h2>
+  <ul>
+    <li><strong>Coforge filings (BSE/NSE), 23 Oct – 30 Nov 2026:</strong> Q2 FY27 results, factsheet and balance sheet at 30 Sep 2026 (carried from the last note); ESOP allotment (21 Nov); analyst/investor call intimation for 9 Dec (25 Nov); investor-conference intimation (11 Nov); press releases dated 3, 6, 25, 26 and 30 Nov. Read from the Screener announcement list and the Trendlyne filing summaries. Primary.</li>
+    <li>Screener.in: consolidated quarterly and annual results, Sep-26 balance sheet, shareholding (Sep-26 latest), and key data for Coforge, Persistent, LTIMindtree (LTM) and Mphasis, fetched 30 Nov 2026 via tools/report-pack.py.</li>
+    <li>Yahoo Finance chart API: COFORGE.NS close ₹2,099.90 on 30 Nov 2026 (day range ₹1,982–₹2,099.9, volume 3.46 cr), daily closes since 23 Oct for Coforge, PERSISTENT.NS, LTM.NS, MPHASIS.NS, INFY.NS, ^CNXIT and ^NSEI, plus six-month average volume and turnover via tools/liquidity.py.</li>
+    <li>Trendlyne: consensus estimates (36 analysts, target ₹2,195.06, median ₹2,255, range ₹1,267–₹2,750; EPS FY27 ₹58.98, FY28 ₹75.89; recommendation mix) and the research-report list (Motilal Oswal, ICICI Securities and Emkay, 24 Oct), fetched 30 Nov 2026.</li>
+    <li>Trendlyne monthly mutual-fund disclosure, <strong>Oct 2026</strong> (349 schemes), via tools/mf-holdings.py and tools/fundtable.py.</li>
+    <li>Press: TradingView post-results broker round-up (UBS, Nomura, Jefferies, JM Financial, Citi; 26 Oct); Business Today on the Q2 reaction (26 Oct) and CLSA (18 Nov; both pages returned 403, so figures come from search excerpts); Moneycontrol via TradingView on the Advent report and denial (26–27 Nov); The Inference and EquityPandit on the MSCI and lock-up day (30 Nov); Angel One, Kotak Neo and Outlook Money on the MSCI November review and Nuvama flow estimates (11–12 Nov); Economic Times on Jefferies' IT sector note (17 Nov); Business Standard on SpaceX/Grok (6 Nov).</li>
+    <li>Carried from earlier notes: Q2 FY27 call details, Encora deal terms ($2.35 bn EV), the board episode of September 2026, peer OPM and RoE.</li>
+  </ul>
+
+  <div class="foot">Generated 30 Nov 2026 (post-Q2 refresh of the 23 Oct 2026 note; Hold maintained) · Price basis ₹2,099.90 (NSE close, 30 Nov 2026, via Yahoo Finance; the MSCI rebalancing day, so the close reflects index flows. One same-day press report quoted ₹2,004, likely an intraday print) · Consensus target ₹2,195 (Trendlyne, 36 analysts, 30 Nov 2026) · Latest results: Q2 FY27 (23 Oct 2026); Q3 board date not yet filed · ⚠ verify: CLSA's ₹2,522 target (single press source); UBS, Nomura, Jefferies, JM Financial, Citi and Nirmal Bang targets from press, not the notes; Advent's ~20% stake, the 9.4 cr consideration shares and the six-month lock-up from press, not a filing; the ~1.4 cr gap to the 10.8 cr share-count increase is unexplained; organic YoY growth of ~8% is derived. Not investment advice.</div>
+</div>
+</body>
+</html>
