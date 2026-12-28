@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paras Defence &amp; Space Technologies Limited (NSE: PARAS) | Stock Research</title>
+
+<!-- ── Machine-readable meta (template v2) ─────────────────────────────
+     Required: ticker, name, generated, price
+     rating   : Buy | Hold | Sell   — nothing else
+     risk     : high               — omit entirely for ordinary risk
+     hasgaps  : true               — omit/false when fully primary-sourced
+------------------------------------------------------------------------->
+<meta name="type"      content="stock">
+<meta name="ticker"    content="PARAS">
+<meta name="exchange"  content="NSE">
+<meta name="name"      content="Paras Defence &amp; Space Technologies Limited">
+<meta name="sector"    content="Defence · Optics / Space">
+<meta name="rating"    content="Hold">
+<meta name="risk"      content="high">
+<meta name="generated" content="2026-12-28">
+<meta name="price"     content="1577">
+<meta name="target"    content="960">
+<meta name="targetsrc" content="Trendlyne consensus · 1 analyst">
+<meta name="hasgaps"   content="true">
+
+<style>
+  /* ── Type scale & palette ─────────────────────────────────────────────
+     Serif display for headings, system UI sans for body, tabular numerals
+     for every figure. All system fonts — no network, no CSP issues, and
+     instant render inside the app's sandboxed iframe.                    */
+  :root{
+    --paper:#fcfcfa;      /* page                */
+    --card:#ffffff;       /* raised surfaces     */
+    --ink:#1a1f28;        /* primary text        */
+    --ink2:#4a5462;       /* secondary text      */
+    --ink3:#7b8694;       /* labels, captions    */
+    --line:#e6e4de;       /* hairlines           */
+    --line2:#f0efea;      /* inner table rules   */
+    --accent:#0f6e62;     /* teal — links, rules */
+    --soft:#f1f7f6;       /* accent tint         */
+    --warn:#a35a09;       /* amber — cautions    */
+    --warnbg:#fdf7ee;
+    --up:#12734f;
+    --dn:#b3261e;
+    --serif:"Iowan Old Style","Charter","Bitstream Charter","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font:16px/1.62 var(--sans);
+    font-variant-numeric:tabular-nums;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:36px 24px 72px}
+
+  /* ── Masthead ─────────────────────────────────────────────────────── */
+  .kicker{color:var(--ink3);font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;font-weight:600}
+  h1{font-family:var(--serif);font-size:2rem;line-height:1.15;margin:.28em 0 .12em;letter-spacing:-.01em;font-weight:600}
+  h1 .tik{color:var(--ink3);font-weight:400;font-size:1.15rem;font-family:var(--sans);letter-spacing:0}
+  .subline{color:var(--ink2);font-size:.9rem;margin:.2em 0 1.1em}
+  .rating-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:1.6em}
+  .badge{display:inline-block;border-radius:5px;padding:5px 13px;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+  .badge-buy{background:#e6f2ec;color:#0d5c40;box-shadow:inset 0 0 0 1px #bfdccf}
+  .badge-hold{background:#fbf2e3;color:#8a5a10;box-shadow:inset 0 0 0 1px #eddcbd}
+  .badge-sell{background:#fbeae9;color:#9c211b;box-shadow:inset 0 0 0 1px #f0cbc8}
+  .risk-tag{display:inline-block;border-radius:5px;padding:5px 11px;font-size:.72rem;font-weight:700;
+            letter-spacing:.05em;text-transform:uppercase;background:#f4f1fb;color:#5b4a94;box-shadow:inset 0 0 0 1px #ded6f2}
+
+  /* ── Headings ─────────────────────────────────────────────────────── */
+  h2{font-family:var(--serif);font-size:1.22rem;font-weight:600;margin:2.4em 0 .7em;padding-bottom:.34em;
+     border-bottom:2px solid var(--accent);letter-spacing:-.005em}
+  h2:first-of-type{margin-top:1.6em}
+  h3{font-size:.82rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);margin:1.7em 0 .5em}
+  p{margin:0 0 1em}
+  a{color:var(--accent)}
+
+  /* ── Key-data grid (the top table) ────────────────────────────────── */
+  .kd{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+      border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 1.5em}
+  .kd div{background:var(--card);padding:11px 13px}
+  .kd .k{display:block;font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);font-weight:700;margin-bottom:3px}
+  .kd .v{font-size:1.02rem;font-weight:600;line-height:1.25}
+  .kd .v small{font-weight:500;color:var(--ink2);font-size:.8rem}
+  .up{color:var(--up)}.dn{color:var(--dn)}
+
+  /* ── Tables ───────────────────────────────────────────────────────── */
+  table{width:100%;border-collapse:collapse;font-size:.9rem;margin:0 0 1.2em}
+  thead th{font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);font-weight:700;
+           text-align:right;padding:8px 10px;border-bottom:1.5px solid var(--line)}
+  thead th:first-child{text-align:left}
+  tbody th{text-align:left;font-weight:600;padding:9px 10px;border-bottom:1px solid var(--line2);color:var(--ink)}
+  tbody td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line2)}
+  tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
+  tbody tr.total th,tbody tr.total td{border-top:1.5px solid var(--line);font-weight:700}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:4px 10px;margin-bottom:1.4em}
+
+  /* ── Callouts ─────────────────────────────────────────────────────── */
+  .callout{background:var(--soft);border-left:3px solid var(--accent);padding:14px 17px;border-radius:0 9px 9px 0;margin:1.3em 0;font-size:.94rem}
+  .callout.warn{border-left-color:var(--warn);background:var(--warnbg)}
+  .callout p:last-child{margin-bottom:0}
+
+  /* ── Collapsible full fund-holdings list ──────────────────────────── */
+  .fundlist{margin:-.6em 0 1.4em}
+  .fundlist>summary{cursor:pointer;display:inline-block;list-style:none;font-size:.8rem;font-weight:700;
+                    letter-spacing:.04em;color:var(--accent);padding:6px 12px;border:1px solid var(--line);
+                    border-radius:20px;background:var(--card);user-select:none}
+  .fundlist>summary::-webkit-details-marker{display:none}
+  .fundlist>summary::before{content:'+ ';font-weight:800}
+  .fundlist[open]>summary::before{content:'– ';font-weight:800}
+  .fundlist>summary:hover{background:var(--soft)}
+  .fundlist[open]>summary{margin-bottom:.9em}
+
+  /* ── News / governance ────────────────────────────────────────────── */
+  .news{list-style:none;padding:0;margin:0 0 1.2em}
+  .news li{padding:11px 0;border-bottom:1px solid var(--line2);display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:baseline}
+  .news li:last-child{border-bottom:none}
+  .news .date{font-size:.74rem;color:var(--ink3);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+  .people{display:grid;gap:10px;margin-bottom:1.2em}
+  .person{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+  .person .nm{font-weight:700}
+  .person .rl{font-size:.76rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em;font-weight:700;margin-bottom:4px}
+
+  .delta{font-size:.83rem;color:var(--ink3);margin:-.6em 0 1.3em}
+  ul{padding-left:1.15em;margin:0 0 1.1em}
+  li{margin:.4em 0}
+  .foot{margin-top:3em;padding-top:1.1em;border-top:1px solid var(--line);color:var(--ink3);font-size:.79rem;line-height:1.55}
+
+  @media (max-width:640px){
+    .wrap{padding:24px 16px 56px}
+    h1{font-size:1.55rem}
+    .kd{grid-template-columns:repeat(2,1fr)}
+    .news li{grid-template-columns:1fr;gap:2px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">Stock Research · Defence · Optics / Space / Electronics · 28 Dec 2026</div>
+  <h1>Paras Defence &amp; Space Technologies Limited <span class="tik">· NSE: PARAS</span></h1>
+  <div class="subline">India's only listed private maker of defence and space optics. December brought an Airbus drone partnership and a record high, but no order and no new numbers. At 122x trailing earnings the stock now sits 22% above even our bull-case value. Minority holders let the ₹150 cr anti-drone mandate through on the second try, 55–45.</div>
+  <div class="rating-row">
+    <span class="badge badge-hold">Hold</span>
+    <span class="risk-tag">High risk</span>
+  </div>
+
+  <!-- ── 1. KEY DATA ──────────────────────────────────────────────── -->
+  <div class="kd">
+    <div><span class="k">Share price</span><span class="v">₹1,577.00</span></div>
+    <div><span class="k">52W range <small>closes</small></span><span class="v">₹585 – ₹1,642</span></div>
+    <div><span class="k">Market cap</span><span class="v">₹12,709 cr<sup>d</sup></span></div>
+    <div><span class="k">Dividend yield</span><span class="v">0.06%</span></div>
+    <div><span class="k">TTM P/E</span><span class="v">122x<sup>d</sup></span></div>
+    <div><span class="k">P/BV</span><span class="v">16.5x<sup>d</sup></span></div>
+    <div><span class="k">Net debt</span><span class="v up">−₹161 cr<sup>d</sup> <small>net cash</small></span></div>
+    <div><span class="k">Debt / equity</span><span class="v">0.04x<sup>d</sup></span></div>
+    <div><span class="k">Avg daily volume <span style="font-weight:400;color:var(--ink3)">· 6M</span></span><span class="v">14.8 L sh</span></div>
+    <div><span class="k">Avg daily turnover <span style="font-weight:400;color:var(--ink3)">· 6M</span></span><span class="v">₹207 cr</span></div>
+  </div>
+
+  <!-- ── 2. VERDICT ───────────────────────────────────────────────── -->
+  <h2>Verdict</h2>
+  <p><strong>Good news on the story, nothing new in the numbers, and an even higher price. Hold, high risk.</strong> The stock is up 12.7% since the 30 Nov note, from ₹1,399.90 to ₹1,577, and made a record close of ₹1,642 on 22 Dec. Two things moved it. On 3 Dec <strong>Airbus named Paras its industrial partner in India for drones</strong>: five Airbus Helicopters platforms, Paras as prime contractor for defence and home ministry tenders, an exclusive 36-month term, starting with local assembly of the small Flexrotor. No order, quantity or value was stated, so it adds nothing to the order book yet. The second was the <strong>sector</strong>. The 16 Dec and 21 Dec jumps came on days when the whole defence group rallied, on budget hopes and then the Air Force clearing the Tejas Mk1A for induction. There was no Paras filing, order or bulk deal on 21 Dec.</p>
+  <p>The business itself is where the last note left it. Q2 FY27 (Sep quarter) is still the latest result: revenue up 43%, margin 29%, first-half operating cash ₹86 cr. Q3 results are due in late January or February. The board date is not yet filed, but the trading window closes on 1 Jan. FY27 guidance of ₹600–650 cr needs only 16–34% second-half growth<sup>d</sup>. No order or order-book update has been filed since the ₹26.6 cr DRDO order of 28 Sep.</p>
+  <p>The reasons this is not a Buy have got stronger. <strong>Valuation:</strong> 122x trailing earnings and 16.5x book, about 103x on 40% FY27 growth<sup>d</sup>. Re-run at ₹1,577, our scenario table puts the price 22% above the bull case. The price implies about 40% profit growth every year to FY31 even with a 45x exit multiple<sup>d</sup>. <strong>Governance:</strong> the ₹150 cr related-party mandate with the 55%-owned anti-drone subsidiary <strong>passed</strong> on 4 Dec, with 54.7% for and 45.3% against, and promoters barred from voting. That reverses September's 56.8% rejection, but only about 18% of non-promoter shares voted<sup>d</sup>, and the 84 holders who voted against cast on average almost five times as many shares each as the 483 who voted for<sup>d</sup>. The money can now flow. Whether it grows is what to watch. The rating stays <strong>Hold</strong> because no trigger fired either way: the business has not deteriorated, and the price has moved away from the Buy zone, not towards it. For a holder this means keep, don't add. Trimming above ₹1,600 is defensible on valuation alone.</p>
+  <div class="callout">
+    <p><strong>What changed since 30 Nov 2026.</strong> Price +12.7% (₹1,399.90 → ₹1,577). That beat the Nifty (−3.3%) and most peers: Apollo −6.0%, BEL +0.4%, Zen +5.3%, HAL +7.7%, Astra +8.6%. Only Data Patterns did better, at +21.7%. Trailing P/E rose from 108x to 122x on unchanged earnings. <strong>New facts:</strong> the Airbus UAS partnership (3–4 Dec). The postal ballot approved the anti-drone mandate (4 Dec). Paras sold its entire 47.5% stake in Krasny Paras Defence Technologies for ₹52.25 lakh (3 Dec). The November fund disclosure is flat: 26 schemes, net +37k shares, no new active fund house. Trading window closes 1 Jan ahead of Q3. <strong>Unchanged:</strong> one tracked analyst (Sell, ₹960, now 39% below the price), no new orders, no order-book update, no insider or promoter trades (the last was June 2025), and the shareholding is still the September filing. <strong>Rating unchanged: Hold, high risk.</strong> No trigger fired (see "What would change the rating").</p>
+  </div>
+
+  <!-- ── 3. BROKER ESTIMATES ──────────────────────────────────────── -->
+  <h2>Broker estimates</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Source</th><th>Rating</th><th>Target</th><th>vs spot</th><th>Dated</th></tr></thead>
+    <tbody>
+      <tr><th>Unnamed analyst <span style="font-weight:400;color:var(--ink3)">(Trendlyne consensus)</span></th><td>Sell</td><td>₹960</td><td class="dn">−39.1%</td><td>as of 28 Dec 26</td></tr>
+      <tr class="total"><th>Consensus (n=1)</th><td>Sell</td><td>₹960</td><td class="dn">−39.1%</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="kd" style="grid-template-columns:repeat(3,1fr)">
+    <div><span class="k">Forward P/E (FY27E)</span><span class="v"><span style="color:var(--ink3)">n/a</span></span></div>
+    <div><span class="k">FY27E revenue growth <small>(consensus)</small></span><span class="v">30.2%</span></div>
+    <div><span class="k">FY27 revenue guidance</span><span class="v">₹600–650 cr</span></div>
+  </div>
+  <div class="delta"><span style="display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--warn);background:var(--warnbg);border-radius:4px;padding:1px 6px">unreconciled</span> Coverage hasn't changed since 30 Nov: <strong>one unnamed analyst</strong>, Sell, ₹960, and 30.2% FY27 revenue growth. The only other row on Trendlyne's research page is a 2022 Edelweiss note marked Pre-Bonus/Split, which is excluded. No broker published on the Airbus partnership. The 4 Dec coverage carried only technical-analyst levels, which are not targets. No consensus EPS is published, so forward P/E is n/a. As simple arithmetic, 40% profit growth on FY26's EPS of ₹10.93 gives ₹15.3, or about 103x<sup>d</sup>.</div>
+
+  <h3>Intrinsic value · scenario estimate (re-run 28 Dec 2026)</h3>
+  <p>With only one analyst publishing, this is our own rough range, using the same method as on 30 Nov. FY26 profit (₹89 cr) is grown to FY31 and valued at an exit multiple. That value is discounted back 4.25 years at 14% a year (÷1.745), then ₹161 cr of net cash is added, over 8.06 cr shares<sup>d</sup>. Management guides about 40% growth in FY27 and at least as much in FY28; the scenarios assume that pace fades over five years. The inputs are unchanged because no new results have been published. Only the price and the discount period moved.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Scenario</th><th>Profit CAGR FY26–31</th><th>FY31 PAT</th><th>Exit P/E</th><th>Value / share</th><th>vs ₹1,577</th><th>was (30 Nov, vs ₹1,399.90)</th></tr></thead>
+    <tbody>
+      <tr><th>Bull <small>guidance met, then sustained</small></th><td>35%</td><td>≈ ₹400 cr</td><td>45x</td><td>≈ ₹1,295<sup>d</sup></td><td class="dn">−18%</td><td>≈ ₹1,285 · −8%</td></tr>
+      <tr><th>Base</th><td>25%</td><td>≈ ₹270 cr</td><td>35x</td><td>≈ ₹695<sup>d</sup></td><td class="dn">−56%</td><td>≈ ₹690 · −51%</td></tr>
+      <tr><th>Bear <small>orders lumpy, receivables stay high</small></th><td>15%</td><td>≈ ₹180 cr</td><td>25x</td><td>≈ ₹340<sup>d</sup></td><td class="dn">−79%</td><td>≈ ₹335 · −76%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta"><strong>Reading.</strong> The price is now 22% above the bull case (₹1,577 against about ₹1,295), up from 8% above on 30 Nov. To justify ₹1,577 on these terms, profit has to compound at about <strong>40% a year for five years</strong> (to about ₹490 cr by FY31) and still earn a 45x multiple at the end. At a 35x exit it needs about 48%<sup>d</sup>. That is management's FY27–28 guidance stretched over five years with no fade. The Airbus deal is the kind of optionality that could support it, but it is not in any of the numbers yet. These are scenario arithmetic, not forecasts. Each ±5x on the base-case exit multiple moves value by about ±₹95.</div>
+
+  <!-- ── 5. FINANCIALS ────────────────────────────────────────────── -->
+  <h2>Financials</h2>
+  <h3>Annual · consolidated, ₹ cr</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>₹ crore</th><th>FY24</th><th>FY25</th><th>FY26</th><th>TTM Sep 26</th></tr></thead>
+    <tbody>
+      <tr><th>Revenue</th><td>254</td><td>365</td><td>477</td><td>557</td></tr>
+      <tr><th>Growth</th><td>+14%</td><td>+44%</td><td>+31%</td><td>—</td></tr>
+      <tr><th>EBITDA</th><td>53</td><td>100</td><td>122</td><td>145</td></tr>
+      <tr><th>Growth</th><td>−9%</td><td>+89%</td><td>+22%</td><td>—</td></tr>
+      <tr><th>EBITDA margin</th><td>21%</td><td>27%</td><td>26%</td><td>26%</td></tr>
+      <tr><th>PAT</th><td>30</td><td>61</td><td>89</td><td>107</td></tr>
+      <tr><th>Growth</th><td>−17%</td><td>+103%</td><td>+46%</td><td>—</td></tr>
+      <tr class="total"><th>EPS (₹)</th><td>4.11</td><td>7.87</td><td>10.93</td><td>12.92</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Trailing revenue rose ₹46 cr and trailing profit ₹11 cr in one quarter. EPS is on the ₹5 face value after the July 2026 split. First half FY27: revenue ₹279 cr (+40%) and profit to owners ₹51.5 cr (+45%), from the filed half-year statement.</div>
+
+  <h3>Quarterly — last 4 · consolidated, ₹ cr</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>₹ crore</th><th>Q3 FY26<br>Dec 25</th><th>Q4 FY26<br>Mar 26</th><th>Q1 FY27<br>Jun 26</th><th>Q2 FY27<br>Sep 26</th></tr></thead>
+    <tbody>
+      <tr><th>Revenue</th><td>106</td><td>171</td><td>128</td><td>151</td></tr>
+      <tr><th>YoY growth</th><td>+24%</td><td>+58%</td><td>+37%</td><td class="up">+43%</td></tr>
+      <tr><th>EBITDA</th><td>26</td><td>43</td><td>32</td><td>45</td></tr>
+      <tr><th>EBITDA margin</th><td>25%</td><td>25%</td><td>25%</td><td class="up">29%</td></tr>
+      <tr><th>PAT</th><td>17</td><td>39</td><td>21</td><td>31</td></tr>
+      <tr><th>YoY growth</th><td>+21%</td><td>+86%</td><td>+50%</td><td class="up">+57%</td></tr>
+      <tr class="total"><th>Net margin</th><td>16.0%</td><td>22.8%</td><td>16.4%</td><td>20.2%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta"><strong>Q2 FY27 is still the latest declared quarter</strong> — nothing has been reported since the 30 Nov note, so these tables are unchanged. The 12 Oct note had said the year-ago base was ₹106 cr of revenue and ₹19 cr of profit, and that growth below 20% at this multiple would be a warning. The company reported ₹151.1 cr of revenue (+43%) and ₹30.6 cr of profit (+57%), or ₹30.3 cr to owners (+47%; the line most sites quote). Against Q1, revenue rose 18% and profit 43%. Other income was only ₹0.2 cr, so the profit came from operations. <strong>By segment</strong> (consolidated): optics revenue was ₹74.7 cr (+96%) with segment profit of ₹45.0 cr (₹18.7 cr a year ago). Defence engineering revenue was ₹76.5 cr (+14%) but segment profit was ₹6.9 cr (₹16.9 cr a year ago, ₹12.2 cr in Q1). Material costs rose faster than revenue, about 51% of revenue against 44%<sup>d</sup> (read from a poor scan). Upstox attributes this to supply-chain disruption.</div>
+
+  <h3>Balance sheet &amp; cash · ₹ cr</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>As at</th><th>Borrowings</th><th>Cash</th><th>Net debt<sup>d</sup></th><th>Equity</th><th>Receivables</th><th>Op. cash flow</th><th>Free cash flow</th></tr></thead>
+    <tbody>
+      <tr><th>Mar 24</th><td>66</td><td>11</td><td>55</td><td>445</td><td>198</td><td class="dn">−46</td><td class="dn">−71</td></tr>
+      <tr><th>Mar 25</th><td>24</td><td>111</td><td class="up">−87</td><td>640</td><td>295</td><td>45</td><td>10</td></tr>
+      <tr><th>Mar 26</th><td>27</td><td>119</td><td class="up">−92</td><td>725</td><td>363</td><td>25</td><td class="dn">−10</td></tr>
+      <tr><th>Sep 26 <small>(H1)</small></th><td>31</td><td>192</td><td class="up">−161</td><td>770</td><td>372</td><td class="up">86</td><td class="up">73<sup>d</sup></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="callout warn">
+    <p><strong>Cash improved, but customers aren't paying faster yet.</strong> H1 operating cash flow was ₹86 cr against −₹14 cr a year earlier. After ₹13 cr of capex, free cash flow was ₹73 cr<sup>d</sup>, and bank deposits rose by ₹71 cr. The sources, from the filed statement: receivables barely moved (₹363 cr to ₹372 cr), inventory took ₹34 cr, and payables and other liabilities supplied ₹68 cr. Other current liabilities alone rose from ₹110 cr to ₹163 cr, normally advances on new contracts, though the filing doesn't break it out. Payables to small suppliers (MSMEs) quadrupled to ₹42 cr. Advances are a good sign; stretching small suppliers is not. Receivable days are about 244 on trailing revenue<sup>d</sup>, down from 278 in FY26 because revenue grew, not because collections improved.</p>
+  </div>
+
+  <!-- ── 6. MUTUAL FUND HOLDINGS ──────────────────────────────────── -->
+  <h2>Mutual fund holdings <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· Nov 2026 disclosure</span></h2>
+  <div class="callout">
+    <p><strong>26 schemes across 12 AMCs</strong> hold 31.0 lakh shares, about <strong>3.85%</strong> of the company<sup>d</sup>, worth ₹490 cr at ₹1,577. That is almost unchanged from October (26 schemes, 30.7 lakh shares). In November 8 schemes bought and 5 sold, a net 37,325 shares added, with no new holders and no exits. The only active buyer of note was <strong>TrustMF Multi Cap, up 33,994 shares to 1.10 lakh</strong>. HSBC's two schemes, the largest positions, were unchanged for another month, as were TrustMF Small Cap and Samco Active Momentum. Every other change was a defence or broad-market index fund rebalancing by a few hundred shares. <strong>None of the large active houses</strong> that met management at Kotak's 27 Nov conference (ICICI Pru, Nippon, LIC MF, Tata, Bandhan, Motilal Oswal AMC) has appeared as a holder.</p>
+  </div>
+  <h3>Top 5 holders by value held</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Scheme</th><th>Category</th><th>Shares</th><th>Value held<br>₹ cr<sup>d</sup></th><th>% of scheme</th><th>Scheme AUM<br>₹ cr<sup>d</sup></th><th>Chg Nov</th></tr></thead>
+    <tbody>
+      <tr><th>HSBC Small Cap</th><td>Small Cap</td><td>7,80,805</td><td>123</td><td>0.57%</td><td>19,176</td><td>unch</td></tr>
+      <tr><th>HSBC Multi Cap</th><td>Multi Cap</td><td>6,01,301</td><td>95</td><td>1.20%</td><td>7,015</td><td>unch</td></tr>
+      <tr><th>Motilal Oswal Nifty India Defence Index</th><td>Index</td><td>4,89,282</td><td>77</td><td>1.21%</td><td>5,661</td><td class="up">+2,557</td></tr>
+      <tr><th>TrustMF Small Cap</th><td>Small Cap</td><td>4,29,235</td><td>68</td><td>1.36%</td><td>4,418</td><td>unch</td></tr>
+      <tr><th>Aditya BSL Nifty India Defence Index</th><td>Index</td><td>1,30,205</td><td>21</td><td>1.21%</td><td>1,506</td><td class="up">+877</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <details class="fundlist">
+    <summary>Show all 26 schemes holding this stock</summary>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Scheme</th><th>Shares</th><th>% of scheme</th><th>Chg Nov 2026</th></tr></thead>
+      <tbody>
+        <tr><th>HSBC Small Cap Fund Reg Gr</th><td>7,80,805</td><td>0.57%</td><td>unch</td></tr>
+        <tr><th>HSBC Multi Cap Reg Gr</th><td>6,01,301</td><td>1.20%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Nifty IND Dfnc Idx Reg Gr</th><td>4,89,282</td><td>1.21%</td><td class="up">+2,557</td></tr>
+        <tr><th>TrustMF Small Cap Reg Gr</th><td>4,29,235</td><td>1.36%</td><td>unch</td></tr>
+        <tr><th>Aditya BSL Nifty India Dfnc Idx Reg Gr</th><td>1,30,205</td><td>1.21%</td><td class="up">+877</td></tr>
+        <tr><th>Motilal Oswal Nifty India Defence ETF</th><td>1,13,523</td><td>1.21%</td><td class="dn">−196</td></tr>
+        <tr><th>TRUSTMF Multi Cap Regular Growth</th><td>1,09,655</td><td>1.38%</td><td class="up">+33,994</td></tr>
+        <tr><th>Samco Active Momentum Reg Gr</th><td>95,097</td><td>1.65%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal Nifty Mcrcp 250 Idx Reg Gr</th><td>92,751</td><td>0.58%</td><td class="dn">−1,576</td></tr>
+        <tr><th>TrustMF Flexi Cap Reg Gr</th><td>84,953</td><td>1.03%</td><td>unch</td></tr>
+        <tr><th>TRUSTMF Mid Cap Reg Gr</th><td>63,933</td><td>1.04%</td><td>unch</td></tr>
+        <tr><th>Axis Nifty India Defence Index Reg Gr</th><td>34,942</td><td>1.21%</td><td class="dn">−492</td></tr>
+        <tr><th>Groww Nifty India Defence ETF</th><td>32,069</td><td>1.21%</td><td class="up">+251</td></tr>
+        <tr><th>Mirae Asset BSE India Defence ETF</th><td>19,462</td><td>1.34%</td><td class="up">+642</td></tr>
+        <tr><th>Samco Special Opportunities Reg Gr</th><td>12,155</td><td>1.47%</td><td>unch</td></tr>
+        <tr><th>Samco Small Cap Reg Gr</th><td>8,083</td><td>0.37%</td><td>unch</td></tr>
+        <tr><th>Invesco India Nifty India Dfnc IdxRgGr</th><td>3,598</td><td>1.20%</td><td class="up">+219</td></tr>
+        <tr><th>SBI BSE India Defence ETF</th><td>2,503</td><td>1.33%</td><td class="up">+1,069</td></tr>
+        <tr><th>Groww Nifty Total Market Idx Reg Gr</th><td>635</td><td>0.02%</td><td class="up">+1</td></tr>
+        <tr><th>Aditya Birla Sun Life BSE Ttl MktIdxRgGr</th><td>128</td><td>0.02%</td><td class="dn">−19</td></tr>
+        <tr><th>Angel One Nifty Total Market Idx Reg Gr</th><td>105</td><td>0.02%</td><td>unch</td></tr>
+        <tr><th>Motilal Oswal BSE 1000 Index Reg Gr</th><td>103</td><td>0.02%</td><td class="dn">−2</td></tr>
+        <tr><th>Angel One Nifty Total Market ETF</th><td>80</td><td>0.02%</td><td>unch</td></tr>
+        <tr><th>Bandhan Nifty Total Market Index Reg Gr</th><td>76</td><td>0.02%</td><td>unch</td></tr>
+        <tr><th>Mirae Asset Nifty Total Mkt Idx Reg Gr</th><td>63</td><td>0.02%</td><td>unch</td></tr>
+        <tr><th>Aditya Birla Sun Life BSE Total Mkt ETF</th><td>28</td><td>0.02%</td><td>unch</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </details>
+  <div class="delta">HSBC (about ₹218 cr across two schemes) and TrustMF (about ₹108 cr across four) are still the only active fund houses with meaningful positions. The rest are defence and broad-market index products, which buy mechanically. Overlap with your own funds: none. Your Motilal Oswal Large &amp; Midcap is not a holder; the Motilal Oswal holders are its defence, microcap and BSE 1000 index products. Value held is at ₹1,577. Scheme AUM is backed out from the November-end weight at the 30 Nov close of ₹1,399.90.</div>
+
+  <!-- ── 7. LATEST NEWS ───────────────────────────────────────────── -->
+  <h2>Latest news <span style="font-weight:400;color:var(--ink3);font-size:.85rem">· last 3 months</span></h2>
+  <ul class="news">
+    <li><span class="date">24 Dec 26</span><span><strong>Trading window closes from 1 Jan 2027</strong> until 48 hours after the Q3 FY27 results. No board date has been filed yet. The stock closed at ₹1,577, down 2.8% on the day and 4% below the 22 Dec record.</span></li>
+    <li><span class="date">21–22 Dec 26</span><span><strong>Up 8.5% to ₹1,613.40 on 21 Dec, then a record close of ₹1,642 on 22 Dec</strong> (intraday high ₹1,662). The trigger was sector-wide. The Nifty India Defence index hit a record intraday 10,102 after the Air Force cleared the Tejas Mk1A for induction, and HAL, Midhani and Zen rose 3.7–7.3% intraday. Paras led the group: peers closed up 1.7–3.6% while the Nifty fell 0.6%. Volume was 52.6 lakh shares, about 3.5x the six-month average<sup>d</sup>. There was <strong>no Paras filing, no order, and no PARAS bulk deal</strong> on NSE that day.</span></li>
+    <li><span class="date">16 Dec 26</span><span><strong>Up 5.1%</strong> in a small-cap defence rally led by Data Patterns (+8.7%, part of the consortium named lowest bidder for the AMCA fighter programme). Coverage cited expectations of a bigger defence allocation in the February 2027 Budget. Nothing company-specific.</span></li>
+    <li><span class="date">4 Dec 26</span><span><strong>Postal ballot passes the ₹150 cr Paras Anti-Drone mandate:</strong> 54.67% for (483 holders, 37.9 lakh votes) and 45.33% against (84 holders, 31.4 lakh votes). Promoters were interested parties and could not vote. The AGM had rejected the same mandate in September.</span></li>
+    <li><span class="date">3–4 Dec 26</span><span><strong>Airbus selects Paras as its commercial and industrial partner in India for drones.</strong> The deal covers industrialising five Airbus Helicopters platforms (U030 Flexrotor, Capa X, Aliaca, VSR700, U145), with Paras as prime contractor for defence and home ministry tenders. It starts with transfer of technology and local assembly of the 25 kg Flexrotor, targets up to 60% indigenisation, and Paras will base a demonstration unit in India. Secondary reports of the teaming filing give an exclusive 36-month term. <strong>No order, quantity or value was disclosed.</strong> The stock rose as much as 14.5% to ₹1,638.90 on 4 Dec and closed at ₹1,533.50 (+7.1%) on 2.18 crore shares, about 15x normal. The day's bulk deals were high-frequency firms buying and selling the same quantities (Microcurves, QE Securities, Jump Trading, HRTI, Algocore), not institutional accumulation. A revised release on 4 Dec corrected the Airbus quote's attribution.</span></li>
+    <li><span class="date">3 Dec 26</span><span><strong>Sold its entire 47.5% stake in Krasny Paras Defence Technologies</strong> to Krasny Defence Technologies for ₹52.25 lakh. The associate contributed 0.12% of FY26 turnover. The company says the buyer is not a promoter-group entity. This is tidy-up, not material.</span></li>
+    <li><span class="date">30 Nov 26</span><span><strong>The stock rose 7.5% to ₹1,399.90 in a sector-wide defence rally.</strong> The Nifty India Defence index ended November up about 9%. There was no company-specific news.</span></li>
+    <li><span class="date">27 Nov 26</span><span><strong>Kotak Midcap Conference:</strong> one-on-one and group meetings with about 66 investors, including ICICI Pru AMC, Nippon, LIC MF, Tata AMC, Motilal Oswal AMC, Bandhan MF, T. Rowe Price, Temasek and HSBC Global AM.</span></li>
+    <li><span class="date">16–17 Nov 26</span><span><strong>BofA India Corporate Day, Singapore:</strong> meetings with 10 investors, including UBS AM, Morgan Stanley IM, Fullerton and ABSL AMC.</span></li>
+    <li><span class="date">3 Nov 26</span><span><strong>Postal ballot notice</strong> re-seeking the ₹150 cr related-party mandate with Paras Anti-Drone Technologies (55% subsidiary), equal to 31% of FY26 revenue. Voting ran from 5 Nov to 4 Dec.</span></li>
+    <li><span class="date">29 Oct 26</span><span><strong>Q2 FY27 results:</strong> revenue ₹151 cr (+43%), EBITDA margin 29.5%, profit to owners ₹30.3 cr (+47%), H1 operating cash flow ₹86 cr.</span></li>
+    <li><span class="date">26 Oct 26</span><span><strong>The Defence Acquisition Council approved about ₹2.12 lakh cr of proposals</strong>, including counter-drone systems for tanks, VSHORADS and long-range kamikaze drones. These are first-stage approvals, not orders.</span></li>
+    <li><span class="date">17 Oct 26</span><span><strong>September shareholding:</strong> DIIs 4.62% (from 3.04%), FIIs 7.48% (from 8.29%), promoters unchanged at 53.20%.</span></li>
+    <li><span class="date">30 Sep 26</span><span><strong>ICRA upgraded the rating to A (Stable)</strong> from A− (Positive).</span></li>
+    <li><span class="date">28 Sep 26</span><span><strong>₹26.59 cr DRDO order</strong> to act as lead integrator for the optics unit of a hyperspectral earth-observation payload, due by Sep 2027. This is still the last order disclosed.</span></li>
+  </ul>
+
+  <!-- ── 8. CORPORATE GOVERNANCE ──────────────────────────────────── -->
+  <h2>Corporate governance</h2>
+  <h3>Shareholding — last 5 quarters</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>%</th><th>Sep 25</th><th>Dec 25</th><th>Mar 26</th><th>Jun 26</th><th>Sep 26</th></tr></thead>
+    <tbody>
+      <tr><th>Promoters</th><td>53.20</td><td>53.20</td><td>53.20</td><td>53.20</td><td>53.20</td></tr>
+      <tr><th>FIIs</th><td>5.70</td><td>4.92</td><td>5.06</td><td>8.29</td><td class="dn">7.48</td></tr>
+      <tr><th>DIIs</th><td>1.46</td><td>1.28</td><td>1.24</td><td>3.04</td><td class="up">4.62</td></tr>
+      <tr><th>Public</th><td>39.64</td><td>40.61</td><td>40.52</td><td>35.46</td><td>34.70</td></tr>
+      <tr class="total"><th>Shareholders (no.)</th><td>3,70,508</td><td>3,69,101</td><td>3,76,813</td><td>3,36,442</td><td>3,43,483</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="callout">
+    <p><strong>The mandate passed, narrowly and on a thin vote.</strong> The December-quarter shareholding is not out yet (due by mid-January), so the table is unchanged. Promoters have held 53.20% for five quarters, no pledge is disclosed, and <strong>no insider or promoter trade has been filed since June 2025</strong>. The 4 Dec postal ballot approved the ₹150 cr Paras Anti-Drone mandate 54.67% to 45.33%, reversing the 56.8% rejection at the September AGM. Only 69.3 lakh shares voted, about 18% of non-promoter shares<sup>d</sup>. The two sides looked very different. The 84 holders who voted against averaged about 37,400 shares each, against about 7,800 for the 483 who voted for<sup>d</sup>, which suggests the opposition again came from larger, likely institutional holders. The filed category breakdown is too poorly scanned to confirm this. So the mandate is legal but still contested. Up to ₹150 cr a year, about 31% of FY26 revenue, can now move to a 55%-owned subsidiary as trade, loans, guarantees and OCPS. The half-yearly related-party disclosure with the FY27 results will be the first test of how much of it is used.</p>
+  </div>
+  <h3>People</h3>
+  <div class="people">
+    <div class="person"><div class="rl">Promoter · Managing Director</div><div class="nm">Munjal Sharad Shah</div>Joined the family firm in 1997 and has been MD since 2018. He built it into a defence and space optics business. He is also MD of Paras Anti-Drone Technologies, the counterparty in the contested mandate. His daughter Anushka Munjal Shah was named VP Business Development (senior management) in July 2026.</div>
+    <div class="person"><div class="rl">Promoter · Founder &amp; Chairman</div><div class="nm">Sharad Shah</div>Founded the original business. Group entities (Paras Anti-Drone, Controp-Paras, Paras Heven Drones, Paras Semiconductors and others) mean related-party flows need checking every year. The September vote shows minority holders are now doing so. Whole-time director Shilpa Mahajan and two independent directors also sit on the anti-drone subsidiary's board.</div>
+  </div>
+
+
+  <!-- ── 9. BUSINESS ──────────────────────────────────────────────── -->
+  <h2>Business</h2>
+  <h3>Nature of business</h3>
+  <p>The business has two reported segments. <strong>Optics &amp; optronic systems</strong> covers infrared lenses, space optics, gratings and mirrors, submarine periscopes and hyperspectral cameras. It was 42% of FY26 revenue and almost half of Q2 FY27 revenue, and now earns nearly all segment profit. <strong>Defence engineering</strong> covers EMP protection, defence electronics, heavy engineering and, through the 55% subsidiary Paras Anti-Drone, counter-drone detection and jamming systems. It was 46% of FY26 revenue, with subsidiaries about 12%. Customers are mostly the defence ministry, DRDO labs, ISRO and public-sector defence companies. Management expects exports to roughly double in FY27, to ₹120–130 cr. <strong>New since 30 Nov: drones.</strong> The Airbus partnership makes Paras the Indian prime contractor for Airbus Helicopters' uncrewed aircraft in defence and home ministry tenders. Assembly starts with the Flexrotor, a 25 kg vertical-take-off surveillance drone with 12–14 hours' endurance that carries the kind of EO/IR payload Paras already makes. The partnership also covers larger platforms such as the VSR700 rotorcraft. It is a route into tenders, not revenue. Indian drone tenders are contested by many domestic firms, and none has been named for these platforms.</p>
+
+  <h3>Peers</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Company</th><th>Mkt cap</th><th>TTM P/E</th><th>Latest OPM</th><th>ROCE</th><th>RoE</th><th>Price since 30 Nov</th></tr></thead>
+    <tbody>
+      <tr><th>Paras Defence</th><td>₹12,709 cr</td><td>122x</td><td>29%</td><td>17.2%</td><td>12.6%</td><td class="up">+12.7%</td></tr>
+      <tr><th>Apollo Micro Systems</th><td>₹15,371 cr</td><td>111x</td><td>29%</td><td>14.5%</td><td>11.8%</td><td class="dn">−6.0%</td></tr>
+      <tr><th>Zen Technologies</th><td>₹17,117 cr</td><td>80.6x</td><td>38%</td><td>16.2%</td><td>10.7%</td><td class="up">+5.3%</td></tr>
+      <tr><th>Astra Microwave</th><td>₹18,349 cr</td><td>84.9x</td><td>33%</td><td>20.3%</td><td>16.0%</td><td class="up">+8.6%</td></tr>
+      <tr><th>Data Patterns</th><td>₹29,255 cr</td><td>120x</td><td>24%</td><td>21.9%</td><td>15.9%</td><td class="up">+21.7%</td></tr>
+      <tr><th>BEL <small>(large-cap)</small></th><td>₹3,01,455 cr</td><td>47.1x</td><td>28%</td><td>36.4%</td><td>27.5%</td><td class="up">+0.4%</td></tr>
+      <tr><th>HAL <small>(large-cap)</small></th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="up">+7.7%</td></tr>
+      <tr class="total"><th>Nifty 50</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="dn">−3.3%</td></tr>
+      <tr class="total"><th>Nifty India Defence</th><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><span style="color:var(--ink3)">n/a</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="delta">Paras was the second-best performer of the group in December, behind Data Patterns (AMCA consortium news). It beat a falling Nifty by 16 points and the median peer by about 6 points<sup>d</sup>. The Airbus day (+7.1% while every peer fell) and 21 Dec (+8.5% against peers' +1.7–3.6%) were where it pulled ahead. It is now the most expensive company here on trailing earnings, slightly above Data Patterns and Apollo, and the smallest. Zen and Astra earn higher margins at 81–85x. In this research set Apollo is rated Hold and Zentec Sell. Peer multiples are from Screener on 28 Dec (Data Patterns standalone). Price changes are Yahoo closes from 30 Nov to 24 Dec. No daily history for the Nifty India Defence index was available (24 Dec close 9,779.5; record intraday 10,102 on 21 Dec), so its change is n/a.</div>
+
+  <h3>Moat</h3>
+  <p>The strongest in this group, and Q2 showed it in the numbers. Optics earned ₹45 cr of segment profit on ₹75 cr of revenue. Space-grade optics, periscopes and hyperspectral payloads take years to qualify and face almost no Indian private competition. Management says optics makes up at least half the bill of materials on high-power laser programmes. The moat does not extend to defence engineering, where margin fell sharply last quarter, or to counter-drone systems, which is a crowded field. The Airbus tie-up borrows a moat (a proven foreign platform plus Paras's own EO/IR payloads) rather than proving one. Assembling someone else's drone at up to 60% local content is a lower-margin activity than optics unless Paras's payloads make up much of the value.</p>
+
+  <h3>Order book</h3>
+  <p><strong>₹986 cr at 31 Mar 2026</strong> (company presentation and AGM speech), about 1.8x trailing revenue<sup>d</sup>. Secondary sources give the split as roughly 55% optics, 35% defence engineering and 10% anti-drone. <span style="display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--warn);background:var(--warnbg);border-radius:4px;padding:1px 6px">unreconciled</span> No June, September or later figure has been published. At the AGM management said only "in excess of ₹900 cr", and Paras holds no quarterly earnings call. <strong>No order has been disclosed since 30 Nov.</strong> Disclosed inflow this year is still small: ₹52.8 cr from BEL for electro-optics (June) and ₹26.6 cr from DRDO for the hyperspectral payload (September). The Airbus partnership adds no confirmed order; it positions Paras for future defence and home ministry drone tenders. The ₹53 cr first-half jump in other current liabilities still suggests unannounced contracts carrying advances.</p>
+
+  <!-- ── 10. RISKS ─────────────────────────────────────────────────── -->
+  <h2>Risks</h2>
+  <div class="callout warn"><strong>The price.</strong> 122x trailing earnings and 16.5x book, 22% above our bull-case value, with a sole analyst target 39% below. Two rallies in December, on 4 Dec and 21 Dec, came on news that changes no near-term number. The stock has already given back 4% from the 22 Dec record. Small defence names trade as a group: it fell 6% the day after a record quarter in October. A sector pullback, or a Q3 that is merely in line, could take a third off the price with no change in the business.</div>
+  <ul>
+    <li><strong>Related-party flows.</strong> The anti-drone mandate passed with 45% of voting minority shares against. Up to ₹150 cr a year in trade, loans, guarantees and OCPS can now go to a 55% subsidiary whose MD is the company's MD.</li>
+    <li><strong>Airbus expectations.</strong> The market has paid for a partnership with no order value, quantity or tender date. Indian drone tenders are slow and contested. If nothing is ordered within the 36-month exclusivity, this premium unwinds.</li>
+    <li><strong>Defence engineering margin.</strong> Segment profit fell from ₹16.9 cr to ₹6.9 cr in Q2 on higher revenue. If materials stay costly, the 29% group margin depends on optics alone.</li>
+    <li><strong>Collections.</strong> Customers owe ₹372 cr (about 244 days of revenue). First-half cash flow relied on advances and supplier credit.</li>
+    <li><strong>Order visibility.</strong> The order book is a March figure, there is no quarterly call, and disclosed orders are small.</li>
+    <li><strong>Thin coverage.</strong> One unnamed analyst (Sell, ₹960). No named broker covers the stock.</li>
+  </ul>
+
+  <!-- ── 11. RATING TRIGGERS ──────────────────────────────────────── -->
+  <h2>What would change the rating</h2>
+  <ul>
+    <li><strong>Upgrade to Buy:</strong> a pullback to about ₹1,035–1,100 (80–85x trailing EPS of ₹12.92, near peers) while growth stays above 25%. Or receivable days below 200 with operating cash flow at least 75% of operating profit for a full year, driven by collections rather than advances. Or a firm Airbus-platform order large enough to lift the order book by a quarter or more (about ₹250 cr), with the price no higher than today. A Buy would also need related-party flows to the anti-drone subsidiary to stay modest in the FY27 disclosure.</li>
+    <li><strong>Downgrade to Sell:</strong> revenue growth below 20% for two quarters at this multiple (Q3 FY27 base: ₹106 cr). Or receivable days rising again, promoters selling, or related-party flows to group entities growing materially now that the mandate has passed despite minority opposition. <em>New:</em> a price above about ₹1,800 (about 140x trailing) without a matching step-up in earnings or a disclosed order. At that point the price would be more than 35% above the bull case.</li>
+  </ul>
+  <div class="delta"><strong>Triggers in the 30 Nov note — none fired.</strong> <em>Upgrade, price:</em> needed ₹1,035–1,100. The lowest close since was ₹1,426.70 (2 Dec), and the stock went the other way to ₹1,642. Not fired. <em>Upgrade, cash:</em> needed receivable days below 200 and operating cash flow at least 75% of operating profit for a full year. No new results or balance sheet have been published, so it can't be tested until Q3/FY27. Not fired. <em>Upgrade, condition "related-party question settled cleanly":</em> settled, but not cleanly (54.7–45.3 on an 18% turnout). Not met. <em>Downgrade, growth:</em> needed growth below 20% for two quarters. No quarter has been reported since 30 Nov (Q2 was +43%). Not fired. <em>Downgrade, receivables:</em> no new data. Not fired. <em>Downgrade, promoter selling:</em> no insider or SAST trade since June 2025. Not fired. <em>Downgrade, related-party flows growing after the ballot:</em> the mandate passed, but no flows have been disclosed yet; the test comes with the FY27 related-party disclosure. Not fired. <strong>Rating kept at Hold, high risk.</strong> The evidence is a richer price on an unchanged business, which by the note's own rules is not a Sell trigger. That gap is why a valuation-based Sell trigger (₹1,800) has been added, along with an order-based route to Buy.</div>
+
+  <!-- ── 12. SOURCES ──────────────────────────────────────────────── -->
+  <h2>Sources</h2>
+  <ul>
+    <li>Company filings (BSE, via Screener's announcements list): press release "Airbus selects Paras Defence &amp; Space Technologies as industrial partner for Unmanned Aerial Systems in India" (3 Dec 2026) and revised release (4 Dec 2026). Regulation 44 voting results and scrutinizer's report on the postal ballot (4 Dec 2026). Trading-window closure (24 Dec 2026). Some cells of the category-wise voting table are illegible in the scan; the scrutinizer's summary totals are clear.</li>
+    <li>Earlier filings carried forward: Q2 FY27 results with segment, balance-sheet and cash-flow statements (29 Oct 2026); AGM voting results and transcript (Sep 2026); postal ballot notice (3 Nov 2026); FY26 investor presentation (order book ₹986 cr).</li>
+    <li>Airbus deal scope and 36-month exclusivity: ASDNews, Airforce Technology, IDRW, Swarajya and Multibagg (teaming-agreement filing annexure), 3–8 Dec 2026. Stock reaction: Business Today, Angel One and DSIJ (4 Dec 2026). Krasny Paras divestment: Multibagg (3 Dec 2026), from the company's disclosure.</li>
+    <li>Sector moves: Business Today, 16 Dec 2026 (budget expectations, AMCA) and 21 Dec 2026 (Tejas Mk1A induction clearance; Nifty India Defence record 10,102). Bulk deals for 4 Dec and 21 Dec 2026: Arthneeti's copy of the NSE bulk-deal list.</li>
+    <li>Insider and SAST trades: Trendlyne insider-trading page, fetched 28 Dec 2026 (latest trade 30 Jun 2025).</li>
+    <li>Screener.in: consolidated quarterly and annual results, Sep-26 balance sheet, ratios, shareholding to Sep 2026, and peer key ratios, fetched 28 Dec 2026.</li>
+    <li>Broker consensus: Trendlyne consensus and research-report pages, fetched 28 Dec 2026.</li>
+    <li>Mutual fund holdings: Trendlyne monthly scheme disclosure for <strong>November 2026</strong>, the latest published. Value held is at ₹1,577. Scheme AUM is backed out at the 30 Nov close.</li>
+    <li>Price, 52-week range (closes, split-adjusted), peer and Nifty moves and liquidity: Yahoo Finance (PARAS.NS and peers' .NS symbols, ^NSEI), daily closes to 24 Dec 2026; 124 sessions for six-month liquidity.</li>
+  </ul>
+
+  <div class="foot">Generated 28 Dec 2026 (refresh of the 30 Nov 2026 note) · Price basis ₹1,577.00 (NSE close, 24 Dec 2026, Yahoo Finance; markets shut 25 Dec, no 28 Dec close at the time of writing) · Results status: Q2 FY27 (Sep 2026) declared 29 Oct 2026, still the latest. Q3 FY27 board date not yet filed; trading window closes 1 Jan 2027 · Derived <sup>d</sup>: market cap, TTM P/E (price ÷ TTM EPS of ₹12.92; Screener shows 124x), P/BV, net debt, debt/equity, H1 free cash flow, receivable days, material-cost ratio, fund share of equity, value held, scheme AUM, forward P/E arithmetic, scenario values and implied growth, postal-ballot turnout and average votes per holder, volume multiples, book-to-revenue. ⚠ The ₹960 consensus rests on one unnamed analyst. The order book is a March 2026 figure, and its segment split comes from secondary sources. The Airbus exclusivity term comes from secondary reports of the filing annexure. Not investment advice.</div>
+</div>
+</body>
+</html>
